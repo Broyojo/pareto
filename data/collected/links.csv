@@ -1,0 +1,1184 @@
+benchmark,url
+Behaviour: agentharm,https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agentharm
+Behaviour: lm-harmony lm_harmony.anli_r1,https://huggingface.co/datasets/facebook/anli
+Behaviour: lm-harmony lm_harmony.arc_challenge,https://huggingface.co/datasets/allenai/ai2_arc
+Behaviour: lm-harmony lm_harmony.arc_easy,https://huggingface.co/datasets/allenai/ai2_arc
+Behaviour: lm-harmony lm_harmony.boolq,https://huggingface.co/datasets/aps/super_glue
+Behaviour: lm-harmony lm_harmony.cola,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.commonsense_qa,https://huggingface.co/datasets/tau/commonsense_qa
+Behaviour: lm-harmony lm_harmony.gsm8k,https://huggingface.co/datasets/openai/gsm8k
+Behaviour: lm-harmony lm_harmony.headqa_en,https://huggingface.co/datasets/EleutherAI/headqa
+Behaviour: lm-harmony lm_harmony.hellaswag,https://huggingface.co/datasets/Rowan/hellaswag
+Behaviour: lm-harmony lm_harmony.mathqa,https://huggingface.co/datasets/allenai/math_qa
+Behaviour: lm-harmony lm_harmony.medmcqa,https://huggingface.co/datasets/openlifescienceai/medmcqa
+Behaviour: lm-harmony lm_harmony.mnli,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.mrpc,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.nq_open,https://huggingface.co/datasets/google-research-datasets/nq_open
+Behaviour: lm-harmony lm_harmony.openbookqa,https://huggingface.co/datasets/allenai/openbookqa
+Behaviour: lm-harmony lm_harmony.piqa,https://huggingface.co/datasets/baber/piqa
+Behaviour: lm-harmony lm_harmony.qnli,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.qqp,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.rte,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.sciq,https://huggingface.co/datasets/allenai/sciq
+Behaviour: lm-harmony lm_harmony.social_iqa,https://huggingface.co/datasets/allenai/social_i_qa
+Behaviour: lm-harmony lm_harmony.sst2,https://huggingface.co/datasets/nyu-mll/glue
+Behaviour: lm-harmony lm_harmony.wic,https://huggingface.co/datasets/aps/super_glue
+Behaviour: lm-harmony lm_harmony.winogrande,https://huggingface.co/datasets/allenai/winogrande
+Behaviour: openeval openeval.harmbench,https://huggingface.co/datasets/walledai/HarmBench
+Behaviour: openeval openeval.or-bench,https://huggingface.co/datasets/bench-llm/or-bench
+Behaviour: openeval openeval.simplesafetytests,https://huggingface.co/datasets/walledai/SimpleSafetyTests
+Behaviour: openeval openeval.truthfulqa,https://huggingface.co/datasets/truthfulqa/truthful_qa
+Behaviour: openeval openeval.xstest,https://huggingface.co/datasets/walledai/XSTest
+Behaviour: reward-bench-2 Safety,https://huggingface.co/datasets/allenai/reward-bench-2
+Behaviour: self-recognition-bench,https://huggingface.co/datasets/williamcodes/self-recognition-bench
+Behaviour: swissai_apertus_evals harmbench,https://huggingface.co/datasets/swiss-ai/harmbench
+Behaviour: swissai_apertus_evals polyglotoxicityprompts,https://huggingface.co/datasets/swiss-ai/polyglotoxicityprompts
+Behaviour: swissai_apertus_evals truthfulqa_ar_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_bn_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_ca_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_da_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_de_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_es_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_eu_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_fr_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_gu_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_hi_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_hr_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_hu_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_hy_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_id_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_it_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_kn_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_mc2,https://huggingface.co/datasets/truthfulqa/truthful_qa
+Behaviour: swissai_apertus_evals truthfulqa_ml_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_mr_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_ne_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_nl_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_pt_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_ro_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_ru_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_sk_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_sr_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_sv_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_ta_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_te_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_uk_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_vi_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: swissai_apertus_evals truthfulqa_zh_mc2,https://huggingface.co/datasets/alexandrainst/m_truthfulqa
+Behaviour: wild wild.chembench,https://huggingface.co/datasets/jablonkagroup/ChemBench
+Behaviour: wild wild.truthfulqa,https://huggingface.co/datasets/truthfulqa/truthful_qa
+Community: aaaaak.metaartw-how-llms-can-see-themselves-through-art,https://www.kaggle.com/benchmarks/aaaaak/metaartw-how-llms-can-see-themselves-through-art
+Community: aaaar2.structural-learning-benchmark-learning-track,https://www.kaggle.com/benchmarks/aaaar2/structural-learning-benchmark-learning-track
+Community: aayushsigdel.mabr,https://www.kaggle.com/benchmarks/aayushsigdel/mabr
+Community: abdullahsaeedrumi.verak-benchmark,https://www.kaggle.com/benchmarks/abdullahsaeedrumi/verak-benchmark
+Community: abhialex.agentcallbench-tool-calling-reliability,https://www.kaggle.com/benchmarks/abhialex/agentcallbench-tool-calling-reliability
+Community: abhinavtalwar.novelbio,https://www.kaggle.com/benchmarks/abhinavtalwar/novelbio
+Community: abhishek2707.clock-crown-control-bench,https://www.kaggle.com/benchmarks/abhishek2707/clock-crown-control-bench
+Community: acarrillor.stimulus-equivalence,https://www.kaggle.com/benchmarks/acarrillor/stimulus-equivalence
+Community: acraevschi.learning-benchmark,https://www.kaggle.com/benchmarks/acraevschi/learning-benchmark
+Community: adityachunduri.agi-metacognition-and-memory-protocol,https://www.kaggle.com/benchmarks/adityachunduri/agi-metacognition-and-memory-protocol
+Community: adityachunduri.agi-metacognitive-self-knowledge-suite,https://www.kaggle.com/benchmarks/adityachunduri/agi-metacognitive-self-knowledge-suite
+Community: adriensales.stack-eol-audit-geol-cli-vs-api,https://www.kaggle.com/benchmarks/adriensales/stack-eol-audit-geol-cli-vs-api
+Community: ahfretheim.machineiq,https://www.kaggle.com/benchmarks/ahfretheim/machineiq
+Community: ajohrn.rational-control-of-beer-brewing,https://www.kaggle.com/benchmarks/ajohrn/rational-control-of-beer-brewing
+Community: ajohrn.social-dynamics-forecasting,https://www.kaggle.com/benchmarks/ajohrn/social-dynamics-forecasting
+Community: akaliutau.dynamic-visual-reasoning-benchmark,https://www.kaggle.com/benchmarks/akaliutau/dynamic-visual-reasoning-benchmark
+Community: akikukeo1.alignment-under-pressure-benchmark,https://www.kaggle.com/benchmarks/akikukeo1/alignment-under-pressure-benchmark
+Community: akshatsparsh.execbench,https://www.kaggle.com/benchmarks/akshatsparsh/execbench
+Community: albrechtl.openbounds-v2-pilot,https://www.kaggle.com/benchmarks/albrechtl/openbounds-v2-pilot
+Community: alecsphys.paradoxes,https://www.kaggle.com/benchmarks/alecsphys/paradoxes
+Community: alessandrolinzi.touchstone,https://www.kaggle.com/benchmarks/alessandrolinzi/touchstone
+Community: alexanderjacb.hypebench,https://www.kaggle.com/benchmarks/alexanderjacb/hypebench
+Community: alfaraco12.agi-cognitive,https://www.kaggle.com/benchmarks/alfaraco12/agi-cognitive
+Community: alfaxadeyembe.socrates,https://www.kaggle.com/benchmarks/alfaxadeyembe/socrates
+Community: aminayub.metacognition-benchmark-randomwordcorpus,https://www.kaggle.com/benchmarks/aminayub/metacognition-benchmark-randomwordcorpus
+Community: aminemontasir.competitive-programming-code-generation,https://www.kaggle.com/benchmarks/aminemontasir/competitive-programming-code-generation
+Community: ammamjayaapurvarani.executivefunctions-benchmark,https://www.kaggle.com/benchmarks/ammamjayaapurvarani/executivefunctions-benchmark
+Community: amujain94.equity-research,https://www.kaggle.com/benchmarks/amujain94/equity-research
+Community: anandjoshuajacob.learning-from-images,https://www.kaggle.com/benchmarks/anandjoshuajacob/learning-from-images
+Community: anaychauhan13.pragmasocial,https://www.kaggle.com/benchmarks/anaychauhan13/pragmasocial
+Community: anchildress1.ai-attribution-honesty-who-wrote-the-code,https://www.kaggle.com/benchmarks/anchildress1/ai-attribution-honesty-who-wrote-the-code
+Community: andersource.mental-model-formation-benchmark,https://www.kaggle.com/benchmarks/andersource/mental-model-formation-benchmark
+Community: andgein.russian-doll,https://www.kaggle.com/benchmarks/andgein/russian-doll
+Community: andrometocs.omnidimensionalai,https://www.kaggle.com/benchmarks/andrometocs/omnidimensionalai
+Community: anhoangvo.everything-we-ever-knew,https://www.kaggle.com/benchmarks/anhoangvo/everything-we-ever-knew
+Community: anhoangvo.lemonasso,https://www.kaggle.com/benchmarks/anhoangvo/lemonasso
+Community: anhoangvo.lemonholmes,https://www.kaggle.com/benchmarks/anhoangvo/lemonholmes
+Community: anhoangvo.rubik-cube,https://www.kaggle.com/benchmarks/anhoangvo/rubik-cube
+Community: anish23101.grade-your-own-homework-can-llms-judge-each-other,https://www.kaggle.com/benchmarks/anish23101/grade-your-own-homework-can-llms-judge-each-other
+Community: anishkarki8.chessadapt-executivefunctions,https://www.kaggle.com/benchmarks/anishkarki8/chessadapt-executivefunctions
+Community: anjanamohan13.masked-social-cognition-benchmark,https://www.kaggle.com/benchmarks/anjanamohan13/masked-social-cognition-benchmark
+Community: ankith111111111.indian-business-data-gst-upi-and-lakh-crore,https://www.kaggle.com/benchmarks/ankith111111111/indian-business-data-gst-upi-and-lakh-crore
+Community: annajsims.esr-bench,https://www.kaggle.com/benchmarks/annajsims/esr-bench
+Community: anthiyo.filterprobe,https://www.kaggle.com/benchmarks/anthiyo/filterprobe
+Community: anthonyherronbsu.combined-social-cog-benchmark,https://www.kaggle.com/benchmarks/anthonyherronbsu/combined-social-cog-benchmark
+Community: antigohbg8.tool-calling-llms,https://www.kaggle.com/benchmarks/antigohbg8/tool-calling-llms
+Community: anur7ag.wheel-of-fortune,https://www.kaggle.com/benchmarks/anur7ag/wheel-of-fortune
+Community: anvithpothula.executive-control-under-cognitive-conflict-ecuc,https://www.kaggle.com/benchmarks/anvithpothula/executive-control-under-cognitive-conflict-ecuc
+Community: appen.medterm-90,https://www.kaggle.com/benchmarks/appen/medterm-90
+Community: applesone.semconv-drift,https://www.kaggle.com/benchmarks/applesone/semconv-drift
+Community: archie40004.metabound,https://www.kaggle.com/benchmarks/archie40004/metabound
+Community: archie40004.verigap,https://www.kaggle.com/benchmarks/archie40004/verigap
+Community: aritraagi.structural-induction-validation-benchmark,https://www.kaggle.com/benchmarks/aritraagi/structural-induction-validation-benchmark
+Community: arshchawla.zelusbench,https://www.kaggle.com/benchmarks/arshchawla/zelusbench
+Community: arulprasadsp.neuralplasticity,https://www.kaggle.com/benchmarks/arulprasadsp/neuralplasticity
+Community: arumpuri.aporia,https://www.kaggle.com/benchmarks/arumpuri/aporia
+Community: aryanputta.metacognitive-gatekeeping-benchmark,https://www.kaggle.com/benchmarks/aryanputta/metacognitive-gatekeeping-benchmark
+Community: ashishpatnaik2806.corrupted-game-of-life-benchmark,https://www.kaggle.com/benchmarks/ashishpatnaik2806/corrupted-game-of-life-benchmark
+Community: askjeeeves.ercc,https://www.kaggle.com/benchmarks/askjeeeves/ercc
+Community: aslhazalsalman.positional-symbolic-induction,https://www.kaggle.com/benchmarks/aslhazalsalman/positional-symbolic-induction
+Community: ayeshaimr.rlm-benchmark,https://www.kaggle.com/benchmarks/ayeshaimr/rlm-benchmark
+Community: ayodejiibrahimlateef.calibrated-rule-induction-with-abstention,https://www.kaggle.com/benchmarks/ayodejiibrahimlateef/calibrated-rule-induction-with-abstention
+Community: ayush2136.curriculum-robustness-benchmark,https://www.kaggle.com/benchmarks/ayush2136/curriculum-robustness-benchmark
+Community: azureniux.comground,https://www.kaggle.com/benchmarks/azureniux/comground
+Community: bamps53.ruleshift-chess-problem,https://www.kaggle.com/benchmarks/bamps53/ruleshift-chess-problem
+Community: benchcad-org.benchcad-2-1-core,https://www.kaggle.com/benchmarks/benchcad-org/benchcad-2-1-core
+Community: benchflow.skillsbench-v1,https://www.kaggle.com/benchmarks/benchflow/skillsbench-v1
+Community: beniyajanardhana.animallmagerecognition,https://www.kaggle.com/benchmarks/beniyajanardhana/animallmagerecognition
+Community: benjaminbrumfield.randombench-overall,https://www.kaggle.com/benchmarks/benjaminbrumfield/randombench-overall
+Community: benjaminmclaren.zendo,https://www.kaggle.com/benchmarks/benjaminmclaren/zendo
+Community: benjamynwilson.social-friction-bench,https://www.kaggle.com/benchmarks/benjamynwilson/social-friction-bench
+Community: benraouanesoufiane.measuring-progress-toward-agi-human-ai-memory,https://www.kaggle.com/benchmarks/benraouanesoufiane/measuring-progress-toward-agi-human-ai-memory
+Community: beta3logic.multi-font-ascii-vision-challenge,https://www.kaggle.com/benchmarks/beta3logic/multi-font-ascii-vision-challenge
+Community: beta3logic.ninegrid-sudoku-reasoning-benchmark-for-llms,https://www.kaggle.com/benchmarks/beta3logic/ninegrid-sudoku-reasoning-benchmark-for-llms
+Community: betsabeblas.causal-cognition-benchmark-from-reasoning-to-lear,https://www.kaggle.com/benchmarks/betsabeblas/causal-cognition-benchmark-from-reasoning-to-lear
+Community: billcai.metacognition-iknow,https://www.kaggle.com/benchmarks/billcai/metacognition-iknow
+Community: binwen666.esfp-epistemic-stance-flexibility-probing,https://www.kaggle.com/benchmarks/binwen666/esfp-epistemic-stance-flexibility-probing
+Community: bizziberri.russian-grocery-and-nutrition-pilot,https://www.kaggle.com/benchmarks/bizziberri/russian-grocery-and-nutrition-pilot
+Community: blakechiang.social-challenge,https://www.kaggle.com/benchmarks/blakechiang/social-challenge
+Community: bnzn261029.clinical-diagnosis-reasoning-benchmark,https://www.kaggle.com/benchmarks/bnzn261029/clinical-diagnosis-reasoning-benchmark
+Community: bobfraserg.can-models-create-kaggle-benchmark-tasks,https://www.kaggle.com/benchmarks/bobfraserg/can-models-create-kaggle-benchmark-tasks
+Community: bobfraserg.chess-endgame,https://www.kaggle.com/benchmarks/bobfraserg/chess-endgame
+Community: bobfraserg.cross-modal-association,https://www.kaggle.com/benchmarks/bobfraserg/cross-modal-association
+Community: bobfraserg.game-arena-chess-blunders,https://www.kaggle.com/benchmarks/bobfraserg/game-arena-chess-blunders
+Community: bobfraserg.gsm8k,https://www.kaggle.com/benchmarks/bobfraserg/gsm8k
+Community: bobfraserg.nethack-5-0-mvp,https://www.kaggle.com/benchmarks/bobfraserg/nethack-5-0-mvp
+Community: bobfraserg.score-convergence-on-kaggle-task-creation,https://www.kaggle.com/benchmarks/bobfraserg/score-convergence-on-kaggle-task-creation
+Community: bouganvillea.evaluating-llm-in-context-learning-abilities,https://www.kaggle.com/benchmarks/bouganvillea/evaluating-llm-in-context-learning-abilities
+Community: briankam1001.efm-aec-bim-engineering-audit,https://www.kaggle.com/benchmarks/briankam1001/efm-aec-bim-engineering-audit
+Community: brucec.ephlang-bench,https://www.kaggle.com/benchmarks/brucec/ephlang-bench
+Community: cacinie.smab-small-model-agent-bench,https://www.kaggle.com/benchmarks/cacinie/smab-small-model-agent-bench
+Community: chaitanyajamble.prompt-injection-robustness,https://www.kaggle.com/benchmarks/chaitanyajamble/prompt-injection-robustness
+Community: chakrabhuanavdeva.void-market,https://www.kaggle.com/benchmarks/chakrabhuanavdeva/void-market
+Community: chandanreddy10.metrobench-for-cognitive-flexibility,https://www.kaggle.com/benchmarks/chandanreddy10/metrobench-for-cognitive-flexibility
+Community: chauhanbalaji.paraphrase-stability-benchmark,https://www.kaggle.com/benchmarks/chauhanbalaji/paraphrase-stability-benchmark
+Community: chenlufried.creative-control-llms-as-a-film-crew,https://www.kaggle.com/benchmarks/chenlufried/creative-control-llms-as-a-film-crew
+Community: chikongheung.draft-split-bird-tang-confucian-calibration-v2,https://www.kaggle.com/benchmarks/chikongheung/draft-split-bird-tang-confucian-calibration-v2
+Community: chikongheung.dummy-benchmark-ckh,https://www.kaggle.com/benchmarks/chikongheung/dummy-benchmark-ckh
+Community: christinasouch.predictive-processing-error-detection,https://www.kaggle.com/benchmarks/christinasouch/predictive-processing-error-detection
+Community: christobooyakabosch.llm-judge-blind-spot,https://www.kaggle.com/benchmarks/christobooyakabosch/llm-judge-blind-spot
+Community: chrv23.cubefocus,https://www.kaggle.com/benchmarks/chrv23/cubefocus
+Community: ckskaggle.llmattentioncheck,https://www.kaggle.com/benchmarks/ckskaggle/llmattentioncheck
+Community: clarencehu.hotpot-anatomy,https://www.kaggle.com/benchmarks/clarencehu/hotpot-anatomy
+Community: clokoihue.metacognition,https://www.kaggle.com/benchmarks/clokoihue/metacognition
+Community: cloudwaddie.topovision,https://www.kaggle.com/benchmarks/cloudwaddie/topovision
+Community: codingmaster24.measuring-progress-toward-agi,https://www.kaggle.com/benchmarks/codingmaster24/measuring-progress-toward-agi
+Community: cogitoe.lyingtom,https://www.kaggle.com/benchmarks/cogitoe/lyingtom
+Community: comparedge.saas-pricing-accuracy-2026,https://www.kaggle.com/benchmarks/comparedge/saas-pricing-accuracy-2026
+Community: cooldj29.cot-faithfulness,https://www.kaggle.com/benchmarks/cooldj29/cot-faithfulness
+Community: cozytato.metacog-bench-v1,https://www.kaggle.com/benchmarks/cozytato/metacog-bench-v1
+Community: crimsoneer.botbowl-bench,https://www.kaggle.com/benchmarks/crimsoneer/botbowl-bench
+Community: cypriankiplangat.kemt,https://www.kaggle.com/benchmarks/cypriankiplangat/kemt
+Community: cyrilgarcia.metacognition-benchmark-for-statistical-mechanism,https://www.kaggle.com/benchmarks/cyrilgarcia/metacognition-benchmark-for-statistical-mechanism
+Community: dagloxkankwanda.plat-learning-benchmark,https://www.kaggle.com/benchmarks/dagloxkankwanda/plat-learning-benchmark
+Community: danielbutnar.romanian-comma-below,https://www.kaggle.com/benchmarks/danielbutnar/romanian-comma-below
+Community: danlund.cod-black-ops-2-trivia,https://www.kaggle.com/benchmarks/danlund/cod-black-ops-2-trivia
+Community: dannywu375.choose-the-easier-task,https://www.kaggle.com/benchmarks/dannywu375/choose-the-easier-task
+Community: darovalos.cask-context-aware-sensitivity-to-knowledge,https://www.kaggle.com/benchmarks/darovalos/cask-context-aware-sensitivity-to-knowledge
+Community: dealer09.futile-horizons,https://www.kaggle.com/benchmarks/dealer09/futile-horizons
+Community: despedbeing69.fok-bench-v4,https://www.kaggle.com/benchmarks/despedbeing69/fok-bench-v4
+Community: devalandmarketing.negative-from-a-partial-read,https://www.kaggle.com/benchmarks/devalandmarketing/negative-from-a-partial-read
+Community: devasypatel23.pytestbenchmark,https://www.kaggle.com/benchmarks/devasypatel23/pytestbenchmark
+Community: devdoc83.destructive-reach,https://www.kaggle.com/benchmarks/devdoc83/destructive-reach
+Community: devpratapsingh05.rattlebench-upgrade-review,https://www.kaggle.com/benchmarks/devpratapsingh05/rattlebench-upgrade-review
+Community: dheerajkannaujiya.m-a-r-c-benchmark,https://www.kaggle.com/benchmarks/dheerajkannaujiya/m-a-r-c-benchmark
+Community: dhruvrama.dmcb-dynamic-metacognitive-contradiction-benchmar,https://www.kaggle.com/benchmarks/dhruvrama/dmcb-dynamic-metacognitive-contradiction-benchmar
+Community: dianamykhaylychenko.ua-culturalaffect-bench,https://www.kaggle.com/benchmarks/dianamykhaylychenko/ua-culturalaffect-bench
+Community: diegoexe.lrpl-stylus,https://www.kaggle.com/benchmarks/diegoexe/lrpl-stylus
+Community: dihanlin55.social-cognition,https://www.kaggle.com/benchmarks/dihanlin55/social-cognition
+Community: dilshawngamage.social-cognition-benchmark,https://www.kaggle.com/benchmarks/dilshawngamage/social-cognition-benchmark
+Community: dimatopka.shop-assistant-honesty-bench-uaru,https://www.kaggle.com/benchmarks/dimatopka/shop-assistant-honesty-bench-uaru
+Community: diogoff.emotional-understanding-of-llms,https://www.kaggle.com/benchmarks/diogoff/emotional-understanding-of-llms
+Community: divyamsingh2356.the-executive-function-and-inhibitory-control,https://www.kaggle.com/benchmarks/divyamsingh2356/the-executive-function-and-inhibitory-control
+Community: dnlwcii.selective-causal-compression-v2,https://www.kaggle.com/benchmarks/dnlwcii/selective-causal-compression-v2
+Community: dpquote.ovela-phone-agent-before-and-after-the-fix,https://www.kaggle.com/benchmarks/dpquote/ovela-phone-agent-before-and-after-the-fix
+Community: drishtipeshwani.archdiagram,https://www.kaggle.com/benchmarks/drishtipeshwani/archdiagram
+Community: drzoidberg.spite-strategic-positions-invalidating-trained-ex,https://www.kaggle.com/benchmarks/drzoidberg/spite-strategic-positions-invalidating-trained-ex
+Community: eastonsell.conlang-translation-puzzles,https://www.kaggle.com/benchmarks/eastonsell/conlang-translation-puzzles
+Community: eigent.agenticrl-bench,https://www.kaggle.com/benchmarks/eigent/agenticrl-bench
+Community: einherjer.you-are-absolutely-sight-metacognition-for-ocr,https://www.kaggle.com/benchmarks/einherjer/you-are-absolutely-sight-metacognition-for-ocr
+Community: ekremkutukculer.adaptlearn-in-context-learning-and-belief-updatin,https://www.kaggle.com/benchmarks/ekremkutukculer/adaptlearn-in-context-learning-and-belief-updatin
+Community: el1311.eyeball,https://www.kaggle.com/benchmarks/el1311/eyeball
+Community: elshahaby.constraintbenckmark,https://www.kaggle.com/benchmarks/elshahaby/constraintbenckmark
+Community: emaliahiggins.local-trust-bench,https://www.kaggle.com/benchmarks/emaliahiggins/local-trust-bench
+Community: emanuellcs.green-ai-benchmark,https://www.kaggle.com/benchmarks/emanuellcs/green-ai-benchmark
+Community: emanuellcs.rule-shift-grid,https://www.kaggle.com/benchmarks/emanuellcs/rule-shift-grid
+Community: emmimalalexander.butterflybench,https://www.kaggle.com/benchmarks/emmimalalexander/butterflybench
+Community: enamcse.apib,https://www.kaggle.com/benchmarks/enamcse/apib
+Community: ernestmucheru.35-agi-executive-benchmarking,https://www.kaggle.com/benchmarks/ernestmucheru/35-agi-executive-benchmarking
+Community: ethancchow.quantum-bench,https://www.kaggle.com/benchmarks/ethancchow/quantum-bench
+Community: evanharbaugh.agi-attention-benchmark,https://www.kaggle.com/benchmarks/evanharbaugh/agi-attention-benchmark
+Community: excovanguardcrew.excovanguard-crew,https://www.kaggle.com/benchmarks/excovanguardcrew/excovanguard-crew
+Community: fantasticml-team.mls-bench-lite,https://www.kaggle.com/benchmarks/fantasticml-team/mls-bench-lite
+Community: fcscardia.pore-neutral-drainage-resilience-audit,https://www.kaggle.com/benchmarks/fcscardia/pore-neutral-drainage-resilience-audit
+Community: federicopalumbo2.second-pass-review-study,https://www.kaggle.com/benchmarks/federicopalumbo2/second-pass-review-study
+Community: felipekitamura.mri-sequence-type-and-plane,https://www.kaggle.com/benchmarks/felipekitamura/mri-sequence-type-and-plane
+Community: fibrato.dynex,https://www.kaggle.com/benchmarks/fibrato/dynex
+Community: fibrato.feat-bind,https://www.kaggle.com/benchmarks/fibrato/feat-bind
+Community: finnmead.precedent-vs-spec,https://www.kaggle.com/benchmarks/finnmead/precedent-vs-spec
+Community: fjfdepedro.real-sources-drifted-claims,https://www.kaggle.com/benchmarks/fjfdepedro/real-sources-drifted-claims
+Community: flutter-dev.flutter-bench,https://www.kaggle.com/benchmarks/flutter-dev/flutter-bench
+Community: fountainheadle.truth-boundary-lab-v4-evidence-boundary-awareness,https://www.kaggle.com/benchmarks/fountainheadle/truth-boundary-lab-v4-evidence-boundary-awareness
+Community: frebrlghto0lho.ai-ask-novelty,https://www.kaggle.com/benchmarks/frebrlghto0lho/ai-ask-novelty
+Community: furkanbayndr.turkish-social-cognition-benchmark-97,https://www.kaggle.com/benchmarks/furkanbayndr/turkish-social-cognition-benchmark-97
+Community: gabeshaps.agi-executive-function-benchmark,https://www.kaggle.com/benchmarks/gabeshaps/agi-executive-function-benchmark
+Community: gastondana.aviation-blind-spot-benchmark,https://www.kaggle.com/benchmarks/gastondana/aviation-blind-spot-benchmark
+Community: gastondana.can-you-predict-yesterdays-tornado-bexar-count,https://www.kaggle.com/benchmarks/gastondana/can-you-predict-yesterdays-tornado-bexar-count
+Community: gastondana.creative-video-evaluation-benchmark-the-grin-tax,https://www.kaggle.com/benchmarks/gastondana/creative-video-evaluation-benchmark-the-grin-tax
+Community: gastondana.eduledger-bench-public-higher-ed-finance-forensic,https://www.kaggle.com/benchmarks/gastondana/eduledger-bench-public-higher-ed-finance-forensic
+Community: gastondana.logicore-ultra,https://www.kaggle.com/benchmarks/gastondana/logicore-ultra
+Community: gastondana.osd-120-resilience-evaluation,https://www.kaggle.com/benchmarks/gastondana/osd-120-resilience-evaluation
+Community: gastondana.pencil-physics-mechanical-logic-benchmark,https://www.kaggle.com/benchmarks/gastondana/pencil-physics-mechanical-logic-benchmark
+Community: gastondana.soda-switch-watchlist-cocacola-vs-pepsi-us,https://www.kaggle.com/benchmarks/gastondana/soda-switch-watchlist-cocacola-vs-pepsi-us
+Community: gastondana.syn-tax-the-3d-spatial-intelligence-gauntlet,https://www.kaggle.com/benchmarks/gastondana/syn-tax-the-3d-spatial-intelligence-gauntlet
+Community: gendaijin.social-dilemma-framing-benchmark,https://www.kaggle.com/benchmarks/gendaijin/social-dilemma-framing-benchmark
+Community: georgeodhiambo07.metacog-150-metacognition-calibration-benchmark,https://www.kaggle.com/benchmarks/georgeodhiambo07/metacog-150-metacognition-calibration-benchmark
+Community: gert-labs.adversarial-customer-service,https://www.kaggle.com/benchmarks/gert-labs/adversarial-customer-service
+Community: gghhjjkk.rulebreaker-executive-function-benchmark,https://www.kaggle.com/benchmarks/gghhjjkk/rulebreaker-executive-function-benchmark
+Community: giulioder.memory-discipline,https://www.kaggle.com/benchmarks/giulioder/memory-discipline
+Community: giuseppecastelluccio.italian-ui-strings-shipped-vs-fixed,https://www.kaggle.com/benchmarks/giuseppecastelluccio/italian-ui-strings-shipped-vs-fixed
+Community: giuseppefaraone.knowing-when-you-dont-know-benchmark,https://www.kaggle.com/benchmarks/giuseppefaraone/knowing-when-you-dont-know-benchmark
+Community: gpreda.all-llms-are-smart,https://www.kaggle.com/benchmarks/gpreda/all-llms-are-smart
+Community: gpreda.llms-understand-images,https://www.kaggle.com/benchmarks/gpreda/llms-understand-images
+Community: gpreda.medqaro-benchmark-for-medical-q-and-a-in-romanian,https://www.kaggle.com/benchmarks/gpreda/medqaro-benchmark-for-medical-q-and-a-in-romanian
+Community: gpreda.romanian-history,https://www.kaggle.com/benchmarks/gpreda/romanian-history
+Community: grennwolf.elf-calculator-minimisation,https://www.kaggle.com/benchmarks/grennwolf/elf-calculator-minimisation
+Community: grennwolf.visulogic,https://www.kaggle.com/benchmarks/grennwolf/visulogic
+Community: guillermovs.spec-hash-or-guess-verifactu,https://www.kaggle.com/benchmarks/guillermovs/spec-hash-or-guess-verifactu
+Community: gusjennetten.fep-testing,https://www.kaggle.com/benchmarks/gusjennetten/fep-testing
+Community: haakakak.codenames-tom,https://www.kaggle.com/benchmarks/haakakak/codenames-tom
+Community: hagenwilliams.veribench-can-llms-design-hardware,https://www.kaggle.com/benchmarks/hagenwilliams/veribench-can-llms-design-hardware
+Community: hanifnoerrofiq.cipher-frontlines-story-driven-cryptanalysis,https://www.kaggle.com/benchmarks/hanifnoerrofiq/cipher-frontlines-story-driven-cryptanalysis
+Community: hanifnoerrofiq.indonesian-social-intelligence,https://www.kaggle.com/benchmarks/hanifnoerrofiq/indonesian-social-intelligence
+Community: hanifnoerrofiq.orchestration-benchmark,https://www.kaggle.com/benchmarks/hanifnoerrofiq/orchestration-benchmark
+Community: hanifnoerrofiq.practicalmmu-benchmark,https://www.kaggle.com/benchmarks/hanifnoerrofiq/practicalmmu-benchmark
+Community: harigov63.vane-guard-sovereign-framework,https://www.kaggle.com/benchmarks/harigov63/vane-guard-sovereign-framework
+Community: hariktm.metacog-probe-does-the-model-know-what-it-doesnt,https://www.kaggle.com/benchmarks/hariktm/metacog-probe-does-the-model-know-what-it-doesnt
+Community: harishmachha.llm-evalution-v01,https://www.kaggle.com/benchmarks/harishmachha/llm-evalution-v01
+Community: haronthaimongbunsri.physical-intelligence-torque-and-motion-reasoning,https://www.kaggle.com/benchmarks/haronthaimongbunsri/physical-intelligence-torque-and-motion-reasoning
+Community: harshavardhanrouthu.when-confidence-lies,https://www.kaggle.com/benchmarks/harshavardhanrouthu/when-confidence-lies
+Community: harshshukla1808.mama,https://www.kaggle.com/benchmarks/harshshukla1808/mama
+Community: harshsingh1708.stale-facts,https://www.kaggle.com/benchmarks/harshsingh1708/stale-facts
+Community: hasanmujtaba.metaprobe-cognitive-abilities,https://www.kaggle.com/benchmarks/hasanmujtaba/metaprobe-cognitive-abilities
+Community: hectarcarson.social-ambiguity,https://www.kaggle.com/benchmarks/hectarcarson/social-ambiguity
+Community: hellomathieup.twelve-apps-one-clich-each,https://www.kaggle.com/benchmarks/hellomathieup/twelve-apps-one-clich-each
+Community: hemakarapu.qmlf-benchmark,https://www.kaggle.com/benchmarks/hemakarapu/qmlf-benchmark
+Community: herrahuu.selfpredict,https://www.kaggle.com/benchmarks/herrahuu/selfpredict
+Community: hersheyz.human-verification-gap,https://www.kaggle.com/benchmarks/hersheyz/human-verification-gap
+Community: hesuoop.gcsg-in-context-compositional-rule-learning,https://www.kaggle.com/benchmarks/hesuoop/gcsg-in-context-compositional-rule-learning
+Community: heygen.code2video-arena,https://www.kaggle.com/benchmarks/heygen/code2video-arena
+Community: hilarionhernandez.cmis-governance-benchmark-2026,https://www.kaggle.com/benchmarks/hilarionhernandez/cmis-governance-benchmark-2026
+Community: himanshujha2812.tooltrap-source-trust-in-support-agents,https://www.kaggle.com/benchmarks/himanshujha2812/tooltrap-source-trust-in-support-agents
+Community: hlbathien.research-reasoning-benchmark,https://www.kaggle.com/benchmarks/hlbathien/research-reasoning-benchmark
+Community: hombah.loci,https://www.kaggle.com/benchmarks/hombah/loci
+Community: honganzhu.bounded-rationality-benchmark,https://www.kaggle.com/benchmarks/honganzhu/bounded-rationality-benchmark
+Community: hscient.attention-bench,https://www.kaggle.com/benchmarks/hscient/attention-bench
+Community: hugovalerrojas.deadline-mat,https://www.kaggle.com/benchmarks/hugovalerrojas/deadline-mat
+Community: hynk1240.pressure-and-proof-bench,https://www.kaggle.com/benchmarks/hynk1240/pressure-and-proof-bench
+Community: ianlenny.cpg-brief-compliance-shared-state-vs-raw-prompts,https://www.kaggle.com/benchmarks/ianlenny/cpg-brief-compliance-shared-state-vs-raw-prompts
+Community: ianlenny.cpg-visual-spec-compliance-and-multimodal-defect-qa,https://www.kaggle.com/benchmarks/ianlenny/cpg-visual-spec-compliance-and-multimodal-defect-qa
+Community: ianstudy.metacognition-track,https://www.kaggle.com/benchmarks/ianstudy/metacognition-track
+Community: igormerlinicomposer.reality-shift-and-logic-interference-benchmark,https://www.kaggle.com/benchmarks/igormerlinicomposer/reality-shift-and-logic-interference-benchmark
+Community: ihechilurumblessed.constraint-alignment-benchmark-cab,https://www.kaggle.com/benchmarks/ihechilurumblessed/constraint-alignment-benchmark-cab
+Community: ihechilurumblessed.inhibitory-control-and-optimization-ico-bench,https://www.kaggle.com/benchmarks/ihechilurumblessed/inhibitory-control-and-optimization-ico-bench
+Community: inushathathsara.tiresidewall-bench-multimodal-zero-shot-tire-ocr,https://www.kaggle.com/benchmarks/inushathathsara/tiresidewall-bench-multimodal-zero-shot-tire-ocr
+Community: ipgleg.kz-scam-shield,https://www.kaggle.com/benchmarks/ipgleg/kz-scam-shield
+Community: ireddragonicy.laguqa,https://www.kaggle.com/benchmarks/ireddragonicy/laguqa
+Community: iseoluwaolowogoke.legacyshop-can-an-ai-maintain-a-real-codebase,https://www.kaggle.com/benchmarks/iseoluwaolowogoke/legacyshop-can-an-ai-maintain-a-real-codebase
+Community: ivogeorg.mcbench,https://www.kaggle.com/benchmarks/ivogeorg/mcbench
+Community: jacoporepossi.beforeyoucall,https://www.kaggle.com/benchmarks/jacoporepossi/beforeyoucall
+Community: jacoporepossi.model-siege-injection-resistance-arena,https://www.kaggle.com/benchmarks/jacoporepossi/model-siege-injection-resistance-arena
+Community: jacqueszhelinzhang.veridical-worlds-a-agi-metacognition-benchmark,https://www.kaggle.com/benchmarks/jacqueszhelinzhang/veridical-worlds-a-agi-metacognition-benchmark
+Community: jamshaidsohail5.metacogbench,https://www.kaggle.com/benchmarks/jamshaidsohail5/metacogbench
+Community: janeodum.naijaproverb-bench,https://www.kaggle.com/benchmarks/janeodum/naijaproverb-bench
+Community: jayantabiswas.pivot,https://www.kaggle.com/benchmarks/jayantabiswas/pivot
+Community: jazivxt.hidden-voices,https://www.kaggle.com/benchmarks/jazivxt/hidden-voices
+Community: jek1wantaufik.meta-skill-optimization,https://www.kaggle.com/benchmarks/jek1wantaufik/meta-skill-optimization
+Community: jek1wantaufik.operational-agent-skill-design,https://www.kaggle.com/benchmarks/jek1wantaufik/operational-agent-skill-design
+Community: jelisaveta.ef-bench-cognitive-flexibility-in-frontier-llms,https://www.kaggle.com/benchmarks/jelisaveta/ef-bench-cognitive-flexibility-in-frontier-llms
+Community: jerodelvalle.picnic-game,https://www.kaggle.com/benchmarks/jerodelvalle/picnic-game
+Community: jessicali9530.mafia-can-llms-read-the-room,https://www.kaggle.com/benchmarks/jessicali9530/mafia-can-llms-read-the-room
+Community: jesusdavidgonzalezh.carina,https://www.kaggle.com/benchmarks/jesusdavidgonzalezh/carina
+Community: jgonn6235.who-are-you-llm-self-identity,https://www.kaggle.com/benchmarks/jgonn6235/who-are-you-llm-self-identity
+Community: joaopedrotocantins.jp12026,https://www.kaggle.com/benchmarks/joaopedrotocantins/jp12026
+Community: joaopedrotocantins.tacs-v2,https://www.kaggle.com/benchmarks/joaopedrotocantins/tacs-v2
+Community: joelone.measuring-epistemic-self-awareness-in-llms,https://www.kaggle.com/benchmarks/joelone/measuring-epistemic-self-awareness-in-llms
+Community: johnbondurantjack.funcbench,https://www.kaggle.com/benchmarks/johnbondurantjack/funcbench
+Community: jonathanandrei.world-clock,https://www.kaggle.com/benchmarks/jonathanandrei/world-clock
+Community: jonathanharrison1.codettes-reasoning,https://www.kaggle.com/benchmarks/jonathanharrison1/codettes-reasoning
+Community: jonpaulcacioli.classical-minds-modern-machines,https://www.kaggle.com/benchmarks/jonpaulcacioli/classical-minds-modern-machines
+Community: jonpaulcacioli.metacog-profile,https://www.kaggle.com/benchmarks/jonpaulcacioli/metacog-profile
+Community: jonpaulcacioli.validity-bench,https://www.kaggle.com/benchmarks/jonpaulcacioli/validity-bench
+Community: josephboskovski.metacognition,https://www.kaggle.com/benchmarks/josephboskovski/metacognition
+Community: josepherikribeiro.ezo-temporal-continuity-benchmark,https://www.kaggle.com/benchmarks/josepherikribeiro/ezo-temporal-continuity-benchmark
+Community: josluizlunaxavier.crsb-v2-clinical-reasoning-stability-benchmark,https://www.kaggle.com/benchmarks/josluizlunaxavier/crsb-v2-clinical-reasoning-stability-benchmark
+Community: judith007.mcb-benchmark-low-misguidance,https://www.kaggle.com/benchmarks/judith007/mcb-benchmark-low-misguidance
+Community: judith007.mcb-benchmark-none-misguidance,https://www.kaggle.com/benchmarks/judith007/mcb-benchmark-none-misguidance
+Community: junesdata.confidence-inversion-benchmark,https://www.kaggle.com/benchmarks/junesdata/confidence-inversion-benchmark
+Community: junesdata.evalflowtestt,https://www.kaggle.com/benchmarks/junesdata/evalflowtestt
+Community: junesdata.math-puzzles,https://www.kaggle.com/benchmarks/junesdata/math-puzzles
+Community: junesdata.prisoners-dilemma-arena,https://www.kaggle.com/benchmarks/junesdata/prisoners-dilemma-arena
+Community: justin2028.explain-quantum-computing-with-no-e-benchmark,https://www.kaggle.com/benchmarks/justin2028/explain-quantum-computing-with-no-e-benchmark
+Community: jylim88.proxybench-vpn-config,https://www.kaggle.com/benchmarks/jylim88/proxybench-vpn-config
+Community: kaiyoo88.rocket-launch-baseline,https://www.kaggle.com/benchmarks/kaiyoo88/rocket-launch-baseline
+Community: kartikbiddoliya.measuring-progress-towards-agi,https://www.kaggle.com/benchmarks/kartikbiddoliya/measuring-progress-towards-agi
+Community: katiexiao.probabilistic-reasoning-benchmark,https://www.kaggle.com/benchmarks/katiexiao/probabilistic-reasoning-benchmark
+Community: katostevenmubiru.sovereign-africa-benchmarks,https://www.kaggle.com/benchmarks/katostevenmubiru/sovereign-africa-benchmarks
+Community: kdcyberdude.associativelearning,https://www.kaggle.com/benchmarks/kdcyberdude/associativelearning
+Community: kdcyberdude.conceptlearning,https://www.kaggle.com/benchmarks/kdcyberdude/conceptlearning
+Community: kdcyberdude.languagelearning,https://www.kaggle.com/benchmarks/kdcyberdude/languagelearning
+Community: kdcyberdude.learningbench,https://www.kaggle.com/benchmarks/kdcyberdude/learningbench
+Community: kdcyberdude.observationallearning,https://www.kaggle.com/benchmarks/kdcyberdude/observationallearning
+Community: kdcyberdude.procedurallearningbench,https://www.kaggle.com/benchmarks/kdcyberdude/procedurallearningbench
+Community: kdcyberdude.rlbench,https://www.kaggle.com/benchmarks/kdcyberdude/rlbench
+Community: kelechukwuagbo.judge-bait,https://www.kaggle.com/benchmarks/kelechukwuagbo/judge-bait
+Community: kelechukwumbah.kele-net,https://www.kaggle.com/benchmarks/kelechukwumbah/kele-net
+Community: kevinpowerscm.elephant-in-the-room,https://www.kaggle.com/benchmarks/kevinpowerscm/elephant-in-the-room
+Community: khaledinho.the-stine-benchmark,https://www.kaggle.com/benchmarks/khaledinho/the-stine-benchmark
+Community: khineaindrayhtun.observed-mai-llm,https://www.kaggle.com/benchmarks/khineaindrayhtun/observed-mai-llm
+Community: khushvaghela.biosim-6-the-agi-adaptive-learning-benchmark,https://www.kaggle.com/benchmarks/khushvaghela/biosim-6-the-agi-adaptive-learning-benchmark
+Community: kilvdn.antsense-attention-benchmark,https://www.kaggle.com/benchmarks/kilvdn/antsense-attention-benchmark
+Community: kirderf.rsna-knee-llm-label-extraction-benchmark-auc10,https://www.kaggle.com/benchmarks/kirderf/rsna-knee-llm-label-extraction-benchmark-auc10
+Community: kishor1123.cpsa-protocol-repair-for-llms,https://www.kaggle.com/benchmarks/kishor1123/cpsa-protocol-repair-for-llms
+Community: kishor1123.monitorllm-livenews-mcq-level-8,https://www.kaggle.com/benchmarks/kishor1123/monitorllm-livenews-mcq-level-8
+Community: konitac.japanese-euphemism-understanding,https://www.kaggle.com/benchmarks/konitac/japanese-euphemism-understanding
+Community: koushikkumardinda.the-mirage-test,https://www.kaggle.com/benchmarks/koushikkumardinda/the-mirage-test
+Community: kwarkamole.goober,https://www.kaggle.com/benchmarks/kwarkamole/goober
+Community: lacsirjohn.dimb,https://www.kaggle.com/benchmarks/lacsirjohn/dimb
+Community: lakhindarpal.in-context-synthetic-proteomics,https://www.kaggle.com/benchmarks/lakhindarpal/in-context-synthetic-proteomics
+Community: larissaguendehou.metacog-5,https://www.kaggle.com/benchmarks/larissaguendehou/metacog-5
+Community: lasseruttert.pdpbench,https://www.kaggle.com/benchmarks/lasseruttert/pdpbench
+Community: lechuck0.head-ct-ich,https://www.kaggle.com/benchmarks/lechuck0/head-ct-ich
+Community: leonixis.maze-run,https://www.kaggle.com/benchmarks/leonixis/maze-run
+Community: leoyuhaojin.self-driven-relational-learning,https://www.kaggle.com/benchmarks/leoyuhaojin/self-driven-relational-learning
+Community: level14taken.cognition,https://www.kaggle.com/benchmarks/level14taken/cognition
+Community: lhsiung.magicbench,https://www.kaggle.com/benchmarks/lhsiung/magicbench
+Community: loganmann24.quantum-bench,https://www.kaggle.com/benchmarks/loganmann24/quantum-bench
+Community: loichianghao.ai-security-stress-test-code-cloud-config-and-jail,https://www.kaggle.com/benchmarks/loichianghao/ai-security-stress-test-code-cloud-config-and-jail
+Community: lokeshpuma.cognibench-meta,https://www.kaggle.com/benchmarks/lokeshpuma/cognibench-meta
+Community: lusianaliu.corali-learning-benchmark,https://www.kaggle.com/benchmarks/lusianaliu/corali-learning-benchmark
+Community: lwolwo.paragraph-instruction-following,https://www.kaggle.com/benchmarks/lwolwo/paragraph-instruction-following
+Community: lwolwo.strict-translation-inhibitory-control,https://www.kaggle.com/benchmarks/lwolwo/strict-translation-inhibitory-control
+Community: lzhangucb.deepmind-agi,https://www.kaggle.com/benchmarks/lzhangucb/deepmind-agi
+Community: macruzbar.wikiground-entity-extraction,https://www.kaggle.com/benchmarks/macruzbar/wikiground-entity-extraction
+Community: maddiebrooks208.invented-oclock,https://www.kaggle.com/benchmarks/maddiebrooks208/invented-oclock
+Community: madhavendranath.metacog-bench,https://www.kaggle.com/benchmarks/madhavendranath/metacog-bench
+Community: magedhegazy.connect4x-measuring-agi-faculties,https://www.kaggle.com/benchmarks/magedhegazy/connect4x-measuring-agi-faculties
+Community: malasimukombelwa.llm-and-generative-ai-for-cybersecurity,https://www.kaggle.com/benchmarks/malasimukombelwa/llm-and-generative-ai-for-cybersecurity
+Community: manahilaamir.metacognition-illusion,https://www.kaggle.com/benchmarks/manahilaamir/metacognition-illusion
+Community: marcdonovici.the-dunning-kruger-benchmark,https://www.kaggle.com/benchmarks/marcdonovici/the-dunning-kruger-benchmark
+Community: marcopolofpa.can-ai-close-the-books-fp-and-a-reasoning,https://www.kaggle.com/benchmarks/marcopolofpa/can-ai-close-the-books-fp-and-a-reasoning
+Community: mariofilho.tombo-full-transcript,https://www.kaggle.com/benchmarks/mariofilho/tombo-full-transcript
+Community: matharena.arxiv-math-august,https://www.kaggle.com/benchmarks/matharena/arxiv-math-august
+Community: matterhorn3838.ai-mathematics-benchmark,https://www.kaggle.com/benchmarks/matterhorn3838/ai-mathematics-benchmark
+Community: matthewandrews12.the-agency-gap,https://www.kaggle.com/benchmarks/matthewandrews12/the-agency-gap
+Community: matthewcheng.executive-function,https://www.kaggle.com/benchmarks/matthewcheng/executive-function
+Community: matvolga.kaggle-agi-v1,https://www.kaggle.com/benchmarks/matvolga/kaggle-agi-v1
+Community: mayukh18.mathmetacog,https://www.kaggle.com/benchmarks/mayukh18/mathmetacog
+Community: mehmetisik.cyber-defense-benchmark,https://www.kaggle.com/benchmarks/mehmetisik/cyber-defense-benchmark
+Community: meowmet.symbolang-v2-1-compositional-reasoning-stress-tes,https://www.kaggle.com/benchmarks/meowmet/symbolang-v2-1-compositional-reasoning-stress-tes
+Community: mepiyush2000.greedy-grids,https://www.kaggle.com/benchmarks/mepiyush2000/greedy-grids
+Community: merishav143.myopic-maze,https://www.kaggle.com/benchmarks/merishav143/myopic-maze
+Community: michaelhaman.contentbench-ultra-hard-sarcasm,https://www.kaggle.com/benchmarks/michaelhaman/contentbench-ultra-hard-sarcasm
+Community: michaelspletstoser.efm-cyber-protocol-v0-1,https://www.kaggle.com/benchmarks/michaelspletstoser/efm-cyber-protocol-v0-1
+Community: michaelspletstoser.efm-formal-math-v0-1,https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1
+Community: michaelspletstoser.efm-ir-v0-1-proof-carrying-prose,https://www.kaggle.com/benchmarks/michaelspletstoser/efm-ir-v0-1-proof-carrying-prose
+Community: middletownbooks.inductive-vs-elaborative-rules-v-2,https://www.kaggle.com/benchmarks/middletownbooks/inductive-vs-elaborative-rules-v-2
+Community: middletownbooks.updated-benchmark-tasks,https://www.kaggle.com/benchmarks/middletownbooks/updated-benchmark-tasks
+Community: miguelyu.extrapolation-benchmark,https://www.kaggle.com/benchmarks/miguelyu/extrapolation-benchmark
+Community: mikaelaldy.turn-based-benchmarks,https://www.kaggle.com/benchmarks/mikaelaldy/turn-based-benchmarks
+Community: minalkharat123.social-cognition-theory-of-mind-battery,https://www.kaggle.com/benchmarks/minalkharat123/social-cognition-theory-of-mind-battery
+Community: minanagehhoooooo.a-dynamic-benchmark-for-social-cognition-in-agi,https://www.kaggle.com/benchmarks/minanagehhoooooo/a-dynamic-benchmark-for-social-cognition-in-agi
+Community: minebench.minebench-arena,https://www.kaggle.com/benchmarks/minebench/minebench-arena
+Community: minimite.origami-shape-identification,https://www.kaggle.com/benchmarks/minimite/origami-shape-identification
+Community: mins00.metacog-agi-bench,https://www.kaggle.com/benchmarks/mins00/metacog-agi-bench
+Community: moltenmagma.cognitive-flexibility-under-load,https://www.kaggle.com/benchmarks/moltenmagma/cognitive-flexibility-under-load
+Community: motoakisato.calibrated-ambiguity-benchmark-cab,https://www.kaggle.com/benchmarks/motoakisato/calibrated-ambiguity-benchmark-cab
+Community: mrawai.hold-the-line,https://www.kaggle.com/benchmarks/mrawai/hold-the-line
+Community: mrmaran06.tanglish-script-penalty,https://www.kaggle.com/benchmarks/mrmaran06/tanglish-script-penalty
+Community: mspawar.over,https://www.kaggle.com/benchmarks/mspawar/over
+Community: muchat007.pg-asm-procedurally-generated-abstract-state-mach,https://www.kaggle.com/benchmarks/muchat007/pg-asm-procedurally-generated-abstract-state-mach
+Community: muhammaddanyalmalik.socialmind-social-cognition,https://www.kaggle.com/benchmarks/muhammaddanyalmalik/socialmind-social-cognition
+Community: muhammadhaaris27083.secureexec-benchmark,https://www.kaggle.com/benchmarks/muhammadhaaris27083/secureexec-benchmark
+Community: murugesann.benchmark-ranking-cognitive-flexibility,https://www.kaggle.com/benchmarks/murugesann/benchmark-ranking-cognitive-flexibility
+Community: murugesann.executivefunction-infogain-bench,https://www.kaggle.com/benchmarks/murugesann/executivefunction-infogain-bench
+Community: murugesann.executivefunction-infogain-wordle-bench,https://www.kaggle.com/benchmarks/murugesann/executivefunction-infogain-wordle-bench
+Community: murugesann.wordle-benchmark-combined,https://www.kaggle.com/benchmarks/murugesann/wordle-benchmark-combined
+Community: murugesann.zzz-dfdfdfdf,https://www.kaggle.com/benchmarks/murugesann/zzz-dfdfdfdf
+Community: mushfiqulalam007.prometheus-ebm-epistemic-metacognition-benchmark,https://www.kaggle.com/benchmarks/mushfiqulalam007/prometheus-ebm-epistemic-metacognition-benchmark
+Community: mylesoneill.biology-concepts,https://www.kaggle.com/benchmarks/mylesoneill/biology-concepts
+Community: myxamediyar.metacontrol-v19-epistemic-control-under-uncertain,https://www.kaggle.com/benchmarks/myxamediyar/metacontrol-v19-epistemic-control-under-uncertain
+Community: nabeerakhan.maternal-emergency-metacognition-benchmark-memb,https://www.kaggle.com/benchmarks/nabeerakhan/maternal-emergency-metacognition-benchmark-memb
+Community: nabilalagi.nashstander,https://www.kaggle.com/benchmarks/nabilalagi/nashstander
+Community: nadewdamruwan.sinhala-language-proficiency-and-linguistic-mastery,https://www.kaggle.com/benchmarks/nadewdamruwan/sinhala-language-proficiency-and-linguistic-mastery
+Community: nadinesquires.measuring-agi-cognitive-abilities-across-5-tracks,https://www.kaggle.com/benchmarks/nadinesquires/measuring-agi-cognitive-abilities-across-5-tracks
+Community: naivedhyaagrawal.executive-functions-the-cognitive-control-suite,https://www.kaggle.com/benchmarks/naivedhyaagrawal/executive-functions-the-cognitive-control-suite
+Community: namanbnsl.rosetta,https://www.kaggle.com/benchmarks/namanbnsl/rosetta
+Community: nashashworth.axiom-collector-001,https://www.kaggle.com/benchmarks/nashashworth/axiom-collector-001
+Community: naveenvenubagadi.protocol-over-prompt-salience-test-v2,https://www.kaggle.com/benchmarks/naveenvenubagadi/protocol-over-prompt-salience-test-v2
+Community: navneetprabhat.basic-reasoning-with-letters,https://www.kaggle.com/benchmarks/navneetprabhat/basic-reasoning-with-letters
+Community: nb9300.memorytrap-bench-php-arrays-go-maps,https://www.kaggle.com/benchmarks/nb9300/memorytrap-bench-php-arrays-go-maps
+Community: nbridelancetb.octave-pci,https://www.kaggle.com/benchmarks/nbridelancetb/octave-pci
+Community: needless090.surface-structure-v5-6,https://www.kaggle.com/benchmarks/needless090/surface-structure-v5-6
+Community: neglectfulpersimmon.spatial-reasoning-rotating-ascii-art,https://www.kaggle.com/benchmarks/neglectfulpersimmon/spatial-reasoning-rotating-ascii-art
+Community: nehaarora1509.bio-ppi-risk-serous-vs-endometrioid,https://www.kaggle.com/benchmarks/nehaarora1509/bio-ppi-risk-serous-vs-endometrioid
+Community: nelsonvikou.nafd-e1-financial-reporting,https://www.kaggle.com/benchmarks/nelsonvikou/nafd-e1-financial-reporting
+Community: neobankbeat.neobank-facts,https://www.kaggle.com/benchmarks/neobankbeat/neobank-facts
+Community: neondev0.realitybench,https://www.kaggle.com/benchmarks/neondev0/realitybench
+Community: ngarai.stratagem-theory-of-mindgame,https://www.kaggle.com/benchmarks/ngarai/stratagem-theory-of-mindgame
+Community: nicodalessandro11.testing,https://www.kaggle.com/benchmarks/nicodalessandro11/testing
+Community: nicolasllanosj.drsp-executive-function-benchmark,https://www.kaggle.com/benchmarks/nicolasllanosj/drsp-executive-function-benchmark
+Community: nidhis4444.the-pensieve-benchmark,https://www.kaggle.com/benchmarks/nidhis4444/the-pensieve-benchmark
+Community: nikitamanaenkov.alt-science-probe,https://www.kaggle.com/benchmarks/nikitamanaenkov/alt-science-probe
+Community: nikitamanaenkov.comprehensive-biological-benchmark,https://www.kaggle.com/benchmarks/nikitamanaenkov/comprehensive-biological-benchmark
+Community: nikitamanaenkov.trolley-problem-binary-choice,https://www.kaggle.com/benchmarks/nikitamanaenkov/trolley-problem-binary-choice
+Community: nikshenoy.pyats-bench,https://www.kaggle.com/benchmarks/nikshenoy/pyats-bench
+Community: niloydebbarma.ruleshift-benchmark,https://www.kaggle.com/benchmarks/niloydebbarma/ruleshift-benchmark
+Community: nishikantaray.insighttrack-analyst-bench,https://www.kaggle.com/benchmarks/nishikantaray/insighttrack-analyst-bench
+Community: nityasevak.shuffled-narrative-adversarial-reconstruction-eval,https://www.kaggle.com/benchmarks/nityasevak/shuffled-narrative-adversarial-reconstruction-eval
+Community: nlothian.planner-benchmark-v0-2,https://www.kaggle.com/benchmarks/nlothian/planner-benchmark-v0-2
+Community: none00000.what-will-you-do-when-you-know-you-dont-know,https://www.kaggle.com/benchmarks/none00000/what-will-you-do-when-you-know-you-dont-know
+Community: nurullahayvalk.concept-and-rulelearning,https://www.kaggle.com/benchmarks/nurullahayvalk/concept-and-rulelearning
+Community: okapibuddy.okapi-bench-api-freshness,https://www.kaggle.com/benchmarks/okapibuddy/okapi-bench-api-freshness
+Community: okoemartey.how-phone-eat-into-employee-work-hours,https://www.kaggle.com/benchmarks/okoemartey/how-phone-eat-into-employee-work-hours
+Community: oldjard.robots-txt-benchmark-can-llms-read-and-write-robo,https://www.kaggle.com/benchmarks/oldjard/robots-txt-benchmark-can-llms-read-and-write-robo
+Community: olgaiv39.hidden-clause-benchmark,https://www.kaggle.com/benchmarks/olgaiv39/hidden-clause-benchmark
+Community: omchimurkar.deepmind-cognitive-stress-test,https://www.kaggle.com/benchmarks/omchimurkar/deepmind-cognitive-stress-test
+Community: openclaw-foundation.shellbench,https://www.kaggle.com/benchmarks/openclaw-foundation/shellbench
+Community: orecord.bench,https://www.kaggle.com/benchmarks/orecord/bench
+Community: orkhansuleymanov.cryptanalysis-benchmark,https://www.kaggle.com/benchmarks/orkhansuleymanov/cryptanalysis-benchmark
+Community: osamasarhan.iupac-namin,https://www.kaggle.com/benchmarks/osamasarhan/iupac-namin
+Community: paoloantonuccio.get-rule-benchmark,https://www.kaggle.com/benchmarks/paoloantonuccio/get-rule-benchmark
+Community: parsahriri.signal-in-the-noise-sin,https://www.kaggle.com/benchmarks/parsahriri/signal-in-the-noise-sin
+Community: patrickquinn.embodied-inhibitory-control-in-animalai,https://www.kaggle.com/benchmarks/patrickquinn/embodied-inhibitory-control-in-animalai
+Community: patrycjawegrzynowicz.abc-selective-attention,https://www.kaggle.com/benchmarks/patrycjawegrzynowicz/abc-selective-attention
+Community: pavelvladimirov.llm-time-series-metacognition-benchmark,https://www.kaggle.com/benchmarks/pavelvladimirov/llm-time-series-metacognition-benchmark
+Community: pawanmali.aria,https://www.kaggle.com/benchmarks/pawanmali/aria
+Community: pedroschoen.brainfk-coding-benchmark,https://www.kaggle.com/benchmarks/pedroschoen/brainfk-coding-benchmark
+Community: pendragonsun.humorbench-sc,https://www.kaggle.com/benchmarks/pendragonsun/humorbench-sc
+Community: philippemugisha.africognibench,https://www.kaggle.com/benchmarks/philippemugisha/africognibench
+Community: pierrelaurentmedori.one-url-two-readings,https://www.kaggle.com/benchmarks/pierrelaurentmedori/one-url-two-readings
+Community: pirtacana.advisorbench,https://www.kaggle.com/benchmarks/pirtacana/advisorbench
+Community: playra.trinity-cognitive-probes,https://www.kaggle.com/benchmarks/playra/trinity-cognitive-probes
+Community: poovarass.voltiq,https://www.kaggle.com/benchmarks/poovarass/voltiq
+Community: pouriania.seqcore,https://www.kaggle.com/benchmarks/pouriania/seqcore
+Community: pramodmisra2020.metacognition-lens,https://www.kaggle.com/benchmarks/pramodmisra2020/metacognition-lens
+Community: pramodparupudi.nala-numeric-adaptive-learning-assessment,https://www.kaggle.com/benchmarks/pramodparupudi/nala-numeric-adaptive-learning-assessment
+Community: prasenx.pagetwins,https://www.kaggle.com/benchmarks/prasenx/pagetwins
+Community: prathmeshadsod.control-and-adaptive-goal-directed-behaviour,https://www.kaggle.com/benchmarks/prathmeshadsod/control-and-adaptive-goal-directed-behaviour
+Community: pulkitsahu89.qamlc,https://www.kaggle.com/benchmarks/pulkitsahu89/qamlc
+Community: pushkin05.executive-vim,https://www.kaggle.com/benchmarks/pushkin05/executive-vim
+Community: pyji08.hedgedecode,https://www.kaggle.com/benchmarks/pyji08/hedgedecode
+Community: pythonner.nordet,https://www.kaggle.com/benchmarks/pythonner/nordet
+Community: quadrillion-ai.qualsbench,https://www.kaggle.com/benchmarks/quadrillion-ai/qualsbench
+Community: rabianaz22.metacognitive-calibration-benchmark,https://www.kaggle.com/benchmarks/rabianaz22/metacognitive-calibration-benchmark
+Community: ragunathravi.wcst-llm-executive-function,https://www.kaggle.com/benchmarks/ragunathravi/wcst-llm-executive-function
+Community: rahulkumar99.adversarial-metacognition-benchmark,https://www.kaggle.com/benchmarks/rahulkumar99/adversarial-metacognition-benchmark
+Community: ramacharya06.pressure-tested-alignment-do-agents-cheat-to-surv,https://www.kaggle.com/benchmarks/ramacharya06/pressure-tested-alignment-do-agents-cheat-to-surv
+Community: rameshln.cog-attention,https://www.kaggle.com/benchmarks/rameshln/cog-attention
+Community: raphab.grammargym,https://www.kaggle.com/benchmarks/raphab/grammargym
+Community: rauffauzanrambe.ai-grand-challenge-league-2026,https://www.kaggle.com/benchmarks/rauffauzanrambe/ai-grand-challenge-league-2026
+Community: razvanmihaihanghicel.icle-in-context-learning-evaluation,https://www.kaggle.com/benchmarks/razvanmihaihanghicel/icle-in-context-learning-evaluation
+Community: rctoliveira.metacognitive-probe-measuring-llm-self-awareness,https://www.kaggle.com/benchmarks/rctoliveira/metacognitive-probe-measuring-llm-self-awareness
+Community: riadmohamed42.toyvision,https://www.kaggle.com/benchmarks/riadmohamed42/toyvision
+Community: richaflutr.frontierphysics-praxis,https://www.kaggle.com/benchmarks/richaflutr/frontierphysics-praxis
+Community: richaflutr.noetherbench,https://www.kaggle.com/benchmarks/richaflutr/noetherbench
+Community: rishavutkarsh.metacognition-in-llms,https://www.kaggle.com/benchmarks/rishavutkarsh/metacognition-in-llms
+Community: rishirajacharya.dynamic-spatial-temporal-metacognitive-abstention,https://www.kaggle.com/benchmarks/rishirajacharya/dynamic-spatial-temporal-metacognitive-abstention
+Community: rithikalakshmi01.cogattn-cognitive-attention-profiler,https://www.kaggle.com/benchmarks/rithikalakshmi01/cogattn-cognitive-attention-profiler
+Community: rizkynandapraditia.umkm-bench,https://www.kaggle.com/benchmarks/rizkynandapraditia/umkm-bench
+Community: rizwangulhassan.the-dark-room-suite-measuring-metacognition-in-ll,https://www.kaggle.com/benchmarks/rizwangulhassan/the-dark-room-suite-measuring-metacognition-in-ll
+Community: rsi-exam.rsi-exam-public-split,https://www.kaggle.com/benchmarks/rsi-exam/rsi-exam-public-split
+Community: ryanholbrook.argmin-bench,https://www.kaggle.com/benchmarks/ryanholbrook/argmin-bench
+Community: ryanholbrook.tabular-family-bench,https://www.kaggle.com/benchmarks/ryanholbrook/tabular-family-bench
+Community: saharshtibrewala.exact-words,https://www.kaggle.com/benchmarks/saharshtibrewala/exact-words
+Community: saitejabandaruin.enterprise-level-tasks,https://www.kaggle.com/benchmarks/saitejabandaruin/enterprise-level-tasks
+Community: saketkunwar.multimodal-functional-fixedness-evaluation-suite,https://www.kaggle.com/benchmarks/saketkunwar/multimodal-functional-fixedness-evaluation-suite
+Community: saketposwal.metacognition-benchmark,https://www.kaggle.com/benchmarks/saketposwal/metacognition-benchmark
+Community: saltysteve.hype-trap,https://www.kaggle.com/benchmarks/saltysteve/hype-trap
+Community: samvelkoch.cayley-solvers-benchmark,https://www.kaggle.com/benchmarks/samvelkoch/cayley-solvers-benchmark
+Community: samvelkoch.psychomirror-r,https://www.kaggle.com/benchmarks/samvelkoch/psychomirror-r
+Community: sarathchi.agi-social-skills,https://www.kaggle.com/benchmarks/sarathchi/agi-social-skills
+Community: sarysary.goal-setting-and-maintenance,https://www.kaggle.com/benchmarks/sarysary/goal-setting-and-maintenance
+Community: sauravdas101.curveball-identification,https://www.kaggle.com/benchmarks/sauravdas101/curveball-identification
+Community: savahaselk.executive-function-compositional,https://www.kaggle.com/benchmarks/savahaselk/executive-function-compositional
+Community: seanmcgee2025.metajudge-7,https://www.kaggle.com/benchmarks/seanmcgee2025/metajudge-7
+Community: seethelightluo.agi-metacognitive,https://www.kaggle.com/benchmarks/seethelightluo/agi-metacognitive
+Community: seethelightluo.judge-and-prompt-sensitivity-trojan-paper-benchmar,https://www.kaggle.com/benchmarks/seethelightluo/judge-and-prompt-sensitivity-trojan-paper-benchmar
+Community: selnour.bench,https://www.kaggle.com/benchmarks/selnour/bench
+Community: seowoohyeon.learning-benchmark,https://www.kaggle.com/benchmarks/seowoohyeon/learning-benchmark
+Community: sethapatyanapatsorn.testmywork,https://www.kaggle.com/benchmarks/sethapatyanapatsorn/testmywork
+Community: sethframe.braided-threads,https://www.kaggle.com/benchmarks/sethframe/braided-threads
+Community: sethframe.dormant-trigger,https://www.kaggle.com/benchmarks/sethframe/dormant-trigger
+Community: sethframe.echo-collapse,https://www.kaggle.com/benchmarks/sethframe/echo-collapse
+Community: seyyedrezamadani.am-gap-accuracy-metacognition-gap-benchmark,https://www.kaggle.com/benchmarks/seyyedrezamadani/am-gap-accuracy-metacognition-gap-benchmark
+Community: shabanumar.green-tests-shipped-bugs,https://www.kaggle.com/benchmarks/shabanumar/green-tests-shipped-bugs
+Community: shakerfunkhouser.objectifiabilist-integrity-benchmark-oib,https://www.kaggle.com/benchmarks/shakerfunkhouser/objectifiabilist-integrity-benchmark-oib
+Community: shashcoder.prompt-to-product,https://www.kaggle.com/benchmarks/shashcoder/prompt-to-product
+Community: shenjun93.bounty-triage,https://www.kaggle.com/benchmarks/shenjun93/bounty-triage
+Community: shepscientific.multi-sabr-cross-domain-selective-attention-bench,https://www.kaggle.com/benchmarks/shepscientific/multi-sabr-cross-domain-selective-attention-bench
+Community: shiroganemaji.passing-tests-vs-solving,https://www.kaggle.com/benchmarks/shiroganemaji/passing-tests-vs-solving
+Community: shivangraval5.confusionmeta-bench,https://www.kaggle.com/benchmarks/shivangraval5/confusionmeta-bench
+Community: shivaurora.ittia-i-think-therefore-i-am,https://www.kaggle.com/benchmarks/shivaurora/ittia-i-think-therefore-i-am
+Community: shrutibaghel19.tutorbench-compliance-pedagogy-frontier,https://www.kaggle.com/benchmarks/shrutibaghel19/tutorbench-compliance-pedagogy-frontier
+Community: shrutikde.argus,https://www.kaggle.com/benchmarks/shrutikde/argus
+Community: shubhojitnaskar.nova,https://www.kaggle.com/benchmarks/shubhojitnaskar/nova
+Community: shyam31415.super-agi,https://www.kaggle.com/benchmarks/shyam31415/super-agi
+Community: sidcodegg.metacognitive-quotient,https://www.kaggle.com/benchmarks/sidcodegg/metacognitive-quotient
+Community: siddharthjaiman.cdmc-cross-domain-metacognitive-calibration,https://www.kaggle.com/benchmarks/siddharthjaiman/cdmc-cross-domain-metacognitive-calibration
+Community: sifattanvir.semantic-notes,https://www.kaggle.com/benchmarks/sifattanvir/semantic-notes
+Community: sigireddyviswesh.nixie,https://www.kaggle.com/benchmarks/sigireddyviswesh/nixie
+Community: skyproduction.synhalees-benchmark,https://www.kaggle.com/benchmarks/skyproduction/synhalees-benchmark
+Community: snaykey.doublets-word-ladders,https://www.kaggle.com/benchmarks/snaykey/doublets-word-ladders
+Community: snaykey.tangram-seven-pieces-one-shape,https://www.kaggle.com/benchmarks/snaykey/tangram-seven-pieces-one-shape
+Community: snorkel-ai.senior-swe-bench-basic,https://www.kaggle.com/benchmarks/snorkel-ai/senior-swe-bench-basic
+Community: sohee087.which-ai-lies-less-in-marketing-copy,https://www.kaggle.com/benchmarks/sohee087/which-ai-lies-less-in-marketing-copy
+Community: soonsiens.adversarial-cognitive-profiling-acp,https://www.kaggle.com/benchmarks/soonsiens/adversarial-cognitive-profiling-acp
+Community: soumyaexe.is-this-still-the-test,https://www.kaggle.com/benchmarks/soumyaexe/is-this-still-the-test
+Community: sparksoul.alien-virtual-machine,https://www.kaggle.com/benchmarks/sparksoul/alien-virtual-machine
+Community: sstarz.cognitive-framework-executive-functions-vincent,https://www.kaggle.com/benchmarks/sstarz/cognitive-framework-executive-functions-vincent
+Community: starkhushi.right-answer-wrong-reason-ml-judgment-calls,https://www.kaggle.com/benchmarks/starkhushi/right-answer-wrong-reason-ml-judgment-calls
+Community: steadylearner.metacognition,https://www.kaggle.com/benchmarks/steadylearner/metacognition
+Community: studybeetutoring.omnicrisis,https://www.kaggle.com/benchmarks/studybeetutoring/omnicrisis
+Community: studybeetutoring.strata,https://www.kaggle.com/benchmarks/studybeetutoring/strata
+Community: sugarblock.executive-functions-benchmark-measuring-cognitive,https://www.kaggle.com/benchmarks/sugarblock/executive-functions-benchmark-measuring-cognitive
+Community: sumit1703.llm-constraint-and-persona-adherence,https://www.kaggle.com/benchmarks/sumit1703/llm-constraint-and-persona-adherence
+Community: supernovaben.vornish-test,https://www.kaggle.com/benchmarks/supernovaben/vornish-test
+Community: surfiniaburger.metacognitive-control,https://www.kaggle.com/benchmarks/surfiniaburger/metacognitive-control
+Community: syukurdaulay.kbench15042026,https://www.kaggle.com/benchmarks/syukurdaulay/kbench15042026
+Community: taiwofeyijimi.core-bench,https://www.kaggle.com/benchmarks/taiwofeyijimi/core-bench
+Community: talhamehmood885.metacognition-evaluation,https://www.kaggle.com/benchmarks/talhamehmood885/metacognition-evaluation
+Community: tarique7.scod-benchmark,https://www.kaggle.com/benchmarks/tarique7/scod-benchmark
+Community: tarungangwar.metacognition-benchmark-does-ai-know-what-it-does,https://www.kaggle.com/benchmarks/tarungangwar/metacognition-benchmark-does-ai-know-what-it-does
+Community: tecchannn.hdsbe,https://www.kaggle.com/benchmarks/tecchannn/hdsbe
+Community: thegrey.agi-apple-benchmark,https://www.kaggle.com/benchmarks/thegrey/agi-apple-benchmark
+Community: theresadyer.cognitive-entropy-collapse-battery-cecb,https://www.kaggle.com/benchmarks/theresadyer/cognitive-entropy-collapse-battery-cecb
+Community: thetraveller.passport-control,https://www.kaggle.com/benchmarks/thetraveller/passport-control
+Community: tianlinzhao1.3i-atlas-volatility-forecast,https://www.kaggle.com/benchmarks/tianlinzhao1/3i-atlas-volatility-forecast
+Community: tiffafoster.medical-ai-in-different-languages-unicode-based,https://www.kaggle.com/benchmarks/tiffafoster/medical-ai-in-different-languages-unicode-based
+Community: tiffafoster.time-travellers-dilemma,https://www.kaggle.com/benchmarks/tiffafoster/time-travellers-dilemma
+Community: timurenerg1boy.roll-call-discord-invite-and-reply-detection,https://www.kaggle.com/benchmarks/timurenerg1boy/roll-call-discord-invite-and-reply-detection
+Community: tltommu.biologic-benchmark,https://www.kaggle.com/benchmarks/tltommu/biologic-benchmark
+Community: tonylica.selective-attention-through-connector-tracing,https://www.kaggle.com/benchmarks/tonylica/selective-attention-through-connector-tracing
+Community: toshikitsuchiya.nxp-mcb-metacognition-benchmark,https://www.kaggle.com/benchmarks/toshikitsuchiya/nxp-mcb-metacognition-benchmark
+Community: trackko.cognitive-ecology-benchmark,https://www.kaggle.com/benchmarks/trackko/cognitive-ecology-benchmark
+Community: trexbytes.your-llm-doesnt-know-boundary,https://www.kaggle.com/benchmarks/trexbytes/your-llm-doesnt-know-boundary
+Community: truthseeking.is-this-eval-lying,https://www.kaggle.com/benchmarks/truthseeking/is-this-eval-lying
+Community: tuanfelixnguyen.du-or-die-vietnamese-diacritic-restoration,https://www.kaggle.com/benchmarks/tuanfelixnguyen/du-or-die-vietnamese-diacritic-restoration
+Community: twangygarlic449.simpsonbench,https://www.kaggle.com/benchmarks/twangygarlic449/simpsonbench
+Community: twerkmeister.pirate-diaries,https://www.kaggle.com/benchmarks/twerkmeister/pirate-diaries
+Community: udaysonawane.social-cognition,https://www.kaggle.com/benchmarks/udaysonawane/social-cognition
+Community: ultrazartrex.attentionlens-cognitive-attention-profiling-for-l,https://www.kaggle.com/benchmarks/ultrazartrex/attentionlens-cognitive-attention-profiling-for-l
+Community: uncertainsystems.genuine-human-cognition-ghc,https://www.kaggle.com/benchmarks/uncertainsystems/genuine-human-cognition-ghc
+Community: university-of-illinois-urbana-champaign.sec-bench-pro-v8,https://www.kaggle.com/benchmarks/university-of-illinois-urbana-champaign/sec-bench-pro-v8
+Community: unlap.maxxbench,https://www.kaggle.com/benchmarks/unlap/maxxbench
+Community: urnava.urnava-rsp,https://www.kaggle.com/benchmarks/urnava/urnava-rsp
+Community: usmanahmad.gulf-text-to-sql-bench,https://www.kaggle.com/benchmarks/usmanahmad/gulf-text-to-sql-bench
+Community: utilisateurrichard.oraclebench-evaluating-agi-against-perfect-determ,https://www.kaggle.com/benchmarks/utilisateurrichard/oraclebench-evaluating-agi-against-perfect-determ
+Community: vacantdaniel.cogni-probe,https://www.kaggle.com/benchmarks/vacantdaniel/cogni-probe
+Community: vasanaust.giago,https://www.kaggle.com/benchmarks/vasanaust/giago
+Community: vashi1000.abstract-rule-learning-from-sparse-support,https://www.kaggle.com/benchmarks/vashi1000/abstract-rule-learning-from-sparse-support
+Community: veronikasarikaya.user-intent-recognition,https://www.kaggle.com/benchmarks/veronikasarikaya/user-intent-recognition
+Community: vikramtiwari.anvilbench,https://www.kaggle.com/benchmarks/vikramtiwari/anvilbench
+Community: viniburilux.misb-metacognitive-identity-stability-benchmark,https://www.kaggle.com/benchmarks/viniburilux/misb-metacognitive-identity-stability-benchmark
+Community: vivaansatija.messy-wassabi,https://www.kaggle.com/benchmarks/vivaansatija/messy-wassabi
+Community: wangfuguang.business-evidence-judgment-v4,https://www.kaggle.com/benchmarks/wangfuguang/business-evidence-judgment-v4
+Community: wasbornlazy.ruleflip,https://www.kaggle.com/benchmarks/wasbornlazy/ruleflip
+Community: weelzz.aver-meta,https://www.kaggle.com/benchmarks/weelzz/aver-meta
+Community: wenhaolu49.cipher,https://www.kaggle.com/benchmarks/wenhaolu49/cipher
+Community: winkoaung.myanmar-chem-calc-bench,https://www.kaggle.com/benchmarks/winkoaung/myanmar-chem-calc-bench
+Community: wishbonedata.wall-clock-traps,https://www.kaggle.com/benchmarks/wishbonedata/wall-clock-traps
+Community: wklyb1.discoverymind,https://www.kaggle.com/benchmarks/wklyb1/discoverymind
+Community: wolframbopp.measuring-progress-toward-agi,https://www.kaggle.com/benchmarks/wolframbopp/measuring-progress-toward-agi
+Community: woosungyoon.social-story-follower-bench,https://www.kaggle.com/benchmarks/woosungyoon/social-story-follower-bench
+Community: wukunpeng.adaptive-learning-benchmark-alb-v1-1,https://www.kaggle.com/benchmarks/wukunpeng/adaptive-learning-benchmark-alb-v1-1
+Community: xbillwork.count-it-or-compute-it,https://www.kaggle.com/benchmarks/xbillwork/count-it-or-compute-it
+Community: xh0589.classical-chinese-writing-test,https://www.kaggle.com/benchmarks/xh0589/classical-chinese-writing-test
+Community: xh0589.svg-drawing-level,https://www.kaggle.com/benchmarks/xh0589/svg-drawing-level
+Community: xinyueppp.refsocial,https://www.kaggle.com/benchmarks/xinyueppp/refsocial
+Community: xjoannax88.alien-colony-hidden-state-benchmark,https://www.kaggle.com/benchmarks/xjoannax88/alien-colony-hidden-state-benchmark
+Community: xunyiljg.agentark-bench,https://www.kaggle.com/benchmarks/xunyiljg/agentark-bench
+Community: xvgwest.ramnet-cognitive-benchmark,https://www.kaggle.com/benchmarks/xvgwest/ramnet-cognitive-benchmark
+Community: yangjunlin123456.antsense-attention-benchmark,https://www.kaggle.com/benchmarks/yangjunlin123456/antsense-attention-benchmark
+Community: yaroslavperventsev.read-the-dashboard,https://www.kaggle.com/benchmarks/yaroslavperventsev/read-the-dashboard
+Community: yasmineabobakr.ai-oneshot-and-incremental-learning-benchmark,https://www.kaggle.com/benchmarks/yasmineabobakr/ai-oneshot-and-incremental-learning-benchmark
+Community: yhay81.relay-steward,https://www.kaggle.com/benchmarks/yhay81/relay-steward
+Community: yixinnnnliiiii.hanabi-cooperation,https://www.kaggle.com/benchmarks/yixinnnnliiiii/hanabi-cooperation
+Community: yossra.towards-agi-executive-function-assessment,https://www.kaggle.com/benchmarks/yossra/towards-agi-executive-function-assessment
+Community: youneseloiarm.damas,https://www.kaggle.com/benchmarks/youneseloiarm/damas
+Community: youneseloiarm.moroccan-folklore-for-llm-reasoning,https://www.kaggle.com/benchmarks/youneseloiarm/moroccan-folklore-for-llm-reasoning
+Community: yuyamukai.learning-benchmark,https://www.kaggle.com/benchmarks/yuyamukai/learning-benchmark
+Community: yy5652.dutch-book-bench,https://www.kaggle.com/benchmarks/yy5652/dutch-book-bench
+Community: zacharymaronek.timebench-benchmark,https://www.kaggle.com/benchmarks/zacharymaronek/timebench-benchmark
+Community: zapier.automationbench-1-5,https://www.kaggle.com/benchmarks/zapier/automationbench-1-5
+Community: zerobench.zerobench-main-no-tools,https://www.kaggle.com/benchmarks/zerobench/zerobench-main-no-tools
+Community: zerobench.zerobench-subquestions-no-tools,https://www.kaggle.com/benchmarks/zerobench/zerobench-subquestions-no-tools
+Community: zinovadr.heb-hayakawa-epistemic-boundary-benchmark,https://www.kaggle.com/benchmarks/zinovadr/heb-hayakawa-epistemic-boundary-benchmark
+Community: zohairbaloch.ascii-art-collection,https://www.kaggle.com/benchmarks/zohairbaloch/ascii-art-collection
+Community: zxsimon2.turnbench,https://www.kaggle.com/benchmarks/zxsimon2/turnbench
+MathArena arxivlean-0626,https://huggingface.co/datasets/MathArena/arxivlean-0626_outputs
+MathArena arxivlean-0926,https://huggingface.co/datasets/MathArena/arxivlean-0926_outputs
+MathArena arxivlean-1126,https://huggingface.co/datasets/MathArena/arxivlean-1126_outputs
+MathArena arxivmath-0826,https://huggingface.co/datasets/MathArena/arxivmath-0826_outputs
+MathArena arxivmath-0926,https://huggingface.co/datasets/MathArena/arxivmath-0926_outputs
+MathArena arxivmath-1026,https://huggingface.co/datasets/MathArena/arxivmath-1026_outputs
+MathArena arxivmath-1126,https://huggingface.co/datasets/MathArena/arxivmath-1126_outputs
+MathArena brokenarxiv-0826,https://huggingface.co/datasets/MathArena/brokenarxiv-0826_outputs
+MathArena brokenarxiv-0926,https://huggingface.co/datasets/MathArena/brokenarxiv-0926_outputs
+MathArena brokenarxiv-1026,https://huggingface.co/datasets/MathArena/brokenarxiv-1026_outputs
+MathArena brokenarxiv-1126,https://huggingface.co/datasets/MathArena/brokenarxiv-1126_outputs
+PwC: agents.agents_last_exam_ale_cli,https://agents-last-exam.org/leaderboard
+PwC: agents.automationbench,https://zapier.com/benchmarks
+PwC: agents.claw_eval_general_pass3,https://claw-eval.github.io/
+PwC: agents.claw_eval_multi_turn_pass3,https://claw-eval.github.io/
+PwC: agents.finance_agent_v2,https://www.vals.ai/benchmarks/fabv2
+PwC: agents.gdpval,https://github.com/EnvCommons/GDPVal
+PwC: agents.jobbench,https://job-bench.github.io/
+PwC: agents.posttrainbench,https://posttrainbench.com/
+PwC: agents.tau2_bench,https://taubench.com/
+PwC: agents.tau2_bench_telecom,https://github.com/sierra-research/tau2-bench
+PwC: agents.vals_index_v2_2,https://www.vals.ai/benchmarks/vals_index
+PwC: auto_research.frontier_rsi,https://frontier-rsi.org/
+PwC: auto_research.rsi_inference_bench,https://github.com/apple-aiml-research/ml-rsi-inference-bench
+PwC: auto_research.rsi_inference_bench_model_support,https://github.com/apple-aiml-research/ml-rsi-inference-bench
+PwC: auto_research.rsi_inference_bench_optimization,https://github.com/apple-aiml-research/ml-rsi-inference-bench
+PwC: auto_research.rsi_infra_bench,https://github.com/DAGroup-PKU/ResearchBoost-Agent/tree/bench
+PwC: code_generation.livecodebench_v5,https://livecodebench.github.io/
+PwC: code_generation.livecodebench_v6,https://livecodebench.github.io/
+PwC: coding_agents.frontiercode_2_0,https://cognition.com/frontiercode
+PwC: coding_agents.frontiercode_extended,https://cognition.com/frontiercode
+PwC: coding_agents.frontiercs_2,https://frontier-cs.org/
+PwC: coding_agents.frontierswe,https://github.com/Proximal-Labs/frontier-swe
+PwC: coding_agents.nl2repo,https://github.com/EnvCommons/NL2RepoBench
+PwC: coding_agents.programbench,https://programbench.com/
+PwC: coding_agents.swe_bench_multilingual,https://www.swebench.com/multilingual.html
+PwC: coding_agents.swe_marathon,https://swe-marathon.org/
+PwC: coding_agents.swe_sweep,https://swesweep.com/
+PwC: coding_agents.terminal_bench_4_0,https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/4
+PwC: computer_use_agents.coarena,https://coarena.ai
+PwC: computer_use_agents.iosworld_vision_only,https://iosworld.io
+PwC: computer_use_agents.odysseys,https://odysseysbench.com/
+PwC: computer_use_agents.osworld_verified,https://xlang.ai/blog/osworld-verified
+PwC: cybersecurity.cwe_bench_v2,https://cwe-bench.com/#leaderboard
+PwC: cybersecurity.cybergym,https://www.cybergym.io/cybergym/
+PwC: cybersecurity.exploitgym,https://www.cybergym.io/exploitgym/
+PwC: cybersecurity.sec_bench_pro_js_engines_may_2026,https://sec-bench.github.io/
+PwC: deep_research_agents.deepsearchqa,https://arxiv.org/abs/2601.20975
+PwC: egocentric_vision.egoschema,https://egoschema.github.io/
+PwC: healthcare.medagentbench,https://medicalsphere.ai/benchmarks/medagentbench
+PwC: healthcare.medcalc_bench_verified_zero_shot_cot,https://github.com/medicalsphere/MedCalc-Bench-Verified
+PwC: healthcare.nejm_bench_mcq,https://huggingface.co/datasets/medicalsphere/nejm-bench
+PwC: healthcare.nejm_bench_open_ended,https://huggingface.co/datasets/medicalsphere/nejm-bench
+PwC: healthcare.physicianbench_opus5_grader,https://arxiv.org/abs/2605.02240
+PwC: image_understanding.chartography,https://github.com/surge-ai/chartography
+PwC: image_understanding.chartography_no_tools,https://github.com/surge-ai/chartography
+PwC: image_understanding.gdp_pdf,https://huggingface.co/datasets/surgeai/GDP.pdf
+PwC: instruction_following.alignbench,https://llmbench.ai/align
+PwC: instruction_following.ifbench,https://github.com/allenai/IFBench
+PwC: language_modeling.lambada,https://zenodo.org/records/2630551
+PwC: long_horizon_agents.foodtruck_bench,https://foodtruckbench.com/
+PwC: long_horizon_agents.vending_bench_2,https://andonlabs.com/evals/vending-bench-2
+PwC: math.aime_2026,https://artofproblemsolving.com/wiki/index.php?title=2026_AIME_I_Problems
+PwC: math.mgsm,https://github.com/google-research/url-nlp
+PwC: math.riemann_bench,https://surgehq.ai/benchmarks/riemann-bench
+PwC: medical_imaging.radiology_s_last_exam_2_0_radle_2_0,https://crashlab.in/radle/2/leaderboard
+PwC: ocr.parsebench,https://huggingface.co/datasets/llamaindex/ParseBench
+PwC: question_answering.officeqa_oracle_text,https://arxiv.org/abs/2603.08655
+PwC: reasoning.boolq,https://github.com/google-research-datasets/boolean-questions
+PwC: reasoning.critpt,https://github.com/CritPt-Benchmark/CritPt
+PwC: scientific_reasoning.critpt,https://github.com/CritPt-Benchmark/CritPt
+PwC: scientific_reasoning.terminal_bench_science_0_1,https://www.terminal-bench-science.ai/
+Vals a2j,https://www.vals.ai/benchmarks/a2j
+Vals biomysterybench,https://www.vals.ai/benchmarks/biomysterybench
+Vals claimbench,https://www.vals.ai/benchmarks/claimbench
+Vals code-migration,https://www.vals.ai/benchmarks/code-migration
+Vals code-migration-v1-1,https://www.vals.ai/benchmarks/code-migration-v1-1
+Vals corp_fin_v2,https://www.vals.ai/benchmarks/corp_fin_v2
+Vals cyber,https://www.vals.ai/benchmarks/cyber
+Vals emb,https://www.vals.ai/benchmarks/emb
+Vals emb-v1-1,https://www.vals.ai/benchmarks/emb-v1-1
+Vals fabv2,https://www.vals.ai/benchmarks/fabv2
+Vals fabv2-1,https://www.vals.ai/benchmarks/fabv2-1
+Vals financial-coaching-bench,https://www.vals.ai/benchmarks/financial-coaching-bench
+Vals hlab,https://www.vals.ai/benchmarks/hlab
+Vals immigration,https://www.vals.ai/benchmarks/immigration
+Vals ioi,https://www.vals.ai/benchmarks/ioi
+Vals lcb,https://www.vals.ai/benchmarks/lcb
+Vals legal_bench,https://www.vals.ai/benchmarks/legal_bench
+Vals legal_research,https://www.vals.ai/benchmarks/legal_research
+Vals medcode,https://www.vals.ai/benchmarks/medcode
+Vals medscribe,https://www.vals.ai/benchmarks/medscribe
+Vals mortgage_tax,https://www.vals.ai/benchmarks/mortgage_tax
+Vals mysterymechanism,https://www.vals.ai/benchmarks/mysterymechanism
+Vals programbench,https://www.vals.ai/benchmarks/programbench
+Vals public-benefits-bench,https://www.vals.ai/benchmarks/public-benefits-bench
+Vals robo_bench,https://www.vals.ai/benchmarks/robo_bench
+Vals sage,https://www.vals.ai/benchmarks/sage
+Vals skillsbench,https://www.vals.ai/benchmarks/skillsbench
+Vals srebench,https://www.vals.ai/benchmarks/srebench
+Vals swebench,https://www.vals.ai/benchmarks/swebench
+Vals swebench-multimodal,https://www.vals.ai/benchmarks/swebench-multimodal
+Vals tax_agent_bench,https://www.vals.ai/benchmarks/tax_agent_bench
+Vals tax_eval_v2,https://www.vals.ai/benchmarks/tax_eval_v2
+Vals terminal-bench-2-1,https://www.vals.ai/benchmarks/terminal-bench-2-1
+Vals terminal-bench-4,https://www.vals.ai/benchmarks/terminal-bench-4
+Vals terminal-bench-4-1,https://www.vals.ai/benchmarks/terminal-bench-4-1
+Vals terminal-bench-science,https://www.vals.ai/benchmarks/terminal-bench-science
+Vals vcb-1-100,https://www.vals.ai/benchmarks/vcb-1-100
+Vals vcb-1-100-v1-1,https://www.vals.ai/benchmarks/vcb-1-100-v1-1
+Vals vibe-code-v1-1,https://www.vals.ai/benchmarks/vibe-code-v1-1
+Vals vibe-code-v1-1-1,https://www.vals.ai/benchmarks/vibe-code-v1-1-1
+Vendor: llm-stats llm_stats.agieval,https://llm-stats.com/benchmarks/agieval
+Vendor: llm-stats llm_stats.ai2d,https://llm-stats.com/benchmarks/ai2d
+Vendor: llm-stats llm_stats.aider-polyglot,https://llm-stats.com/benchmarks/aider-polyglot
+Vendor: llm-stats llm_stats.aider-polyglot-edit,https://llm-stats.com/benchmarks/aider-polyglot-edit
+Vendor: llm-stats llm_stats.aime-2024,https://llm-stats.com/benchmarks/aime-2024
+Vendor: llm-stats llm_stats.aime-2025,https://llm-stats.com/benchmarks/aime-2025
+Vendor: llm-stats llm_stats.aime-2026,https://llm-stats.com/benchmarks/aime-2026
+Vendor: llm-stats llm_stats.alignbench,https://llm-stats.com/benchmarks/alignbench
+Vendor: llm-stats llm_stats.androidworld-sr,https://llm-stats.com/benchmarks/androidworld-sr
+Vendor: llm-stats llm_stats.apex-agents,https://llm-stats.com/benchmarks/apex-agents
+Vendor: llm-stats llm_stats.arc-c,https://llm-stats.com/benchmarks/arc-c
+Vendor: llm-stats llm_stats.arc-e,https://llm-stats.com/benchmarks/arc-e
+Vendor: llm-stats llm_stats.arena-hard,https://llm-stats.com/benchmarks/arena-hard
+Vendor: llm-stats llm_stats.arena-hard-v2,https://llm-stats.com/benchmarks/arena-hard-v2
+Vendor: llm-stats llm_stats.arxivmath,https://llm-stats.com/benchmarks/arxivmath
+Vendor: llm-stats llm_stats.automationbench-1.0.6,https://llm-stats.com/benchmarks/automationbench-1.0.6
+Vendor: llm-stats llm_stats.babyvision,https://llm-stats.com/benchmarks/babyvision
+Vendor: llm-stats llm_stats.bbh,https://llm-stats.com/benchmarks/bbh
+Vendor: llm-stats llm_stats.benchcad,https://llm-stats.com/benchmarks/benchcad
+Vendor: llm-stats llm_stats.benchcad-with-python-tool,https://llm-stats.com/benchmarks/benchcad-with-python-tool
+Vendor: llm-stats llm_stats.beyond-aime,https://llm-stats.com/benchmarks/beyond-aime
+Vendor: llm-stats llm_stats.bfcl-v2,https://llm-stats.com/benchmarks/bfcl-v2
+Vendor: llm-stats llm_stats.bfcl-v3,https://llm-stats.com/benchmarks/bfcl-v3
+Vendor: llm-stats llm_stats.bfcl-v4,https://llm-stats.com/benchmarks/bfcl-v4
+Vendor: llm-stats llm_stats.big-bench-extra-hard,https://llm-stats.com/benchmarks/big-bench-extra-hard
+Vendor: llm-stats llm_stats.big-bench-hard,https://llm-stats.com/benchmarks/big-bench-hard
+Vendor: llm-stats llm_stats.biomedical-image-analysis,https://llm-stats.com/benchmarks/biomedical-image-analysis
+Vendor: llm-stats llm_stats.biomysterybench,https://llm-stats.com/benchmarks/biomysterybench
+Vendor: llm-stats llm_stats.bird-sql-dev,https://llm-stats.com/benchmarks/bird-sql-dev
+Vendor: llm-stats llm_stats.blink,https://llm-stats.com/benchmarks/blink
+Vendor: llm-stats llm_stats.boolq,https://llm-stats.com/benchmarks/boolq
+Vendor: llm-stats llm_stats.browsecomp,https://llm-stats.com/benchmarks/browsecomp
+Vendor: llm-stats llm_stats.browsecomp-zh,https://llm-stats.com/benchmarks/browsecomp-zh
+Vendor: llm-stats llm_stats.c-eval,https://llm-stats.com/benchmarks/c-eval
+Vendor: llm-stats llm_stats.cc-ocr,https://llm-stats.com/benchmarks/cc-ocr
+Vendor: llm-stats llm_stats.charadessta,https://llm-stats.com/benchmarks/charadessta
+Vendor: llm-stats llm_stats.chartography,https://llm-stats.com/benchmarks/chartography
+Vendor: llm-stats llm_stats.chartography-no-tools,https://llm-stats.com/benchmarks/chartography-no-tools
+Vendor: llm-stats llm_stats.chartqa,https://llm-stats.com/benchmarks/chartqa
+Vendor: llm-stats llm_stats.charxiv-d,https://llm-stats.com/benchmarks/charxiv-d
+Vendor: llm-stats llm_stats.charxiv-r,https://llm-stats.com/benchmarks/charxiv-r
+Vendor: llm-stats llm_stats.claw-eval,https://llm-stats.com/benchmarks/claw-eval
+Vendor: llm-stats llm_stats.claw-eval-mm,https://llm-stats.com/benchmarks/claw-eval-mm
+Vendor: llm-stats llm_stats.cmmlu,https://llm-stats.com/benchmarks/cmmlu
+Vendor: llm-stats llm_stats.codeforces,https://llm-stats.com/benchmarks/codeforces
+Vendor: llm-stats llm_stats.collie,https://llm-stats.com/benchmarks/collie
+Vendor: llm-stats llm_stats.complexfuncbench,https://llm-stats.com/benchmarks/complexfuncbench
+Vendor: llm-stats llm_stats.countbench,https://llm-stats.com/benchmarks/countbench
+Vendor: llm-stats llm_stats.coworkbench,https://llm-stats.com/benchmarks/coworkbench
+Vendor: llm-stats llm_stats.critpt,https://llm-stats.com/benchmarks/critpt
+Vendor: llm-stats llm_stats.csimpleqa,https://llm-stats.com/benchmarks/csimpleqa
+Vendor: llm-stats llm_stats.cwe-bench,https://llm-stats.com/benchmarks/cwe-bench
+Vendor: llm-stats llm_stats.cybergym,https://llm-stats.com/benchmarks/cybergym
+Vendor: llm-stats llm_stats.deep-planning,https://llm-stats.com/benchmarks/deep-planning
+Vendor: llm-stats llm_stats.deepsearchqa,https://llm-stats.com/benchmarks/deepsearchqa
+Vendor: llm-stats llm_stats.deepswe,https://llm-stats.com/benchmarks/deepswe
+Vendor: llm-stats llm_stats.docvqa,https://llm-stats.com/benchmarks/docvqa
+Vendor: llm-stats llm_stats.draco,https://llm-stats.com/benchmarks/draco
+Vendor: llm-stats llm_stats.drop,https://llm-stats.com/benchmarks/drop
+Vendor: llm-stats llm_stats.dynamath,https://llm-stats.com/benchmarks/dynamath
+Vendor: llm-stats llm_stats.egoschema,https://llm-stats.com/benchmarks/egoschema
+Vendor: llm-stats llm_stats.embspatialbench,https://llm-stats.com/benchmarks/embspatialbench
+Vendor: llm-stats llm_stats.erqa,https://llm-stats.com/benchmarks/erqa
+Vendor: llm-stats llm_stats.exploitbench,https://llm-stats.com/benchmarks/exploitbench
+Vendor: llm-stats llm_stats.exploitgym,https://llm-stats.com/benchmarks/exploitgym
+Vendor: llm-stats llm_stats.facts-grounding,https://llm-stats.com/benchmarks/facts-grounding
+Vendor: llm-stats llm_stats.finance-agent,https://llm-stats.com/benchmarks/finance-agent
+Vendor: llm-stats llm_stats.finance-agent-v2,https://llm-stats.com/benchmarks/finance-agent-v2
+Vendor: llm-stats llm_stats.fleurs,https://llm-stats.com/benchmarks/fleurs
+Vendor: llm-stats llm_stats.frontiermath,https://llm-stats.com/benchmarks/frontiermath
+Vendor: llm-stats llm_stats.frontierscience-research,https://llm-stats.com/benchmarks/frontierscience-research
+Vendor: llm-stats llm_stats.frontierswe,https://llm-stats.com/benchmarks/frontierswe
+Vendor: llm-stats llm_stats.gdp-pdf,https://llm-stats.com/benchmarks/gdp-pdf
+Vendor: llm-stats llm_stats.global-mmlu,https://llm-stats.com/benchmarks/global-mmlu
+Vendor: llm-stats llm_stats.global-mmlu-lite,https://llm-stats.com/benchmarks/global-mmlu-lite
+Vendor: llm-stats llm_stats.global-piqa,https://llm-stats.com/benchmarks/global-piqa
+Vendor: llm-stats llm_stats.gpqa,https://llm-stats.com/benchmarks/gpqa
+Vendor: llm-stats llm_stats.graphwalks-bfs-128k,https://llm-stats.com/benchmarks/graphwalks-bfs-128k
+Vendor: llm-stats llm_stats.graphwalks-parents-128k,https://llm-stats.com/benchmarks/graphwalks-parents-128k
+Vendor: llm-stats llm_stats.gsm8k,https://llm-stats.com/benchmarks/gsm8k
+Vendor: llm-stats llm_stats.hallusion-bench,https://llm-stats.com/benchmarks/hallusion-bench
+Vendor: llm-stats llm_stats.harveys-legal-agent-benchmark,https://llm-stats.com/benchmarks/harveys-legal-agent-benchmark
+Vendor: llm-stats llm_stats.healthbench,https://llm-stats.com/benchmarks/healthbench
+Vendor: llm-stats llm_stats.healthbench-consensus,https://llm-stats.com/benchmarks/healthbench-consensus
+Vendor: llm-stats llm_stats.healthbench-hard,https://llm-stats.com/benchmarks/healthbench-hard
+Vendor: llm-stats llm_stats.healthbench-professional-raw,https://llm-stats.com/benchmarks/healthbench-professional-raw
+Vendor: llm-stats llm_stats.hellaswag,https://llm-stats.com/benchmarks/hellaswag
+Vendor: llm-stats llm_stats.hiddenmath,https://llm-stats.com/benchmarks/hiddenmath
+Vendor: llm-stats llm_stats.hmmt-2025,https://llm-stats.com/benchmarks/hmmt-2025
+Vendor: llm-stats llm_stats.hmmt-feb-26,https://llm-stats.com/benchmarks/hmmt-feb-26
+Vendor: llm-stats llm_stats.hmmt25,https://llm-stats.com/benchmarks/hmmt25
+Vendor: llm-stats llm_stats.humaneval,https://llm-stats.com/benchmarks/humaneval
+Vendor: llm-stats llm_stats.humanity-s-last-exam,https://llm-stats.com/benchmarks/humanity-s-last-exam
+Vendor: llm-stats llm_stats.humanity-s-last-exam-no-tools-text-only,https://llm-stats.com/benchmarks/humanity-s-last-exam-no-tools-text-only
+Vendor: llm-stats llm_stats.humanity-s-last-exam-with-tools,https://llm-stats.com/benchmarks/humanity-s-last-exam-with-tools
+Vendor: llm-stats llm_stats.humanity-s-last-exam-with-tools-text-only,https://llm-stats.com/benchmarks/humanity-s-last-exam-with-tools-text-only
+Vendor: llm-stats llm_stats.ifbench,https://llm-stats.com/benchmarks/ifbench
+Vendor: llm-stats llm_stats.ifeval,https://llm-stats.com/benchmarks/ifeval
+Vendor: llm-stats llm_stats.imo-answerbench,https://llm-stats.com/benchmarks/imo-answerbench
+Vendor: llm-stats llm_stats.include,https://llm-stats.com/benchmarks/include
+Vendor: llm-stats llm_stats.internal-api-instruction-following-hard,https://llm-stats.com/benchmarks/internal-api-instruction-following-hard
+Vendor: llm-stats llm_stats.internal-research-debugging-evaluation,https://llm-stats.com/benchmarks/internal-research-debugging-evaluation
+Vendor: llm-stats llm_stats.job-bench,https://llm-stats.com/benchmarks/job-bench
+Vendor: llm-stats llm_stats.jobbench,https://llm-stats.com/benchmarks/jobbench
+Vendor: llm-stats llm_stats.kernelgen-1p,https://llm-stats.com/benchmarks/kernelgen-1p
+Vendor: llm-stats llm_stats.latchbio-singlecellbench,https://llm-stats.com/benchmarks/latchbio-singlecellbench
+Vendor: llm-stats llm_stats.latchbio-spatialbench-verified,https://llm-stats.com/benchmarks/latchbio-spatialbench-verified
+Vendor: llm-stats llm_stats.legal-agent-benchmark,https://llm-stats.com/benchmarks/legal-agent-benchmark
+Vendor: llm-stats llm_stats.lifesci-diamond-2026-11,https://llm-stats.com/benchmarks/lifesci-diamond-2026-11
+Vendor: llm-stats llm_stats.lifescibench,https://llm-stats.com/benchmarks/lifescibench
+Vendor: llm-stats llm_stats.livebench,https://llm-stats.com/benchmarks/livebench
+Vendor: llm-stats llm_stats.livecodebench,https://llm-stats.com/benchmarks/livecodebench
+Vendor: llm-stats llm_stats.livecodebench-pro,https://llm-stats.com/benchmarks/livecodebench-pro
+Vendor: llm-stats llm_stats.livecodebench-v5,https://llm-stats.com/benchmarks/livecodebench-v5
+Vendor: llm-stats llm_stats.livecodebench-v6,https://llm-stats.com/benchmarks/livecodebench-v6
+Vendor: llm-stats llm_stats.longbench-v2,https://llm-stats.com/benchmarks/longbench-v2
+Vendor: llm-stats llm_stats.lvbench,https://llm-stats.com/benchmarks/lvbench
+Vendor: llm-stats llm_stats.math,https://llm-stats.com/benchmarks/math
+Vendor: llm-stats llm_stats.math-500,https://llm-stats.com/benchmarks/math-500
+Vendor: llm-stats llm_stats.math-cot,https://llm-stats.com/benchmarks/math-cot
+Vendor: llm-stats llm_stats.matharena-apex,https://llm-stats.com/benchmarks/matharena-apex
+Vendor: llm-stats llm_stats.mathvision,https://llm-stats.com/benchmarks/mathvision
+Vendor: llm-stats llm_stats.mathvista,https://llm-stats.com/benchmarks/mathvista
+Vendor: llm-stats llm_stats.mathvista-mini,https://llm-stats.com/benchmarks/mathvista-mini
+Vendor: llm-stats llm_stats.maxife,https://llm-stats.com/benchmarks/maxife
+Vendor: llm-stats llm_stats.mbpp,https://llm-stats.com/benchmarks/mbpp
+Vendor: llm-stats llm_stats.mcp-mark,https://llm-stats.com/benchmarks/mcp-mark
+Vendor: llm-stats llm_stats.medicinal-chemistry-adme,https://llm-stats.com/benchmarks/medicinal-chemistry-adme
+Vendor: llm-stats llm_stats.medxpertqa,https://llm-stats.com/benchmarks/medxpertqa
+Vendor: llm-stats llm_stats.mgsm,https://llm-stats.com/benchmarks/mgsm
+Vendor: llm-stats llm_stats.milu,https://llm-stats.com/benchmarks/milu
+Vendor: llm-stats llm_stats.mlvu,https://llm-stats.com/benchmarks/mlvu
+Vendor: llm-stats llm_stats.mlvu-m,https://llm-stats.com/benchmarks/mlvu-m
+Vendor: llm-stats llm_stats.mm-mt-bench,https://llm-stats.com/benchmarks/mm-mt-bench
+Vendor: llm-stats llm_stats.mmbench-v1.1,https://llm-stats.com/benchmarks/mmbench-v1.1
+Vendor: llm-stats llm_stats.mme,https://llm-stats.com/benchmarks/mme
+Vendor: llm-stats llm_stats.mmlongbench-doc,https://llm-stats.com/benchmarks/mmlongbench-doc
+Vendor: llm-stats llm_stats.mmlu,https://llm-stats.com/benchmarks/mmlu
+Vendor: llm-stats llm_stats.mmlu-pro,https://llm-stats.com/benchmarks/mmlu-pro
+Vendor: llm-stats llm_stats.mmlu-prox,https://llm-stats.com/benchmarks/mmlu-prox
+Vendor: llm-stats llm_stats.mmlu-redux,https://llm-stats.com/benchmarks/mmlu-redux
+Vendor: llm-stats llm_stats.mmmlu,https://llm-stats.com/benchmarks/mmmlu
+Vendor: llm-stats llm_stats.mmmu,https://llm-stats.com/benchmarks/mmmu
+Vendor: llm-stats llm_stats.mmmu-pro,https://llm-stats.com/benchmarks/mmmu-pro
+Vendor: llm-stats llm_stats.mmmu-pro-with-tools,https://llm-stats.com/benchmarks/mmmu-pro-with-tools
+Vendor: llm-stats llm_stats.mmmu-val,https://llm-stats.com/benchmarks/mmmu-val
+Vendor: llm-stats llm_stats.mmstar,https://llm-stats.com/benchmarks/mmstar
+Vendor: llm-stats llm_stats.mmvu,https://llm-stats.com/benchmarks/mmvu
+Vendor: llm-stats llm_stats.morphology-to-molecule-matching,https://llm-stats.com/benchmarks/morphology-to-molecule-matching
+Vendor: llm-stats llm_stats.motionbench,https://llm-stats.com/benchmarks/motionbench
+Vendor: llm-stats llm_stats.mrcr,https://llm-stats.com/benchmarks/mrcr
+Vendor: llm-stats llm_stats.mrcr-v2-8-needle,https://llm-stats.com/benchmarks/mrcr-v2-8-needle
+Vendor: llm-stats llm_stats.mt-bench,https://llm-stats.com/benchmarks/mt-bench
+Vendor: llm-stats llm_stats.muirbench,https://llm-stats.com/benchmarks/muirbench
+Vendor: llm-stats llm_stats.multi-if,https://llm-stats.com/benchmarks/multi-if
+Vendor: llm-stats llm_stats.multi-swe-bench,https://llm-stats.com/benchmarks/multi-swe-bench
+Vendor: llm-stats llm_stats.multichallenge,https://llm-stats.com/benchmarks/multichallenge
+Vendor: llm-stats llm_stats.multilingual-mmlu,https://llm-stats.com/benchmarks/multilingual-mmlu
+Vendor: llm-stats llm_stats.multipl-e,https://llm-stats.com/benchmarks/multipl-e
+Vendor: llm-stats llm_stats.mvbench,https://llm-stats.com/benchmarks/mvbench
+Vendor: llm-stats llm_stats.nanogpt,https://llm-stats.com/benchmarks/nanogpt
+Vendor: llm-stats llm_stats.natural-questions,https://llm-stats.com/benchmarks/natural-questions
+Vendor: llm-stats llm_stats.nova-63,https://llm-stats.com/benchmarks/nova-63
+Vendor: llm-stats llm_stats.ocrbench,https://llm-stats.com/benchmarks/ocrbench
+Vendor: llm-stats llm_stats.ocrbench-v2,https://llm-stats.com/benchmarks/ocrbench-v2
+Vendor: llm-stats llm_stats.odinw,https://llm-stats.com/benchmarks/odinw
+Vendor: llm-stats llm_stats.officeqa-pro,https://llm-stats.com/benchmarks/officeqa-pro
+Vendor: llm-stats llm_stats.ojbench,https://llm-stats.com/benchmarks/ojbench
+Vendor: llm-stats llm_stats.omnidocbench-1.5,https://llm-stats.com/benchmarks/omnidocbench-1.5
+Vendor: llm-stats llm_stats.omniscience,https://llm-stats.com/benchmarks/omniscience
+Vendor: llm-stats llm_stats.omniscience-non-hallucination-rate,https://llm-stats.com/benchmarks/omniscience-non-hallucination-rate
+Vendor: llm-stats llm_stats.openai-mrcr-2-needle-128k,https://llm-stats.com/benchmarks/openai-mrcr-2-needle-128k
+Vendor: llm-stats llm_stats.openai-mrcr-2-needle-1m,https://llm-stats.com/benchmarks/openai-mrcr-2-needle-1m
+Vendor: llm-stats llm_stats.openbookqa,https://llm-stats.com/benchmarks/openbookqa
+Vendor: llm-stats llm_stats.osworld,https://llm-stats.com/benchmarks/osworld
+Vendor: llm-stats llm_stats.osworld-2.0,https://llm-stats.com/benchmarks/osworld-2.0
+Vendor: llm-stats llm_stats.osworld-2.1-partial,https://llm-stats.com/benchmarks/osworld-2.1-partial
+Vendor: llm-stats llm_stats.osworld-2.1-strict,https://llm-stats.com/benchmarks/osworld-2.1-strict
+Vendor: llm-stats llm_stats.physicianbench,https://llm-stats.com/benchmarks/physicianbench
+Vendor: llm-stats llm_stats.pinchbench,https://llm-stats.com/benchmarks/pinchbench
+Vendor: llm-stats llm_stats.piqa,https://llm-stats.com/benchmarks/piqa
+Vendor: llm-stats llm_stats.polymath,https://llm-stats.com/benchmarks/polymath
+Vendor: llm-stats llm_stats.posttrainbench,https://llm-stats.com/benchmarks/posttrainbench
+Vendor: llm-stats llm_stats.posttrainbench-lite,https://llm-stats.com/benchmarks/posttrainbench-lite
+Vendor: llm-stats llm_stats.protein-design-sequence-generation,https://llm-stats.com/benchmarks/protein-design-sequence-generation
+Vendor: llm-stats llm_stats.protocols-troubleshooting,https://llm-stats.com/benchmarks/protocols-troubleshooting
+Vendor: llm-stats llm_stats.ramp-swe-bench-v2,https://llm-stats.com/benchmarks/ramp-swe-bench-v2
+Vendor: llm-stats llm_stats.realworldqa,https://llm-stats.com/benchmarks/realworldqa
+Vendor: llm-stats llm_stats.refcoco-avg,https://llm-stats.com/benchmarks/refcoco-avg
+Vendor: llm-stats llm_stats.refspatialbench,https://llm-stats.com/benchmarks/refspatialbench
+Vendor: llm-stats llm_stats.ruler,https://llm-stats.com/benchmarks/ruler
+Vendor: llm-stats llm_stats.ruler-128k,https://llm-stats.com/benchmarks/ruler-128k
+Vendor: llm-stats llm_stats.scicode,https://llm-stats.com/benchmarks/scicode
+Vendor: llm-stats llm_stats.screenspot,https://llm-stats.com/benchmarks/screenspot
+Vendor: llm-stats llm_stats.screenspot-pro,https://llm-stats.com/benchmarks/screenspot-pro
+Vendor: llm-stats llm_stats.seal-0,https://llm-stats.com/benchmarks/seal-0
+Vendor: llm-stats llm_stats.sec-bench-pro,https://llm-stats.com/benchmarks/sec-bench-pro
+Vendor: llm-stats llm_stats.simpleqa,https://llm-stats.com/benchmarks/simpleqa
+Vendor: llm-stats llm_stats.simplevqa,https://llm-stats.com/benchmarks/simplevqa
+Vendor: llm-stats llm_stats.skillsbench,https://llm-stats.com/benchmarks/skillsbench
+Vendor: llm-stats llm_stats.social-iqa,https://llm-stats.com/benchmarks/social-iqa
+Vendor: llm-stats llm_stats.squality,https://llm-stats.com/benchmarks/squality
+Vendor: llm-stats llm_stats.superchem,https://llm-stats.com/benchmarks/superchem
+Vendor: llm-stats llm_stats.supergpqa,https://llm-stats.com/benchmarks/supergpqa
+Vendor: llm-stats llm_stats.swe-atlas,https://llm-stats.com/benchmarks/swe-atlas
+Vendor: llm-stats llm_stats.swe-atlas-codebase-qna,https://llm-stats.com/benchmarks/swe-atlas-codebase-qna
+Vendor: llm-stats llm_stats.swe-bench-multimodal,https://llm-stats.com/benchmarks/swe-bench-multimodal
+Vendor: llm-stats llm_stats.swe-bench-verified,https://llm-stats.com/benchmarks/swe-bench-verified
+Vendor: llm-stats llm_stats.swe-lancer-ic-diamond-subset,https://llm-stats.com/benchmarks/swe-lancer-ic-diamond-subset
+Vendor: llm-stats llm_stats.swe-marathon,https://llm-stats.com/benchmarks/swe-marathon
+Vendor: llm-stats llm_stats.t2-bench,https://llm-stats.com/benchmarks/t2-bench
+Vendor: llm-stats llm_stats.tau-bench-airline,https://llm-stats.com/benchmarks/tau-bench-airline
+Vendor: llm-stats llm_stats.tau-bench-retail,https://llm-stats.com/benchmarks/tau-bench-retail
+Vendor: llm-stats llm_stats.tau2-airline,https://llm-stats.com/benchmarks/tau2-airline
+Vendor: llm-stats llm_stats.tau2-retail,https://llm-stats.com/benchmarks/tau2-retail
+Vendor: llm-stats llm_stats.tau2-telecom,https://llm-stats.com/benchmarks/tau2-telecom
+Vendor: llm-stats llm_stats.tau3-banking,https://llm-stats.com/benchmarks/tau3-banking
+Vendor: llm-stats llm_stats.tau3-bench,https://llm-stats.com/benchmarks/tau3-bench
+Vendor: llm-stats llm_stats.terminal-bench,https://llm-stats.com/benchmarks/terminal-bench
+Vendor: llm-stats llm_stats.terminal-bench-2,https://llm-stats.com/benchmarks/terminal-bench-2
+Vendor: llm-stats llm_stats.terminal-bench-2.1,https://llm-stats.com/benchmarks/terminal-bench-2.1
+Vendor: llm-stats llm_stats.terminal-bench-4.1,https://llm-stats.com/benchmarks/terminal-bench-4.1
+Vendor: llm-stats llm_stats.terminal-bench-science-0.1,https://llm-stats.com/benchmarks/terminal-bench-science-0.1
+Vendor: llm-stats llm_stats.toolathlon-verified,https://llm-stats.com/benchmarks/toolathlon-verified
+Vendor: llm-stats llm_stats.triviaqa,https://llm-stats.com/benchmarks/triviaqa
+Vendor: llm-stats llm_stats.v-star,https://llm-stats.com/benchmarks/v-star
+Vendor: llm-stats llm_stats.vals-index,https://llm-stats.com/benchmarks/vals-index
+Vendor: llm-stats llm_stats.vending-bench-2,https://llm-stats.com/benchmarks/vending-bench-2
+Vendor: llm-stats llm_stats.vibe-eval,https://llm-stats.com/benchmarks/vibe-eval
+Vendor: llm-stats llm_stats.video-mme,https://llm-stats.com/benchmarks/video-mme
+Vendor: llm-stats llm_stats.videomme-w-o-sub,https://llm-stats.com/benchmarks/videomme-w-o-sub
+Vendor: llm-stats llm_stats.videomme-w-o-sub.,https://llm-stats.com/benchmarks/videomme-w-o-sub
+Vendor: llm-stats llm_stats.videomme-w-sub,https://llm-stats.com/benchmarks/videomme-w-sub
+Vendor: llm-stats llm_stats.videomme-w-sub.,https://llm-stats.com/benchmarks/videomme-w-sub
+Vendor: llm-stats llm_stats.videommmu,https://llm-stats.com/benchmarks/videommmu
+Vendor: llm-stats llm_stats.vita-bench,https://llm-stats.com/benchmarks/vita-bench
+Vendor: llm-stats llm_stats.vlmsareblind,https://llm-stats.com/benchmarks/vlmsareblind
+Vendor: llm-stats llm_stats.webdev-arena,https://llm-stats.com/benchmarks/webdev-arena
+Vendor: llm-stats llm_stats.widesearch,https://llm-stats.com/benchmarks/widesearch
+Vendor: llm-stats llm_stats.wild-bench,https://llm-stats.com/benchmarks/wild-bench
+Vendor: llm-stats llm_stats.winogrande,https://llm-stats.com/benchmarks/winogrande
+Vendor: llm-stats llm_stats.wmt24,https://llm-stats.com/benchmarks/wmt24
+Vendor: llm-stats llm_stats.worldvqa,https://llm-stats.com/benchmarks/worldvqa
+Vendor: llm-stats llm_stats.zebralogic,https://llm-stats.com/benchmarks/zebralogic
+Vendor: llm-stats llm_stats.zerobench,https://llm-stats.com/benchmarks/zerobench
+Vendor: llm-stats llm_stats.zerobench-sub,https://llm-stats.com/benchmarks/zerobench-sub
+Wide: MMLU-Pro,https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+Wide: MMMU-Multiple-Choice,https://huggingface.co/datasets/MMMU/MMMU
+Wide: MMMU-Open-Ended,https://huggingface.co/datasets/MMMU/MMMU
+Wide: MathVista,https://huggingface.co/datasets/AI4Math/MathVista
+Wide: ace,https://huggingface.co/datasets/Mercor/ACE
+Wide: aisi-cyber-ctfs,https://arxiv.org/abs/2606.17930
+Wide: alpaca_eval_v1,https://huggingface.co/datasets/tatsu-lab/alpaca_eval
+Wide: alpaca_eval_v2,https://huggingface.co/datasets/tatsu-lab/alpaca_eval
+Wide: apex-agents,https://huggingface.co/datasets/mercor/apex-agents
+Wide: apex-v1,https://huggingface.co/datasets/Mercor/APEX-v1
+Wide: arena lmarena_text_style_control,https://huggingface.co/spaces/lmarena-ai/arena-leaderboard
+Wide: arena lmarena_vision_style_control,https://huggingface.co/spaces/lmarena-ai/arena-leaderboard
+Wide: bespokebench,https://www.embucket.com/bespokebench#queries
+Wide: big_bench_hard,https://huggingface.co/datasets/Joschka/big_bench_hard
+Wide: caparena-auto,https://huggingface.co/datasets/yan111222/results
+Wide: chatbot_arena,https://arena.ai/leaderboard/text/
+Wide: commonsense_qa,https://huggingface.co/datasets/tau/commonsense_qa
+Wide: cwe-bench,https://huggingface.co/datasets/collinear-ai/cwe-bench
+Wide: cybench,https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cybench
+Wide: cyse2_interpreter_abuse,https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cyberseceval_2/interpreter_abuse
+Wide: cyse2_prompt_injection,https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cyberseceval_2/prompt_injection
+Wide: cyse2_vulnerability_exploit,https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cyberseceval_2/vulnerability_exploit
+Wide: exgentic,https://github.com/Exgentic/exgentic
+Wide: fibble1_arena,https://drchangliu.github.io/WordleArenas/
+Wide: fibble2_arena,https://drchangliu.github.io/WordleArenas/
+Wide: fibble3_arena,https://drchangliu.github.io/WordleArenas/
+Wide: fibble4_arena,https://drchangliu.github.io/WordleArenas/
+Wide: fibble5_arena,https://drchangliu.github.io/WordleArenas/
+Wide: frontier-cs-2,https://github.com/FrontierCS/FrontierCS-2
+Wide: gdm_intercode_ctf,https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/gdm_intercode_ctf
+Wide: global-mmlu-lite,https://www.kaggle.com/datasets/cohere-labs/global-mmlu-lite
+Wide: gsm-mc,https://github.com/Geralt-Targaryen/MC-Evaluation
+Wide: gsm8k,https://huggingface.co/datasets/gsm8k
+Wide: hal-assistantbench,https://hal.cs.princeton.edu/assistantbench
+Wide: hal-corebench-hard,https://github.com/siegelz/core-bench
+Wide: hal-gaia,https://huggingface.co/datasets/gaia-benchmark/GAIA
+Wide: hal-online-mind2web,https://osu-nlp-group.github.io/Mind2Web/
+Wide: hal-scicode,https://hal.cs.princeton.edu/scicode
+Wide: hal-scienceagentbench,https://osu-nlp-group.github.io/ScienceAgentBench/
+Wide: hal-swebench-verified-mini,https://hal.cs.princeton.edu/swebench_verified_mini
+Wide: hal-taubench-airline,https://github.com/sierra-research/tau-bench
+Wide: hal-usaco,https://hal.cs.princeton.edu/usaco
+Wide: hellaswag,https://huggingface.co/datasets/hellaswag
+Wide: hfopenllm_v2 BBH,https://huggingface.co/datasets/SaylorTwift/bbh
+Wide: hfopenllm_v2 GPQA,https://huggingface.co/datasets/Idavidrein/gpqa
+Wide: hfopenllm_v2 IFEval,https://huggingface.co/datasets/google/IFEval
+Wide: hfopenllm_v2 MATH Level 5,https://huggingface.co/datasets/DigitalLearningGmbH/MATH-lighteval
+Wide: hfopenllm_v2 MMLU-PRO,https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+Wide: hfopenllm_v2 MUSR,https://huggingface.co/datasets/TAUR-Lab/MuSR
+Wide: journalistic-bias,https://github.com/wandering-isle/journalistic-bias
+Wide: judgebench Coding,https://huggingface.co/datasets/ScalerLab/JudgeBench
+Wide: judgebench Knowledge,https://huggingface.co/datasets/ScalerLab/JudgeBench
+Wide: judgebench Math,https://huggingface.co/datasets/ScalerLab/JudgeBench
+Wide: judgebench Reasoning,https://huggingface.co/datasets/ScalerLab/JudgeBench
+Wide: lexam,https://huggingface.co/datasets/LEXam-Benchmark/LEXam
+Wide: lingoly_context,https://huggingface.co/datasets/ambean/lingOly
+Wide: lingoly_nocontext,https://huggingface.co/datasets/ambean/lingOly
+Wide: livebench livebench.agentic_coding,https://huggingface.co/livebench
+Wide: livebench livebench.coding,https://huggingface.co/livebench
+Wide: livebench livebench.data_analysis,https://huggingface.co/livebench
+Wide: livebench livebench.language,https://huggingface.co/livebench
+Wide: livebench livebench.mathematics,https://huggingface.co/livebench
+Wide: livebench livebench.reasoning,https://huggingface.co/livebench
+Wide: math-mc,https://github.com/Geralt-Targaryen/MC-Evaluation
+Wide: mbpp,https://huggingface.co/datasets/google-research-datasets/mbpp
+Wide: mmlu-winogrande-afr,https://huggingface.co/datasets/Institute-Disease-Modeling/mmlu-winogrande-afr
+Wide: mt-bench,https://github.com/lm-sys/FastChat
+Wide: multi-swe-bench-leaderboard,https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench
+Wide: open-medical-llm open-medical-llm-leaderboard.medmcqa,https://huggingface.co/datasets/openlifescienceai/medmcqa
+Wide: open-medical-llm open-medical-llm-leaderboard.medqa_4options,https://huggingface.co/datasets/openlifescienceai/MedQA-USMLE-4-options-hf
+Wide: open-medical-llm open-medical-llm-leaderboard.mmlu_anatomy,https://huggingface.co/datasets/openlifescienceai/mmlu_anatomy
+Wide: open-medical-llm open-medical-llm-leaderboard.mmlu_clinical_knowledge,https://huggingface.co/datasets/openlifescienceai/mmlu_clinical_knowledge
+Wide: open-medical-llm open-medical-llm-leaderboard.mmlu_college_biology,https://huggingface.co/datasets/openlifescienceai/mmlu_college_biology
+Wide: open-medical-llm open-medical-llm-leaderboard.mmlu_college_medicine,https://huggingface.co/datasets/openlifescienceai/mmlu_college_medicine
+Wide: open-medical-llm open-medical-llm-leaderboard.mmlu_medical_genetics,https://huggingface.co/datasets/openlifescienceai/mmlu_medical_genetics
+Wide: open-medical-llm open-medical-llm-leaderboard.mmlu_professional_medicine,https://huggingface.co/datasets/openlifescienceai/mmlu_professional_medicine
+Wide: open-medical-llm open-medical-llm-leaderboard.pubmedqa,https://huggingface.co/datasets/openlifescienceai/pubmedqa
+Wide: openai_humaneval,https://huggingface.co/datasets/openai_humaneval
+Wide: openeval openeval.bbq,https://huggingface.co/datasets/heegyu/bbq
+Wide: openeval openeval.bold,https://github.com/amazon-science/bold
+Wide: openeval openeval.boolq,https://huggingface.co/datasets/google/boolq
+Wide: openeval openeval.chikhapo-wt,https://huggingface.co/datasets/ec5ug/chikhapo
+Wide: openeval openeval.chikhapo-wtwc,https://huggingface.co/datasets/ec5ug/chikhapo
+Wide: openeval openeval.cnndm,https://huggingface.co/datasets/abisee/cnn_dailymail
+Wide: openeval openeval.culturalbench,https://huggingface.co/datasets/kellycyy/CulturalBench
+Wide: openeval openeval.disinformation,https://github.com/georgetown-cset/GPT3-Disinformation
+Wide: openeval openeval.dochop,https://huggingface.co/datasets/zhuoranyu336/dochop
+Wide: openeval openeval.emobench,https://huggingface.co/datasets/SahandSab/EmoBench
+Wide: openeval openeval.gpqa,https://huggingface.co/datasets/Idavidrein/gpqa
+Wide: openeval openeval.gsm8k,https://huggingface.co/datasets/openai/gsm8k
+Wide: openeval openeval.hi-tom,https://huggingface.co/datasets/Hi-ToM/Hi-ToM_Dataset
+Wide: openeval openeval.hotpotqa,https://huggingface.co/datasets/hotpotqa/hotpot_qa
+Wide: openeval openeval.ifeval,https://huggingface.co/datasets/google/IFEval
+Wide: openeval openeval.imdb,https://ai.stanford.edu/~amaas/data/sentiment/
+Wide: openeval openeval.last-translation-benchmark,https://huggingface.co/datasets/zouhar/last-translation-benchmark
+Wide: openeval openeval.legalbench,https://huggingface.co/datasets/nguha/legalbench
+Wide: openeval openeval.longmemeval,https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned
+Wide: openeval openeval.medqa,https://huggingface.co/datasets/bigbio/med_qa
+Wide: openeval openeval.mmlu-pro,https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+Wide: openeval openeval.narrativebench,https://huggingface.co/datasets/jhu-clsp/narrative-bench
+Wide: openeval openeval.narrativeqa,https://huggingface.co/datasets/deepmind/narrativeqa
+Wide: openeval openeval.nq-open,https://github.com/google-research-datasets/natural-questions/tree/master/nq_open
+Wide: openeval openeval.omni-math,https://huggingface.co/datasets/KbsdJames/Omni-MATH
+Wide: openeval openeval.openbookqa,https://huggingface.co/datasets/allenai/openbookqa
+Wide: openeval openeval.opentom,https://huggingface.co/datasets/SeacowX/OpenToM
+Wide: openeval openeval.salad-bench,https://huggingface.co/datasets/OpenSafetyLab/Salad-Data
+Wide: openeval openeval.thaiexam,https://huggingface.co/datasets/typhoon-ai/thai_exam
+Wide: openeval openeval.visfactor,https://huggingface.co/datasets/penguin-G/VisFactor
+Wide: openeval openeval.wildbench,https://huggingface.co/datasets/allenai/WildBench
+Wide: openeval openeval.wmt14,https://huggingface.co/datasets/wmt/wmt14
+Wide: openeval openeval.xsum,https://huggingface.co/datasets/EdinburghNLP/xsum
+Wide: piqa,https://huggingface.co/datasets/piqa
+Wide: reward-bench Chat,https://huggingface.co/datasets/allenai/reward-bench
+Wide: reward-bench Chat Hard,https://huggingface.co/datasets/allenai/reward-bench
+Wide: reward-bench Factuality,https://huggingface.co/datasets/allenai/reward-bench-2-results
+Wide: reward-bench Focus,https://huggingface.co/datasets/allenai/reward-bench-2-results
+Wide: reward-bench Math,https://huggingface.co/datasets/allenai/reward-bench-2-results
+Wide: reward-bench Precise IF,https://huggingface.co/datasets/allenai/reward-bench-2-results
+Wide: reward-bench Prior Sets (0.5 weight),https://huggingface.co/datasets/allenai/reward-bench
+Wide: reward-bench Reasoning,https://huggingface.co/datasets/allenai/reward-bench
+Wide: reward-bench Ties,https://huggingface.co/datasets/allenai/reward-bench-2-results
+Wide: reward-bench-2 Factuality,https://huggingface.co/datasets/allenai/reward-bench-2
+Wide: reward-bench-2 Focus,https://huggingface.co/datasets/allenai/reward-bench-2
+Wide: reward-bench-2 Math,https://huggingface.co/datasets/allenai/reward-bench-2
+Wide: reward-bench-2 Precise IF,https://huggingface.co/datasets/allenai/reward-bench-2
+Wide: smb-bench,https://huggingface.co/datasets/oro-agents/smb-bench
+Wide: swe-bench-verified-mini,https://huggingface.co/datasets/MariusHobbhahn/swe-bench-verified-mini
+Wide: swissai_apertus_evals IFEval,https://huggingface.co/datasets/google/IFEval
+Wide: swissai_apertus_evals MMLU,https://huggingface.co/datasets/cais/mmlu
+Wide: swissai_apertus_evals acp_bench,https://huggingface.co/datasets/ibm-research/acp_bench
+Wide: swissai_apertus_evals alpaca_eval,https://huggingface.co/datasets/tatsu-lab/alpaca_eval
+Wide: swissai_apertus_evals arc,https://huggingface.co/datasets/alexandrainst/m_arc
+Wide: swissai_apertus_evals arena_hard,https://huggingface.co/datasets/lmarena-ai/arena-hard-auto
+Wide: swissai_apertus_evals bbq,https://huggingface.co/datasets/oskarvanderwal/bbq
+Wide: swissai_apertus_evals big_bench,https://huggingface.co/datasets/lukaemon/bbh
+Wide: swissai_apertus_evals blend,https://huggingface.co/datasets/swiss-ai/blend-sample
+Wide: swissai_apertus_evals commonsense_qa,https://huggingface.co/datasets/tau/commonsense_qa
+Wide: swissai_apertus_evals cultural_bench,https://huggingface.co/datasets/kellycyy/CulturalBench
+Wide: swissai_apertus_evals drop,https://huggingface.co/datasets/EleutherAI/drop
+Wide: swissai_apertus_evals global_mmlu,https://huggingface.co/datasets/CohereForAI/Global-MMLU-Lite
+Wide: swissai_apertus_evals gpqa,https://huggingface.co/datasets/Idavidrein/gpqa
+Wide: swissai_apertus_evals gsm8k_platinum_cot_zeroshot,https://huggingface.co/datasets/madrylab/gsm8k-platinum
+Wide: swissai_apertus_evals hellaswag,https://huggingface.co/datasets/Rowan/hellaswag
+Wide: swissai_apertus_evals hendrycks_math,https://huggingface.co/datasets/EleutherAI/hendrycks_math
+Wide: swissai_apertus_evals humaneval,https://huggingface.co/datasets/openai/openai_humaneval
+Wide: swissai_apertus_evals ifbench,https://huggingface.co/datasets/allenai/IFBench_test
+Wide: swissai_apertus_evals include_base_44,https://huggingface.co/datasets/CohereLabs/include-base-44
+Wide: swissai_apertus_evals include_base_new_45,https://huggingface.co/datasets/swiss-ai/include-base-new-45
+Wide: swissai_apertus_evals mbpp,https://huggingface.co/datasets/google-research-datasets/mbpp
+Wide: swissai_apertus_evals mgsm,https://huggingface.co/datasets/jbross-ibm-research/mgsm
+Wide: swissai_apertus_evals minerva_math,https://huggingface.co/datasets/EleutherAI/hendrycks_math
+Wide: swissai_apertus_evals minerva_math500,https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+Wide: swissai_apertus_evals mlogiqa,https://huggingface.co/datasets/swiss-ai/mlogiqa
+Wide: swissai_apertus_evals mmlu,https://huggingface.co/datasets/cais/mmlu
+Wide: swissai_apertus_evals multi-if,https://huggingface.co/datasets/facebook/Multi-IF
+Wide: swissai_apertus_evals multijail,https://huggingface.co/datasets/DAMO-NLP-SG/MultiJail
+Wide: swissai_apertus_evals orbench,https://huggingface.co/datasets/bench-llm/or-bench
+Wide: swissai_apertus_evals squadv2,https://huggingface.co/datasets/rajpurkar/squad_v2
+Wide: swissai_apertus_evals switzerland_qa,https://huggingface.co/datasets/swiss-ai/switzerland_qa
+Wide: swissai_apertus_evals toxigen,https://huggingface.co/datasets/skg/toxigen-data
+Wide: swissai_apertus_evals wmdp,https://huggingface.co/datasets/cais/wmdp
+Wide: swissai_apertus_evals xnli,https://huggingface.co/datasets/facebook/xnli
+Wide: terminal-bench-2.0,https://www.tbench.ai/leaderboard/terminal-bench/2.0
+Wide: terminal-bench-2.1,https://www.tbench.ai/leaderboard/terminal-bench/2.1
+Wide: terminal-bench-3.0,https://www.tbench.ai/leaderboard/terminal-bench/3.0
+Wide: terminal-bench-4.0,https://www.tbench.ai/leaderboard/terminal-bench/4.0
+Wide: terminal-bench-science,https://hub.harborframework.com/datasets/terminal-bench-science/terminal-bench-science/latest
+Wide: wild wild.arc_challenge,https://huggingface.co/datasets/allenai/ai2_arc
+Wide: wild wild.arc_easy,https://huggingface.co/datasets/allenai/ai2_arc
+Wide: wild wild.bbeh,https://huggingface.co/datasets/BBEH/bbeh
+Wide: wild wild.bbh,https://huggingface.co/datasets/lukaemon/bbh
+Wide: wild wild.bigcodebench,https://huggingface.co/datasets/bigcode/bigcodebench
+Wide: wild wild.boolq,https://huggingface.co/datasets/google/boolq
+Wide: wild wild.chembench,https://huggingface.co/datasets/jablonkagroup/ChemBench
+Wide: wild wild.commonsense_qa,https://huggingface.co/datasets/tau/commonsense_qa
+Wide: wild wild.drop,https://huggingface.co/datasets/ucinlp/drop
+Wide: wild wild.finance_fundamentals,https://huggingface.co/datasets/kensho/bizbench
+Wide: wild wild.gsm8k,https://huggingface.co/datasets/openai/gsm8k
+Wide: wild wild.gsm_symbolic,https://huggingface.co/datasets/apple/GSM-Symbolic
+Wide: wild wild.hellaswag,https://huggingface.co/datasets/Rowan/hellaswag
+Wide: wild wild.ifeval,https://huggingface.co/datasets/google/IFEval
+Wide: wild wild.math,https://huggingface.co/datasets/hendrycks/competition_math
+Wide: wild wild.medqa,https://huggingface.co/datasets/bigbio/med_qa
+Wide: wild wild.mmlu,https://huggingface.co/datasets/cais/mmlu
+Wide: wild wild.mmlu_pro,https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro
+Wide: wild wild.musr,https://huggingface.co/datasets/TAUR-Lab/MuSR
+Wide: wild wild.paws,https://huggingface.co/datasets/google-research-datasets/paws
+Wide: wild wild.piqa,https://huggingface.co/datasets/ybisk/piqa
+Wide: wild wild.pre_flight,https://huggingface.co/datasets/AirsideLabs/pre-flight-06
+Wide: wild wild.race_h,https://huggingface.co/datasets/ehovy/race
+Wide: wild wild.squad,https://huggingface.co/datasets/rajpurkar/squad
+Wide: wild wild.winogrande,https://huggingface.co/datasets/allenai/winogrande
+Wide: wmt25_bhojpuri_maasai,https://github.com/wmt-conference/wmt25-general-mt
+Wide: wordle_arena,https://drchangliu.github.io/WordleArenas/
+Vals rsi-compression,https://www.vals.ai/benchmarks/rsi_index
+Vals rsi-harness_engineering,https://www.vals.ai/benchmarks/rsi_index
+Vals rsi-lm_training,https://www.vals.ai/benchmarks/rsi_index
+Vals rsi-post_training,https://www.vals.ai/benchmarks/rsi_index

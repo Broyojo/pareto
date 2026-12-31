@@ -1,0 +1,605 @@
+source,table,benchmark,model,effort,tokens_in,tokens_out,tokens_total,cost_usd,note
+2612.41332,table 1,cadflow,GPT-6 Astra,,,,9120000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,GPT-6.1 Sol,,,,11040000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Claude Opus 5.5,,,,44370000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Claude Fable 5.1,,,,8640000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Gemini 4 Carbon,,,,6720000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Kimi K3.1 Pro,,,,13620000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,DeepSeek-V4.1-Flash,,,,32640000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Hy4,,,,13020000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Gemini 4 Argon,,,,3800000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Qwen3.8-Max,,,,12660000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,GLM-5.3-Flash,,,,19570000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.41332,table 1,cadflow,Seed2.1 Pro,,,,24580000,,"'Tokens (M)' per assignment: input, cache-read, cache-write, output and reasoning summed"
+2612.17333,table 2,mini-frontier-lab,Claude Fable 5.2,max,40600000,830000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,gpt-6.2-astra,max,133000000,650000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,Claude Opus 5.5,max,75600000,250000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,GPT-6.1 Sol,max,33200000,430000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,gpt-6-astra,max,69600000,410000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,Gemini 4 Carbon,high,85200000,230000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,Gemini 3.8 Flash,high,98800000,120000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.17333,table 2,mini-frontier-lab,Grok 4.7,xhigh,25000000,140000,,,"'Median per trial tokens (M)' input/output; input includes cached reads (amount not given); median, not mean"
+2612.16826,table 28,evidencequest,DeepSeek-V4.1-Flash,,,,47112,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3.8-27B,,,,44750,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,GLM-5.3-Flash,,,,38111,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,GPT-6-Luna,,,,41961,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3.6-35B-A3B,,,,90574,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Mistral-Small-1126,,,,83344,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3.5-4B,,,,113428,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,S5-Nano,,,,149995,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,GPT-5.4-Nano,,,,58529,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,LFM2.5-24B-A2B,,,,166495,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3-4B,,,,157503,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3.5-2B,,,,754477,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,lumi-4B,,,,699752,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3-1.7B,,,,196688,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3.5-0.8B,,,,748796,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,AMALIA-9B-0626-DPO,,,,374234,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Qwen3-0.6B,,,,166908,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.16826,table 28,evidencequest,Gemma-3-Gaia-PT-BR-4B,,,,320523,,'Avg. tokens': mean prompt plus generated tokens per attempt; local environment (authors' Tucano3 models left out)
+2612.10511,table 6,finance-last-exam,Claude Opus 5.5,max,,389500,50750000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,GPT-6.2 Astra,max,,67400,4990000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,GPT-6.2 Sol,max,,81200,5380000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,Gemini-4 Neon,,,254200,16470000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,Gemini-4 Carbon,,,245500,20820000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,MiniMax M4,,,278500,58220000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,Kimi K3.1 Pro,,,132000,19760000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.10511,table 6,finance-last-exam,DeepSeek-V4.1 Flash,,,274000,63200000,,"'Total Tok. (M)' and 'Out (k)' means over logged trajectories, judge turns excluded; out includes reasoning; Codex for GPT, Claude Code for others; MiniMax M4 is the authors' company preview model"
+2612.06258,table 17,plaideval,GPT-6 Astra,medium,,1276,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,plaideval,Claude Opus 5.5,medium,,3645,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,plaideval,Gemini 3.6 Flash,medium,,4970,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Kimi-K2.6,,,2771,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Kimi-K2.6,,,7751,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Kimi-K2.6,,,2974,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Kimi-K2.6,,,4583,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Kimi-K2.6,,,3008,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Kimi-K2.6,,,3572,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Kimi-K2.6,,,9640,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,GLM-5.3,,,592,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,GLM-5.3,,,2751,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,GLM-5.3,,,451,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,GLM-5.3,,,1173,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,GLM-5.3,,,838,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,GLM-5.3,,,772,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,GLM-5.3,high,,2029,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Nemotron-3-Super,,,1937,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Nemotron-3-Super,,,4063,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Nemotron-3-Super,,,1176,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Nemotron-3-Super,,,2331,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Nemotron-3-Super,,,2082,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Nemotron-3-Super,,,1706,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Nemotron-3-Super,,,5185,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,gpt-oss-120b,,,827,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,gpt-oss-120b,,,1626,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,gpt-oss-120b,,,842,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,gpt-oss-120b,,,1457,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,gpt-oss-120b,,,1127,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,gpt-oss-120b,,,926,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,gpt-oss-120b,,,1939,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,DeepSeek-V4-Flash,,,862,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,DeepSeek-V4-Flash,,,3182,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,DeepSeek-V4-Flash,,,721,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,DeepSeek-V4-Flash,,,1279,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,DeepSeek-V4-Flash,,,1099,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,DeepSeek-V4-Flash,,,983,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,DeepSeek-V4-Flash,,,2726,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,OLMo-3.1-32B,,,3939,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,OLMo-3.1-32B,,,5804,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,OLMo-3.1-32B,,,3271,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,OLMo-3.1-32B,,,5259,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,OLMo-3.1-32B,,,4483,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,OLMo-3.1-32B,,,3887,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,OLMo-3.1-32B,,,8666,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Qwen3.8-27B,,,1459,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Qwen3.8-27B,,,5508,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Qwen3.8-27B,,,1346,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Qwen3.8-27B,,,3588,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Qwen3.8-27B,,,2038,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Qwen3.8-27B,,,1931,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Qwen3.8-27B,,,5219,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Gemma-4-31B,,,1428,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Gemma-4-31B,,,3289,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Gemma-4-31B,,,1220,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Gemma-4-31B,,,2289,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Gemma-4-31B,,,1279,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Gemma-4-31B,,,1373,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Gemma-4-31B,,,3533,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Qwen3.5-4B,,,4908,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Qwen3.5-4B,,,16649,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Qwen3.5-4B,,,4494,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Qwen3.5-4B,,,3355,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Qwen3.5-4B,,,3836,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Qwen3.5-4B,,,4430,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Qwen3.5-4B,,,6982,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Granite-4.2-30B,,,423,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Granite-4.2-30B,,,969,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Granite-4.2-30B,,,400,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Granite-4.2-30B,,,1008,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Granite-4.2-30B,,,707,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Granite-4.2-30B,,,628,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Granite-4.2-30B,,,5659,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Gemma-4-E2B,,,809,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Gemma-4-E2B,,,1047,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Gemma-4-E2B,,,991,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Gemma-4-E2B,,,1395,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Gemma-4-E2B,,,1147,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Gemma-4-E2B,,,1096,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Gemma-4-E2B,,,1552,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2612.06258,table 17,ifeval,Granite-4.2-3B,,,559,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,ifbench,Granite-4.2-3B,,,829,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,followbench,Granite-4.2-3B,,,385,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,agentif,Granite-4.2-3B,,,742,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,infobench,Granite-4.2-3B,,,457,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,wildifeval,Granite-4.2-3B,,,426,,,"'Mean answer tokens' per item, run 1, reasoning included; public-benchmark column, no score of ours from this paper"
+2612.06258,table 17,plaideval,Granite-4.2-3B,,,14822,,,"'Mean answer tokens' per item, run 1, reasoning included"
+2611.38972,table 1,tae-bench,GPT-6 Astra,,,,466754,,"derived (43*strategy+148*routine)/191 from 'Tokens' 934K and 331K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,GPT-6.1 Terra,,,,350298,,"derived (43*strategy+148*routine)/191 from 'Tokens' 785K and 224K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Claude Opus 5.5,,,,1129550,,"derived (43*strategy+148*routine)/191 from 'Tokens' 2.46M and 743K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Claude Opus 5,,,,1972775,,"derived (43*strategy+148*routine)/191 from 'Tokens' 5.08M and 1.07M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,GPT-6.1 Sol,,,,401545,,"derived (43*strategy+148*routine)/191 from 'Tokens' 813K and 282K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Qwen4-Max,,,,2250890,,"derived (43*strategy+148*routine)/191 from 'Tokens' 6.04M and 1.15M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Claude Sonnet 5.5,,,,665382,,"derived (43*strategy+148*routine)/191 from 'Tokens' 1.30M and 481K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Gemini-4-Argon,,,,977874,,"derived (43*strategy+148*routine)/191 from 'Tokens' 1.27M and 893K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,GPT-6 Sol,,,,444136,,"derived (43*strategy+148*routine)/191 from 'Tokens' 954K and 296K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Claude Haiku 5.5,,,,1567277,,"derived (43*strategy+148*routine)/191 from 'Tokens' 3.21M and 1.09M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Gemini-3.8-Flash,,,,2713613,,"derived (43*strategy+148*routine)/191 from 'Tokens' 4.86M and 2.09M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,GPT-6 Luna,,,,719948,,"derived (43*strategy+148*routine)/191 from 'Tokens' 1.89M and 380K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Claude Sonnet 5,,,,2399424,,"derived (43*strategy+148*routine)/191 from 'Tokens' 4.91M and 1.67M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Gemini3.1 Pro,,,,2136597,,"derived (43*strategy+148*routine)/191 from 'Tokens' 4.19M and 1.54M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Doubao-Seed-2.1-Lite,,,,2535602,,"derived (43*strategy+148*routine)/191 from 'Tokens' 6.10M and 1.50M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Doubao-Seed-2.1-Pro,,,,2365183,,"derived (43*strategy+148*routine)/191 from 'Tokens' 4.93M and 1.62M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Kimi-K3.1-Pro,,,,1732702,,"derived (43*strategy+148*routine)/191 from 'Tokens' 4.85M and 827K (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,DeepSeek-V4.1-Flash,,,,5048272,,"derived (43*strategy+148*routine)/191 from 'Tokens' 12.58M and 2.86M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Qwen3.8-Max,,,,3549686,,"derived (43*strategy+148*routine)/191 from 'Tokens' 10.57M and 1.51M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Hunyuan hy4,,,,3614974,,"derived (43*strategy+148*routine)/191 from 'Tokens' 7.90M and 2.37M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Kimi-K3,,,,4915707,,"derived (43*strategy+148*routine)/191 from 'Tokens' 16.50M and 1.55M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,Qwen3.8-Flash,,,,5745602,,"derived (43*strategy+148*routine)/191 from 'Tokens' 18.19M and 2.13M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,MiniMax-M3,,,,7473351,,"derived (43*strategy+148*routine)/191 from 'Tokens' 21.39M and 3.43M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,GLM-5.3-Flash,,,,4591518,,"derived (43*strategy+148*routine)/191 from 'Tokens' 13.58M and 1.98M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,MiMo-V2.6-Pro,,,,4319843,,"derived (43*strategy+148*routine)/191 from 'Tokens' 10.79M and 2.44M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,MiniMax-M3.1-Flash,,,,5243298,,"derived (43*strategy+148*routine)/191 from 'Tokens' 12.93M and 3.01M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.38972,table 1,tae-bench,MiMo-V2.6-Flash,,,,3010366,,"derived (43*strategy+148*routine)/191 from 'Tokens' 6.66M and 1.95M (mean per run, all runs, input+cache+output+reasoning); token accounting may differ across providers"
+2611.21678,table 12,rtlreviewbench,GPT-4.1,,,83,,,"'Tok.': median completion tokens over all 228 clean cases, verdict-first; median, only these three models have an all-case figure"
+2611.21678,table 12,rtlreviewbench,GPT-4.1 mini,,,100,,,"'Tok.': median completion tokens over all 228 clean cases, verdict-first; median, only these three models have an all-case figure"
+2611.21678,table 12,rtlreviewbench,Gemma 4 31B,,,95,,,"'Tok.': median completion tokens over all 228 clean cases, verdict-first; median, only these three models have an all-case figure"
+2610.33178,table 8,aos-bench,Claude Opus 5,high,5400000,63000,,,"'Tokens/trial In (M) Out (k)': per-trial averages (a trial is a whole task pool), input includes cached; each model in its own harness; all 1750 retained trials, not only heavy-tier stream"
+2610.33178,table 8,aos-bench,Kimi-K3,,6400000,56000,,,"'Tokens/trial In (M) Out (k)': per-trial averages (a trial is a whole task pool), input includes cached; each model in its own harness; all 1750 retained trials, not only heavy-tier stream"
+2610.33178,table 8,aos-bench,GPT-5.6-sol,high,4300000,22000,,,"'Tokens/trial In (M) Out (k)': per-trial averages (a trial is a whole task pool), input includes cached; each model in its own harness; all 1750 retained trials, not only heavy-tier stream"
+2610.33178,table 8,aos-bench,GLM-5.3,high,15700000,280000,,,"'Tokens/trial In (M) Out (k)': per-trial averages (a trial is a whole task pool), input includes cached; each model in its own harness; all 1750 retained trials, not only heavy-tier stream"
+2610.33178,table 8,aos-bench,DeepSeek-V4-Pro,high,7400000,161000,,,"'Tokens/trial In (M) Out (k)': per-trial averages (a trial is a whole task pool), input includes cached; each model in its own harness; all 1750 retained trials, not only heavy-tier stream"
+2610.32483,table 30,swe-bench-45,DeepSeek V4 Flash Preview,,,,1531000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,swe-bench-45,MiniMax M3,,,,10722000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,swe-bench-45,Kimi K2.7,,,,4451000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,swe-bench-45,Qwen3.6-35B-A3B,,,,3597000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,swe-bench-45,GPT-5.5,xhigh,,,2197000,,'Token load': mean million tokens per attempt; Codex CLI fixed reference (no OpenCode run)
+2610.32483,table 30,terminal-bench-2,DeepSeek V4 Flash Preview,,,,677000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,terminal-bench-2,MiniMax M3,,,,1882000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,terminal-bench-2,Kimi K2.7,,,,1471000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,terminal-bench-2,Qwen3.6-35B-A3B,,,,714000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,terminal-bench-2,GPT-5.5,xhigh,,,927000,,'Token load': mean million tokens per attempt; Codex CLI fixed reference (no OpenCode run)
+2610.32483,table 30,vitabench,DeepSeek V4 Flash Preview,,,,503000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,vitabench,MiniMax M3,,,,404000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,vitabench,Kimi K2.7,,,,301000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,vitabench,Qwen3.6-35B-A3B,,,,430000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,vitabench,GPT-5.5,xhigh,,,461000,,'Token load': mean million tokens per attempt; Codex CLI fixed reference (no OpenCode run)
+2610.32483,table 30,loca-bench,DeepSeek V4 Flash Preview,,,,2390000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,loca-bench,MiniMax M3,,,,14644000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,loca-bench,Kimi K2.7,,,,3737000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,loca-bench,Qwen3.6-35B-A3B,,,,2646000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,loca-bench,GPT-5.5,xhigh,,,2193000,,'Token load': mean million tokens per attempt; Codex CLI fixed reference (no OpenCode run)
+2610.32483,table 30,clawmark,MiniMax M3,,,,3563000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,clawmark,Kimi K2.7,,,,3217000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,clawmark,Qwen3.6-35B-A3B,,,,3304000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,clawmark,GPT-5.5,xhigh,,,6510000,,'Token load': mean million tokens per attempt; Codex CLI fixed reference (no OpenCode run)
+2610.32483,table 30,agentskillos,MiniMax M3,,,,3679000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,agentskillos,Kimi K2.7,,,,1630000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,agentskillos,Qwen3.6-35B-A3B,,,,3926000,,'Token load': mean million tokens per scheduled attempt incl. failures; OpenCode harness
+2610.32483,table 30,agentskillos,GPT-5.5,xhigh,,,1285000,,'Token load': mean million tokens per attempt; Codex CLI fixed reference (no OpenCode run)
+2610.32483,table 30,swe-bench-45,DeepSeek V4 Pro 0813,,,,3117000,,'Token load': mean million tokens per attempt; DeepSeek Harness fixed reference (no OpenCode run)
+2610.32483,table 30,terminal-bench-2,DeepSeek V4 Pro 0813,,,,1515000,,'Token load': mean million tokens per attempt; DeepSeek Harness fixed reference (no OpenCode run)
+2610.32483,table 30,loca-bench,DeepSeek V4 Pro 0813,,,,5080000,,'Token load': mean million tokens per attempt; DeepSeek Harness fixed reference (no OpenCode run)
+2610.31158,table 23,omnidr-bench,Claude Opus 5,,,,28700000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Claude Opus 4.8,,,,21500000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Claude Opus 4.7,,,,15100000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,GPT-5.6 Sol,,,,4600000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,GPT-5.5,,,,3900000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Gemini-3.8-Flash,,,,10900000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Qwen3.8-Omni-Flash,,,,14800000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Qwen3.8-Max,,,,14400000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Qwen3.7-Max,,,,4300000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Qwen3.5-Omni-Plus,,,,4400000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,GLM-5.3,,,,31700000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.31158,table 23,omnidr-bench,Kimi-K3,,,,11000000,,"'Tokens (M)': median runner-reported tokens over the 50 tasks, Claude Code; subagent steps may be missing; median"
+2610.30181,table 1,opends-world,GPT-6 Astra,,,,187000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,GPT-5.6 Sol,,,,186000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,Claude Opus 5.5,,,,339000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,Claude Fable 5.1,,,,481000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,Gemini 3.8 Flash,,,,976000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,Qwen3.8-Max,,,,839000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,Qwen3.8-Flash,,,,752000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,DeepSeek-V4.1-Flash,,,,599000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,DeepSeek-V4-Pro,,,,297000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,Kimi K3,,,,310000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,GLM-5.3-Flash,,,,389000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.30181,table 1,opends-world,GLM-5.3,,,,345000000,,total over benchmark (200 tasks); 'total token consumption Token / M.'
+2610.26836,table 9,phreeqc-worksheet-agent,GPT-5.4,,64300,,,,"'Input tokens per item', Inline condition, mean over runs with full logs (158 verified items; our score is on 75 of them)"
+2610.26836,table 9,phreeqc-worksheet-agent,GPT-5.2,,65700,,,,"'Input tokens per item', Inline condition, mean over runs with full logs (158 verified items; our score is on 75 of them)"
+2610.26836,table 9,phreeqc-worksheet-agent,GPT-5.1,,60900,,,,"'Input tokens per item', Inline condition, mean over runs with full logs (158 verified items; our score is on 75 of them)"
+2610.17665,table 20,rota-bench,GPT-5.6-Sol,,28883151,853753,,170.0283,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,GPT-5.6-Terra,,27905743,1062892,,85.7077,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,GPT-5.6-Luna,,22630532,1087401,,29.1549,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,GPT-6-Astra,,29975049,1187433,,359.1221,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,Gemini 3.6 Flash,,45392248,4555620,,102.2555,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,Claude Opus 5,,17014514,700389,,102.5823,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,Claude Sonnet 5,,19556374,722105,,69.5007,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.17665,table 20,rota-bench,Qwen 3.7 Plus,,10719193,901152,,5.7295,"total over benchmark (100 tasks); tokens and 'Total cost (USD)' estimated at uncached list price; cost_usd is the total, not per task"
+2610.08966,table 1,hss,GPT-6-astra,max,,2936,,,"'think-tok' 2896 + 'ans-tok' 40, mean per task"
+2610.08966,table 1,hss,GPT-6.1-sol,max,,2334,,,"'think-tok' 2298 + 'ans-tok' 36, mean per task"
+2610.08966,table 1,hss,GPT-6-sol,max,,3328,,,"'think-tok' 3298 + 'ans-tok' 30, mean per task"
+2610.08966,table 1,hss,GPT-5.6-sol,max,,3669,,,"'think-tok' 3630 + 'ans-tok' 39, mean per task"
+2610.08966,table 1,hss,GPT-5.6-terra,max,,5839,,,"'think-tok' 5794 + 'ans-tok' 45, mean per task"
+2610.08966,table 1,hss,GPT-5.6-luna,max,,5188,,,"'think-tok' 5146 + 'ans-tok' 42, mean per task"
+2610.08966,table 1,hss,GPT-6-luna,max,,4032,,,"'think-tok' 3993 + 'ans-tok' 39, mean per task"
+2610.08966,table 1,hss,Claude-Opus-5.5,xhigh,,1790,,,"'think-tok' 1496 + 'ans-tok' 294, mean per task"
+2610.08966,table 1,hss,Claude-Fable-5.1,xhigh,,3838,,,"'think-tok' 3478 + 'ans-tok' 360, mean per task"
+2610.08966,table 1,hss,Claude-Fable-5,max,,4343,,,"'think-tok' 3880 + 'ans-tok' 463, mean per task"
+2610.08966,table 1,hss,Claude-Opus-5,max,,3333,,,"'think-tok' 2888 + 'ans-tok' 445, mean per task"
+2610.08966,table 1,hss,Claude-Sonnet-5,max,,3617,,,"'think-tok' 3209 + 'ans-tok' 408, mean per task"
+2610.08966,table 1,hss,Claude-Opus-4.8,max,,2824,,,"'think-tok' 2416 + 'ans-tok' 408, mean per task"
+2610.08966,table 1,hss,Gemini-3.8-flash,high,,10565,,,"'think-tok' 10407 + 'ans-tok' 158, mean per task"
+2610.08966,table 1,hss,Gemini-3.7-flash,high,,1976,,,"'think-tok' 1858 + 'ans-tok' 118, mean per task"
+2610.08966,table 1,hss,Gemini-3.5-flash,high,,2640,,,"'think-tok' 2456 + 'ans-tok' 184, mean per task"
+2610.08966,table 1,hss,Gemini-3.6-flash,high,,3344,,,"'think-tok' 3166 + 'ans-tok' 178, mean per task"
+2610.08966,table 1,hss,Muse Spark 1.3,max,,6559,,,"'think-tok' 6278 + 'ans-tok' 281, mean per task"
+2610.08966,table 1,hss,Muse Spark 1.2,xhigh,,4052,,,"'think-tok' 3640 + 'ans-tok' 412, mean per task"
+2610.08966,table 1,hss,Qwen3.8-Max,max,,7640,,,"'think-tok' 7423 + 'ans-tok' 217, mean per task"
+2610.08966,table 1,hss,Qwen3.8-flash,max,,7460,,,"'think-tok' 7260 + 'ans-tok' 200, mean per task"
+2610.08966,table 1,hss,GLM-5.3-flash,max,,4731,,,"'think-tok' 4484 + 'ans-tok' 247, mean per task"
+2610.08966,table 1,hss,Kimi-K3,max,,5047,,,"'think-tok' 4949 + 'ans-tok' 98, mean per task"
+2610.08966,table 1,hss,MiMo-v2.6-flash,high,,2476,,,"'think-tok' 2294 + 'ans-tok' 182, mean per task"
+2610.08966,table 1,hss,MiMo-v2.6-pro,high,,2691,,,"'think-tok' 2499 + 'ans-tok' 192, mean per task"
+2610.09152,table 9,sk-bench,Granite 4.0-H 350M,,457030000,7270000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Granite 4.0 350M,,457030000,10830000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3 0.6B,,439360000,14130000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.5 0.8B,,369880000,13040000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Gemma 3 1B,,361460000,8330000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Granite 4.0-H 1B,,458300000,7390000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Granite 4.0 1B,,458300000,8310000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3 1.7B,,439360000,17380000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,EuroLLM 1.7B,,332540000,12500000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Granite 3.2 2B,,506760000,20900000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.5 2B,,369880000,12820000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Llama 3.2 3B,,405580000,10800000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Tiny-Aya Global,,602030000,13820000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Tiny-Aya Water,,602030000,13740000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Teuken 7B,,341660000,18520000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Llama 3.1 8B,,405580000,11070000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Ministral 3 8B,,372430000,15440000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Ministral 3 8B Reasoning,,372430000,46720000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Aya Expanse 8B,,359570000,22260000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,EuroLLM 9B,,340570000,12830000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.5 9B,,369880000,9410000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Bielik 11B,,456550000,15940000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Ministral 3 14B,,372430000,14390000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Ministral 3 14B Reasoning,,372430000,530610000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3 14B,,439360000,9810000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,gpt-oss 20B,,402440000,85760000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,EuroLLM 22B,,340570000,9840000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.5 27B,,369890000,9850000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.6 27B,,369890000,8850000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,TildeOpen 30B,,446010000,9370000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,TildeOpen 30B-64k,,306240000,7960000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Gemma 4 31B,,364160000,7970000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Aya Expanse 32B,,359570000,16990000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Granite 4.0-H Small,,462760000,9200000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.6 35B-A3B,,369890000,9400000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Llama 3.3 70B,,405580000,8890000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Apertus 70B,,411400000,24640000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Command A,,742280000,19380000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,gpt-oss 120B,,402440000,67540000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3.5 397B-A17B,,369890000,9900000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Mistral Large 3 675B,,372430000,19590000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,MiniMax M2.7,,438590000,836750000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,GLM-5.1,,399110000,8140000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Kimi K2.6,,414520000,14440000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'"
+2610.09152,table 9,sk-bench,Qwen3 0.6B,thinking,435630000,602110000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3.5 0.8B,thinking,368360000,6119130000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3 1.7B,thinking,435630000,793350000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3.5 2B,thinking,368960000,3019480000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3.5 9B,thinking,368350000,2380400000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3.5 27B,thinking,368360000,1764760000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3.6 27B,thinking,368360000,808090000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Gemma 4 31B,thinking,366460000,456120000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Qwen3.6 35B-A3B,thinking,368360000,865910000,,,"total over benchmark (zero-shot plus few-shot runs), 'Input/Completion Tokens [M]'; thinking version, no score row of ours"
+2610.09152,table 9,sk-bench,Gemini 3.1 Flash-Lite,,358410000,9130000,,102.40,total over benchmark; cost_usd is the total API cost; zero-shot plus few-shot runs
+2610.09152,table 9,sk-bench,Gemini 3.1 Pro,,166260000,577820000,,3833.67,"total over benchmark; cost_usd is the total API cost; zero-shot only, not comparable with the zero+few-shot rows"
+2610.09152,table 9,sk-bench,GPT-5.4 mini,,357550000,9480000,,286.96,total over benchmark; cost_usd is the total API cost; zero-shot plus few-shot runs
+2610.09152,table 9,sk-bench,GPT-5.5,,167700000,128530000,,2761.67,"total over benchmark; cost_usd is the total API cost; zero-shot only, not comparable with the zero+few-shot rows"
+2610.09152,table 9,sk-bench,Claude Sonnet 4.6,,387620000,26530000,,1560.83,total over benchmark; cost_usd is the total API cost; zero-shot plus few-shot runs
+2610.09152,table 9,sk-bench,Claude Opus 4.6,,184450000,17260000,,1353.67,"total over benchmark; cost_usd is the total API cost; zero-shot only, not comparable with the zero+few-shot rows"
+2610.02710,table 15,swr100,GPT-5.6 Sol,,,,10120000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,Kimi-K3,,,,6940000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,Grok 4.6,,,,5030000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,DeepSeek-V4-Pro,,,,10000000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,Qwen3.8-Max,,,,18590000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,GLM-5.3,,,,4490000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,MiniMax-M3,,,,8750000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2610.02710,table 15,swr100,Doubao Seed 2.1,,,,10200000,,'Tokens (M)': median prompt+output tokens per task over 100 scheduled tasks; median
+2609.01437,table 3,harnessdev,Opus 4.8,high,,,1402700000,,"total over benchmark: sum of 'tok.' (mean execution tokens per harness, M) over SWE-Pro 759.5, Term.-2.1 46.2, EQ-Bench3 3.1, BrowseComp 593.9, the four in our Avg score (MLE-bench 101.7 left out); Self-Eval, self-built harness"
+2609.01437,table 3,harnessdev,GPT-5.5,high,,,656200000,,"total over benchmark: sum of 'tok.' (mean execution tokens per harness, M) over SWE-Pro 325.6, Term.-2.1 12.2, EQ-Bench3 4.9, BrowseComp 313.5, the four in our Avg score (MLE-bench 29.3 left out); Self-Eval, self-built harness"
+2609.01437,table 3,harnessdev,Gemini 3.1 Pro,high,,,1233300000,,"total over benchmark: sum of 'tok.' (mean execution tokens per harness, M) over SWE-Pro 783.6, Term.-2.1 177.1, EQ-Bench3 5.2, BrowseComp 267.4, the four in our Avg score (MLE-bench 131.3 left out); Self-Eval, self-built harness"
+2609.01437,table 3,harnessdev,DeepSeek V4 Pro,high,,,2229700000,,"total over benchmark: sum of 'tok.' (mean execution tokens per harness, M) over SWE-Pro 739.7, Term.-2.1 35.2, EQ-Bench3 4.9, BrowseComp 1449.9, the four in our Avg score (MLE-bench 208.4 left out); Self-Eval, self-built harness"
+2609.01437,table 3,harnessdev,Qwen 3.7 Max,high,,,576400000,,"total over benchmark: sum of 'tok.' (mean execution tokens per harness, M) over SWE-Pro 421.9, Term.-2.1 19.3, EQ-Bench3 4.3, BrowseComp 130.9, the four in our Avg score (MLE-bench 42.9 left out); Self-Eval, self-built harness"
+2609.01437,table 3,harnessdev,Seed 2.0 Pro,high,,,1096600000,,"total over benchmark: sum of 'tok.' (mean execution tokens per harness, M) over SWE-Pro 454.4, Term.-2.1 23.0, EQ-Bench3 9.0, BrowseComp 610.2, the four in our Avg score (MLE-bench 557.1 left out); Self-Eval, self-built harness"
+2608.12875,table 17,mteb-llm,Gemini 3.1 Pro,,39900000,10400000,,154.14,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 27.7M included in tokens_in"
+2608.12875,table 17,mteb-llm,Gemini 3 Flash,,39900000,16100000,,55.87,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 27.5M included in tokens_in"
+2608.12875,table 17,mteb-llm,Qwen3.6-27B,,39500000,28800000,,103.43,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 0M included in tokens_in"
+2608.12875,table 17,mteb-llm,Qwen3.6-35B-A3B,,39500000,28500000,,34.06,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 0M included in tokens_in"
+2608.12875,table 17,mteb-llm,Kimi-K2.6,,40100000,24300000,,110.7,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 0M included in tokens_in"
+2608.12875,table 17,mteb-llm,DeepSeek-V4-Flash,,39400000,6600000,,3.16,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 22.6M included in tokens_in"
+2608.12875,table 17,mteb-llm,MiniMax-M2.7,,37900000,11600000,,24.52,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 0M included in tokens_in"
+2608.12875,table 17,mteb-llm,GLM-4.7,,38800000,27300000,,63.31,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 0M included in tokens_in"
+2608.12875,table 17,mteb-llm,Gemini 3.1 Flash Lite,,43400000,1400000,,6.85,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 26.9M included in tokens_in"
+2608.12875,table 17,mteb-llm,DeepSeek-R1,,39600000,11800000,,57.38,"total over benchmark (37 tasks), tokens and cost; 'Tokens (M)' Innc+Cached, Out+Think; cached 0M included in tokens_in"
+2608.03882,table 21,multiglobeqa,Qwen3.5-27B,,,,56000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,Qwen3.5-35B,,,,52000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,Qwen3.8-27B,,,,42000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,Gemma-3-27B-Instruct,,,,27000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,Gemma-4-31B,,,,22000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,gpt-oss-120B,,,,9000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,gpt-oss-20B,,,,33000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.03882,table 21,multiglobeqa,GLM-4.7-Flash,,,,55000,,"'#tokens/question' = MEDIAN input+output over all calls, T3a, questions without harness error"
+2608.00267,table 11,loopsbench,Claude Opus-4.7,,,,6910000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,GPT-5.5,,,,7180000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,GLM-5.1,,,,4370000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,DeepSeek-V4P,,,,3590000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Gemini-3.1-Pro,,,,4990000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Qwen3.6-Plus,,,,4250000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Kimi-2.6,,,,2020000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Grok-4.1-FR,,,,1830000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Claude Opus-4.5,,,,5380000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Claude Sonnet-4.5,,,,4210000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,Claude Sonnet-4,,,,3760000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Claude Code"
+2608.00267,table 11,loopsbench,GPT-5.2,,,,9100000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Codex"
+2608.00267,table 11,loopsbench,GPT-5,,,,8920000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Codex"
+2608.00267,table 11,loopsbench,GPT-4o,,,,4510000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Codex"
+2608.00267,table 11,loopsbench,Qwen3.5-Plus,,,,6880000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Qwen Code"
+2608.00267,table 11,loopsbench,Qwen3-Max,,,,5710000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Qwen Code"
+2608.00267,table 11,loopsbench,Qwen2.5-72B,,,,5020000,,"'Mean billed tokens per task (millions)', input+output over full loop, with outer continuation; Qwen Code"
+2607.08093,table 1,causalds-realistic,GPT-6 Astra,high,,,5100,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,GPT-6 Astra,high,,,16300,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,GLM 5.3,high,,,235900,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,GLM 5.3,high,,,1006900,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Gemini 3.1 Pro,high,,,160300,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Gemini 3.1 Pro,high,,,440200,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,DeepSeek V4.1 Flash,high,,,247400,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,DeepSeek V4.1 Flash,high,,,610200,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Claude Fable 5.1,high,,,25000,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Claude Fable 5.1,high,,,79000,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Kimi K3,high,,,74900,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Kimi K3,high,,,391700,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,K2-MoVA 36B-A4B,high,,,455800,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,K2-MoVA 36B-A4B,high,,,1615700,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Claude Opus 4.8,high,,,21500,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Claude Opus 4.8,high,,,55100,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Kimi K2.6,,,,439100,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Kimi K2.6,,,,1119500,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Qwen 3.6 35B,,,,200700,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Qwen 3.6 35B,,,,452300,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,GPT-5.5,high,,,31200,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,GPT-5.5,high,,,64200,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 1,causalds-realistic,Gemma 4 26B,,,,32700,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2607.08093,table 2,causalds-hard,Gemma 4 26B,,,,103200,,"'Tokens k / task', prompt+completion summed over all calls, mean of 3 runs"
+2605.11224,table 18,abra,Claude Sonnet 4.6,,,,121400000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,GPT-5.4,,,,34700000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,GPT-5.4-nano,,,,40200000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Gemini 3 Flash,,,,28000000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Gemini 3.1 Pro Preview,,,,60200000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Qwen 3.5,,,,38000000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Gemma 4 31B,,,,16600000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Ministral 3 (14B),,,,18500000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Mistral Large 3,,,,22200000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.11224,table 18,abra,Kimi K2.5,,,,34800000,,"total over benchmark (655 tasks); 'Tokens (M) Total', provider billing counters"
+2605.08761,table 7,entcollabbench,Claude-Sonnet-4.6,,568520,8280,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,Gemini-3.1-Pro-Preview,,282160,7000,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,Gemini-3.1-Flash-Lite-Preview,,549950,2360,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,GPT-5.4,,182590,2210,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,GPT-5-mini,,483760,12750,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,DeepSeek-V4-Pro,,1007030,6820,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,DeepSeek-V4-Flash,,1102810,7090,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,Qwen3.5-122B-A10B,,389500,4840,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,Qwen3.5-35B-A3B,,678280,8020,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,MiniMax-M2.7,,455270,4710,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.08761,table 7,entcollabbench,MiMo-V2-Flash,,1484420,4340,,,"'Input/Output token statistics of all tasks', Avg. column (K) per task; Qwen3.5-9B omitted (no workflow tasks)"
+2605.17278,table 5,a2rbench-seed108,GPT-5,,,,3175,,"'Avg. Total Tokens', 108-task seed subset, GPT only; accuracy in this table 37.96% differs from table 4"
+2605.17278,table 5,a2rbench-seed108,GPT-5-Mini,,,,2132,,"'Avg. Total Tokens', 108-task seed subset, GPT only; accuracy in this table 33.33% differs from table 4"
+2605.17278,table 5,a2rbench-seed108,GPT-5.4,,,,989,,"'Avg. Total Tokens', 108-task seed subset, GPT only; accuracy in this table 23.15% differs from table 4"
+2605.17278,table 5,a2rbench-seed108,GPT-5.2,,,,993,,"'Avg. Total Tokens', 108-task seed subset, GPT only; accuracy in this table 17.59% differs from table 4"
+2605.17278,table 5,a2rbench-seed108,GPT-5.4-Mini,,,,935,,"'Avg. Total Tokens', 108-task seed subset, GPT only; accuracy in this table 11.11% differs from table 4"
+2604.10988,table 3,webforge-bench,Gemini-3-Pro,,479616,7015,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed"
+2604.10988,table 3,webforge-bench,Gemini-3-Flash,,463688,8938,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed"
+2604.10988,table 3,webforge-bench,Gemini-2.5-Flash-Lite,,327777,4477,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; paper marks as not comparable (no step logging, lower tokens)"
+2604.10988,table 3,webforge-bench,Claude-4.5-Sonnet,,803366,7689,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed"
+2604.10988,table 3,webforge-bench,GPT-5.2,,317482,661,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; paper marks as not comparable (no step logging, lower tokens)"
+2604.10988,table 3,webforge-bench,GPT-5-Mini,,566747,5281,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; paper marks as not comparable (no step logging, lower tokens)"
+2604.10988,table 3,webforge-bench,GPT-5-Nano,,583868,19947,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; paper marks as not comparable (no step logging, lower tokens)"
+2604.10988,table 3,webforge-bench,Kimi-K2.5,,480458,6437,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed"
+2604.10988,table 3,webforge-bench,Qwen3-VL-235B,,440728,4124,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed"
+2604.10988,table 3,webforge-bench,Qwen3-Omni-30B,,614693,6048,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; paper marks as not comparable (no step logging, lower tokens)"
+2604.10988,table 3,webforge-bench,DeepSeek-V3.2,,494673,6824,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; DOM-only input"
+2604.10988,table 3,webforge-bench,GLM-4.7,,420076,7530,,,"'Prompt'/'Compl' (K) per task, weighted mean of levels (301/340/293 tasks), computed; DOM-only input"
+2602.21143,table 9,deepsynth,deepseek-R1,,,687,,0.041,cost: total over benchmark (inferred; text says 'total API price per full run of a DEEPSYNTH task'); tokens_out: '(avg)' output tokens where given; model names may differ from score rows
+2602.21143,table 9,deepsynth,GPT-4,,,,,0.432,cost: total over benchmark (inferred; text says 'total API price per full run of a DEEPSYNTH task'); tokens_out: '(avg)' output tokens where given; model names may differ from score rows
+2602.21143,table 9,deepsynth,GPT-5,,,,,5.52,cost: total over benchmark (inferred; text says 'total API price per full run of a DEEPSYNTH task'); tokens_out: '(avg)' output tokens where given; model names may differ from score rows
+2602.21143,table 9,deepsynth,o4-mini,,,,,1.39,cost: total over benchmark (inferred; text says 'total API price per full run of a DEEPSYNTH task'); tokens_out: '(avg)' output tokens where given; model names may differ from score rows
+2602.21143,table 9,deepsynth,Gemini-Pro-2.5,,,12995,,11.78,cost: total over benchmark (inferred; text says 'total API price per full run of a DEEPSYNTH task'); tokens_out: '(avg)' output tokens where given; model names may differ from score rows
+2601.21008,table 34,or-debug-bench,claude-sonnet-4,,,,5417,,"'Token usage per episode', Tokens; representative models"
+2601.21008,table 34,or-debug-bench,o4-mini,,,,5152,,"'Token usage per episode', Tokens; representative models"
+2601.21008,table 34,or-debug-bench,gpt-4.1,,,,6640,,"'Token usage per episode', Tokens; representative models"
+2601.21008,table 34,or-debug-bench,gpt-5-mini,,,,8696,,"'Token usage per episode', Tokens; representative models"
+2601.11044,table 3,agencybench,GPT-5.2,,,,3400000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Claude-4.5-Sonnet,,,,4100000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Gemini-3-Pro,,,,1800000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Grok-4.1-fast,,,,1200000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Claude-4.5-Opus,,,,1700000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,GLM-4.6,,,,2400000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Kimi-K2-Thinking,,,,2800000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Deepseek-V3.2,,,,1500000,,'Tok' (millions) average per scenario
+2601.11044,table 3,agencybench,Qwen-3-235B-A22B-Thinking,,,,1200000,,'Tok' (millions) average per scenario
+2512.22899,table VII,hiscibench-l4,GPT-5,,,7578,,,"'Output Token Average Length', L4 literature review; our scores are L1 only"
+2512.22899,table VII,hiscibench-l4,DeepSeek-R1,,,2349,,,"'Output Token Average Length', L4 literature review; our scores are L1 only"
+2512.22899,table VII,hiscibench-l4,DeepSeek-V3,,,1482,,,"'Output Token Average Length', L4 literature review; our scores are L1 only"
+2512.22899,table VII,hiscibench-l4,Tongyi-DeepResearch,,,5338,,,"'Output Token Average Length', L4 literature review; our scores are L1 only"
+2510.24591,table 3,replicationbench,OpenAI GPT-5,,,,24000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24591,table 3,replicationbench,Gemini 2.5 Pro,,,,24000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24591,table 3,replicationbench,Claude 3.7 Sonnet,,,,32000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24591,table 3,replicationbench,Claude 4 Sonnet,,,,29000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24591,table 3,replicationbench,Claude 4.5 Sonnet,,,,30000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24591,table 3,replicationbench,OpenAI o3,,,,15000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24591,table 3,replicationbench,OpenAI o4-mini,,,,10000,,"'Median tokens (K)', median not mean; input/output not split"
+2510.24358,table 8,prdbench,GPT-5.2,,1614722,20244,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,Claude-4.5-Sonnet,,4167293,45363,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,Gemini-3-Pro,,2487503,57020,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,Qwen3-Coder-480B-A3B,,1973133,21926,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,Kimi-K2-Instruct-0905,,1241963,33457,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,DeepSeek-V3.2,,3114625,65983,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,GLM-4.7,,3176074,41262,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2510.24358,table 8,prdbench,Minimax-M2,,3869758,61623,,,"'Avg. Input'/'Avg. Output', minimal agent, Round 1 (development)"
+2509.24285,table 3,sci-verifybench,Qwen2.5-72B-Instruct,,,400.4,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,Qwen2.5-72B-Instruct,,,550.73,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,Qwen2.5-72B-Instruct,,,381.27,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 3,sci-verifybench,Qwen3-30B-A3B-Instruct-2507,,,684.58,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,Qwen3-30B-A3B-Instruct-2507,,,972.3,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,Qwen3-30B-A3B-Instruct-2507,,,810.24,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 3,sci-verifybench,LLaMa-3.3-70B-Instruct,,,364.36,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,LLaMa-3.3-70B-Instruct,,,398.99,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,LLaMa-3.3-70B-Instruct,,,382.04,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 3,sci-verifybench,Qwen3-4B (thinking),,,1466.92,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,Qwen3-4B (thinking),,,2119.87,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,Qwen3-4B (thinking),,,1755.61,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 3,sci-verifybench,Qwen3-8B (thinking),,,1033.07,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,Qwen3-8B (thinking),,,1857.95,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,Qwen3-8B (thinking),,,1588.45,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 3,sci-verifybench,Qwen3-30B-A3B-Thinking-2507,,,1714.66,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,Qwen3-30B-A3B-Thinking-2507,,,2438.52,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,Qwen3-30B-A3B-Thinking-2507,,,2226.46,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 3,sci-verifybench,Qwen3-235B-A22B (thinking),,,4601.16,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifierbench,Qwen3-235B-A22B (thinking),,,5044.43,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.24285,table 4,verifybench-hard,Qwen3-235B-A22B (thinking),,,4690.13,,,'Avg. Token' (undefined in paper; taken as output tokens per question)
+2509.23529,table 3,doom,Gemini 2.0 Flash,,,495313,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Gemini 2.5 Pro,,,2227721,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-4o,,,399483,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-4.1,,,549983,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-OSS 20B,,,1034077,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-5-mini,,,993326,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-5-nano,,,2218450,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI o4-mini,high,,1997548,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI o3 (base),,,1164000,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-OSS 120B,,,671703,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI o3-mini,high,,2186756,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,OpenAI GPT-5,,,1374085,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Claude 3.5 Sonnet,,,252843,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Claude 3.7 Sonnet,,,405583,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Claude Sonnet 4,,,490996,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Gemma 3 4B,,,726285,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Gemma 3 27B,,,384164,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Qwen2.5 72B Instruct,,,322441,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Qwen3 8B,,,1576445,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,Qwen QwQ 32B,,,2112951,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,DeepSeek V3-0324,,,339857,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,DeepSeek-R1 Distill (Qwen-14B),,,806258,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,GigaChat 2,,,136051,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,GigaChat Max,,,200271,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,GigaChat 2 Pro,,,215297,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2509.23529,table 3,doom,GigaChat 2 Max,,,185204,,,'# Tokens' = total tokens generated incl. reasoning; total over benchmark (math+physics)
+2508.01780,table 2,livemcpbench,Claude-Sonnet-4-20250514,,,,6070000,,"'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks); doubt: text says 6.70M, table 6.07M"
+2508.01780,table 2,livemcpbench,Claude-Opus-4-20250514,,,,7160000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,GPT-5,,,,6840000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,Qwen3-235B-A22B,,,,2880000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,DeepSeek-R1-0528,,,,3730000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,GPT-5-Mini,,,,3630000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,GPT-4.1-Mini,,,,2960000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,Qwen2.5-72B-Instruct,,,,3550000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,DeepSeek-V3-0324,,,,2110000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,Gemini-2.5-Pro,,,,2030000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,GPT-4.1,,,,2480000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.01780,table 2,livemcpbench,Qwen3-32B,,,,1930000,,'Tokens (M)' = total tokens consumed; total over benchmark (95 tasks)
+2508.13141,table 6,optimalthinkingbench,Mistral-Small-3.2-24B-2506,none,,4307,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Llama-3.1-8B,none,,3811,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Llama-3.3-70B,none,,1812,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Llama-4-Scout,none,,904,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Llama-4-Maverick,none,,993,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen2.5-7B,none,,1370,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen2.5-Math-7B,none,,1273,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen2.5-72B,none,,1174,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen2.5-Math-72B,none,,1010,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-1.7B (non-thinking),,,1943,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-8B (non-thinking),,,2223,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-14B (non-thinking),,,1585,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-32B (non-thinking),,,1423,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-235B-A22B (non-thinking),,,1501,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Sonnet-4 (non-thinking),,,2229,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,GPT-4o,none,,694,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,GPT-4.1,none,,1846,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Magistral-Small-2506,,,16788,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,R1-Distill-1.5B,,,13025,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,DeepScaleR-1.5B-Preview,,,8617,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,R1-Distill-7B,,,11763,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,R1-Distill-Llama-8B,,,11113,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-1.7B (thinking),,,13072,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-8B (thinking),,,13858,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,R1-0528-Qwen3-8B,,,15610,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-14B (thinking),,,12691,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-32B (thinking),,,12652,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Qwen3-235B-A22B (thinking),,,12057,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Hunyuan-A13B,,,12103,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,GPT-OSS-20B,,,8937,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,GPT-OSS-120B,,,4968,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,Sonnet-4 (thinking),,,14035,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13141,table 6,optimalthinkingbench,O3,,,6273,,,UnderthinkingBench 'Tokens' = complete output tokens (paper B.2); covers that half of the benchmark only
+2508.13142,table 23,spatial-pooled,Seed-1.6-2025-06-15,,,1648,,,"mean 'Internal Tokens' 1321 + 'External Tokens' 327 per question; pooled over the paper's eight spatial benchmarks, so no matching slug in our rows"
+2508.13142,table 23,spatial-pooled,Gemini-2.5-pro-2025-06,,,3635,,,"mean 'Internal Tokens' 3013 + 'External Tokens' 622 per question; pooled over the paper's eight spatial benchmarks, so no matching slug in our rows"
+2508.13142,table 23,spatial-pooled,Grok-4-2025-07-09,,,7839,,,"mean 'Internal Tokens' 7666 + 'External Tokens' 173 per question; pooled over the paper's eight spatial benchmarks, so no matching slug in our rows"
+2508.13142,table 23,spatial-pooled,GPT-5-2025-08-07,medium,,1463,,,"mean 'Internal Tokens' 1359 + 'External Tokens' 104 per question; pooled over the paper's eight spatial benchmarks, so no matching slug in our rows"
+2508.13142,table 23,spatial-pooled,Qwen2.5-VL-72B-Instruct,,,205,,,"mean 'External Tokens' per question (no hidden reasoning); pooled over the paper's eight spatial benchmarks, so no matching slug in our rows"
+2508.13142,table 23,spatial-pooled,InternVL3-78B,,,207,,,"mean 'External Tokens' per question (no hidden reasoning); pooled over the paper's eight spatial benchmarks, so no matching slug in our rows"
+2505.21177,table 3,solidgeo,LLaVA-v1.5-7B,,,246.2,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,InternLM-XComposer2.5-VL-7B,,,151.8,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,DeepSeek-VL2-7B,,,338.2,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,LLaVA-NeXT-Interleave-7B,,,486.3,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,LLaVA-OneVision-Chat-7B,,,353.2,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Qwen2.5-VL-Instruct-7B,,,490.2,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,LLaVA-OneVision-Chat-72B,,,396.3,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,InternVL3-8B,,,488.8,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Mistral-small-3.1-24b-instruct,,,769.7,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Qwen2.5-VL-Instruct-72B,,,485.0,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,InternVL3-78B,,,493.2,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Llama-4-Maverick-17B-128E,,,605.6,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,LLaVA-CoT-11B,,,401.7,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,VLM-R1-3B,,,453.0,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,R1-Onevision-7B,,,522.3,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Vision-R1-7B,,,1498.7,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Skywork-R1V2-38B,,,5682.9,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,QvQ-72B-Preview,,,3622.2,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Claude-3.5-Sonnet,,,992.1,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,GPT-4V,,,1433.5,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,GPT-4o,,,1344.9,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,Claude-3.7-Sonnet,,,1217.4,,,"'Avg.tokens' = average output tokens, zero-shot direct answering"
+2505.21177,table 3,solidgeo,OpenAI-o1,,,4942.6,,,"'Avg.tokens' = average output tokens, zero-shot direct answering; presumably includes hidden reasoning (not stated)"
+2506.07972,table 24,heurigym,Claude-3.7-Sonnet,,1911947,298369,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2506.07972,table 24,heurigym,DeepSeek-R1,,1215661,702746,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2506.07972,table 24,heurigym,DeepSeek-V3,,1536084,122058,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2506.07972,table 24,heurigym,GPT-o4-mini,high,1063688,978891,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2506.07972,table 24,heurigym,LLaMA-3.3-70B,,969887,77523,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2506.07972,table 24,heurigym,LLaMA-4-Maverick,,1497730,77080,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2506.07972,table 24,heurigym,Qwen3-235B,,1089888,127447,,,'Prompt Tokens'/'Completion Tokens' from a single run of the whole benchmark; total over benchmark
+2409.07703,table 4,dsbench-data-analysis,gpt-3.5-turbo-0125,,,,,1.95,"'Cost / $', model-only rows; doubt: basis not stated, taken as total over benchmark (466 tasks)"
+2409.07703,table 4,dsbench-data-analysis,gpt-4-turbo-2024-04-09,,,,,117.90,"'Cost / $', model-only rows; doubt: basis not stated, taken as total over benchmark (466 tasks)"
+2409.07703,table 4,dsbench-data-analysis,gpt-4o-2024-05-13,,,,,67.56,"'Cost / $', model-only rows; doubt: basis not stated, taken as total over benchmark (466 tasks)"
+2409.07703,table 4,dsbench-data-analysis,GPT-4o mini,,,,,2.21,"'Cost / $', model-only rows; doubt: basis not stated, taken as total over benchmark (466 tasks)"
+2409.07703,table 4,dsbench-data-analysis,claude-3-5-sonnet-20240620,,,,,64.98,"'Cost / $', model-only rows; doubt: basis not stated, taken as total over benchmark (466 tasks)"
+2409.07703,table 4,dsbench-data-analysis,gemini-1.5-pro-exp-0801,,,,,18.26,"'Cost / $', model-only rows; doubt: basis not stated, taken as total over benchmark (466 tasks)"
+2409.07703,table 6,dsbench-data-modeling,gpt-3.5-turbo-0125,,,,,2.74,"'Cost / $', Code Interpreter rows; doubt: basis not stated, taken as total over benchmark; no score row of ours for this task"
+2409.07703,table 6,dsbench-data-modeling,gpt-4-turbo-2024-04-09,,,,,38.81,"'Cost / $', Code Interpreter rows; doubt: basis not stated, taken as total over benchmark; no score row of ours for this task"
+2409.07703,table 6,dsbench-data-modeling,gpt-4o-2024-05-13,,,,,19.26,"'Cost / $', Code Interpreter rows; doubt: basis not stated, taken as total over benchmark; no score row of ours for this task"
+2409.07703,table 6,dsbench-data-modeling,GPT-4o mini,,,,,2.70,"'Cost / $', Code Interpreter rows; doubt: basis not stated, taken as total over benchmark; no score row of ours for this task"

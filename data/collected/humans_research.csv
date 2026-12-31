@@ -1,0 +1,8 @@
+tier,board,score,source,where,who,n,note,kind
+expert,Wide: paper posttrainbench-pro,0.537,2612.33171,table 3,"the authors, post-training the model themselves under the agents' compute budget",3,"best effort to maximise the score; Qwen3-4B base, mean of three domains, same as the models' scores",knowledge
+expert,Wide: paper ablationbench-authorablation,0.622,2507.08038,section 7.5,PhD students in machine learning,10,"F1@5 0.66 against 0.43 for GPT-5.4 on the same 10 papers; GPT-5.4 has 0.39 on all papers, so moved by the same gap in log-odds",knowledge
+skilled,Wide: paper ml-llm-bench,0.8676,2311.09835,section 4,"computer science graduate students, the benchmark's own annotators",,59 of 68 examples,knowledge
+skilled,Wide: paper mle-bench-lite,0.5,2611.21072,appendix B.4,the middle entrant on each Kaggle leaderboard,,"the score is the share of human entrants beaten, so the middle entrant is at 50% by definition",knowledge
+expert,Wide: paper paperbench,0.229,2504.01848,section 5.4,"machine learning PhDs, best of three attempts, 48 hours",8,"41.4% against 26.6% for o1 on the same 3 papers; o1 has 13.2% on all papers, so moved by the same gap in log-odds",knowledge
+top,Wide: paper mls-bench,0.426,2605.08678,table 3,best published human method on each task,,"Human SOTA, average over 12 areas",knowledge
+top,Wide: paper fantasticml,0.289,2612.03329,table 2,best published human method on each task,,"Human SOTA, 48 tasks",knowledge

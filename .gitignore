@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.DS_Store
+# fit results and the built page: rebuilt by pareto.frontier and pareto.page
+out/
+# downloads: refetched by pareto.fetch, fetch_more and collect. Kept: numbers gathered by hand, and the pinned scale
+data/*
+!data/collected/
+!data/caps.json
+!data/extra-*/
+data/extra-*/*
+!data/extra-*/costs/
+!data/extra-*/language/
+!data/extra-*/finetunes/

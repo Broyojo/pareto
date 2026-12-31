@@ -1,0 +1,12 @@
+[project]
+name = "pareto"
+version = "0.1.0"
+description = "Capability vs dollars-per-task frontier for LLMs, stitched from public benchmarks"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "numpyro",
+    "jax",
+    "duckdb>=2.0.1",
+]

@@ -1,0 +1,469 @@
+{
+"hebrew": {
+"CohereLabs/aya-expanse-32b": {
+"Nikud": 0.454,
+"SummaryPairwise": 0.2946,
+"TranslationPairwise": 0.171,
+"Trivia0Shot": 0.5382,
+"Winograd0Shot": 0.8058
+},
+"CohereLabs/c4ai-command-a-03-2025": {
+"Nikud": 0.6112,
+"SummaryPairwise": 0.2229,
+"TranslationPairwise": 0.174,
+"Trivia0Shot": 0.6379,
+"Winograd0Shot": 0.8489
+},
+"MiniMaxAI/MiniMax-M2.5": {
+"Nikud": 0.3987,
+"SummaryPairwise": 0.488,
+"TranslationPairwise": 0.2422,
+"Trivia0Shot": 0.598,
+"Winograd0Shot": 0.7914
+},
+"Qwen/Qwen3-30B-A3B-Thinking-2507": {
+"Nikud": 0.1577,
+"SummaryPairwise": 0.1242,
+"TranslationPairwise": 0.01,
+"Trivia0Shot": 0.4352,
+"Winograd0Shot": 0.7698
+},
+"Qwen/Qwen3.5-122B-A10B": {
+"Nikud": 0.6711,
+"SummaryPairwise": 0.4619,
+"TranslationPairwise": 0.3099,
+"Trivia0Shot": 0.701,
+"Winograd0Shot": 0.9317
+},
+"Qwen/Qwen3.5-397B-A17B": {
+"Nikud": 0.7823,
+"SummaryPairwise": 0.4734,
+"TranslationPairwise": 0.4288,
+"Trivia0Shot": 0.7209,
+"Winograd0Shot": 0.8669
+},
+"ai21labs/AI21-Jamba-Large-1.7": {
+"Nikud": 0.5384,
+"SummaryPairwise": 0.3928,
+"TranslationPairwise": 0.1841,
+"Trivia0Shot": 0.6611,
+"Winograd0Shot": 0.7842
+},
+"ai21labs/AI21-Jamba-Mini-1.7": {
+"Nikud": 0.126,
+"SummaryPairwise": 0.249,
+"TranslationPairwise": 0.0276,
+"Trivia0Shot": 0.4651,
+"Winograd0Shot": 0.6727
+},
+"anthropic/claude-haiku-4.5": {
+"Nikud": 0.6253,
+"SummaryPairwise": 0.4399,
+"TranslationPairwise": 0.1369,
+"Trivia0Shot": 0.5282,
+"Winograd0Shot": 0.7626
+},
+"anthropic/claude-sonnet-4.5": {
+"Nikud": 0.6295,
+"SummaryPairwise": 0.5507,
+"TranslationPairwise": 0.338,
+"Trivia0Shot": 0.69,
+"Winograd0Shot": 0.8885
+},
+"deepseek/deepseek-chat-v3.1": {
+"Nikud": 0.7529,
+"SummaryPairwise": 0.3707,
+"TranslationPairwise": 0.2598,
+"Trivia0Shot": 0.6445,
+"Winograd0Shot": 0.7914
+},
+"dicta-il/DictaLM-3.0-24B-Thinking": {
+"Nikud": 0.8687,
+"SummaryPairwise": 0.5686,
+"TranslationPairwise": 0.3009,
+"Trivia0Shot": 0.6013,
+"Winograd0Shot": 0.7806
+},
+"google/gemini-2.5-flash-lite": {
+"Nikud": 0.7073,
+"SummaryPairwise": 0.4299,
+"TranslationPairwise": 0.2497,
+"Trivia0Shot": 0.6179,
+"Winograd0Shot": 0.8094
+},
+"google/gemini-2.5-flash": {
+"Nikud": 0.7952,
+"SummaryPairwise": 0.4694,
+"TranslationPairwise": 0.3501,
+"Trivia0Shot": 0.7641,
+"Winograd0Shot": 0.8597
+},
+"google/gemini-2.5-pro": {
+"Nikud": 0.8715,
+"SummaryPairwise": 0.491,
+"TranslationPairwise": 0.5045,
+"Trivia0Shot": 0.8206,
+"Winograd0Shot": 0.9065
+},
+"google/gemini-3-flash-preview": {
+"Nikud": 0.8837,
+"SummaryPairwise": 0.4975,
+"TranslationPairwise": 0.5065,
+"Trivia0Shot": 0.8638,
+"Winograd0Shot": 0.946
+},
+"google/gemini-3-pro-preview": {
+"Nikud": 0.8758,
+"SummaryPairwise": 0.5176,
+"TranslationPairwise": 0.5115,
+"Trivia0Shot": 0.8671,
+"Winograd0Shot": 0.9604
+},
+"google/gemma-3-27b-it": {
+"Nikud": 0.6021,
+"SummaryPairwise": 0.4454,
+"TranslationPairwise": 0.2673,
+"Trivia0Shot": 0.4551,
+"Winograd0Shot": 0.7986
+},
+"google/gemma-4-26B-A4B-it": {
+"Nikud": 0.6807,
+"SummaryPairwise": 0.4604,
+"TranslationPairwise": 0.2728,
+"Trivia0Shot": 0.4452,
+"Winograd0Shot": 0.7806
+},
+"google/gemma-4-31B-it": {
+"Nikud": 0.7341,
+"SummaryPairwise": 0.485,
+"TranslationPairwise": 0.333,
+"Trivia0Shot": 0.5847,
+"Winograd0Shot": 0.8597
+},
+"meta-llama/Llama-3.3-70B-Instruct": {
+"Nikud": 0.0405,
+"SummaryPairwise": 0.3783,
+"TranslationPairwise": 0.1931,
+"Trivia0Shot": 0.6013,
+"Winograd0Shot": 0.8345
+},
+"minimax/minimax-m2.7": {
+"Nikud": 0.4788,
+"SummaryPairwise": 0.5651,
+"TranslationPairwise": 0.2813,
+"Trivia0Shot": 0.5681,
+"Winograd0Shot": 0.7878
+},
+"moonshotai/kimi-k2-0905": {
+"Nikud": 0.3936,
+"SummaryPairwise": 0.3702,
+"TranslationPairwise": 0.1615,
+"Trivia0Shot": 0.5814,
+"Winograd0Shot": 0.777
+},
+"nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16": {
+"Nikud": 0.0545,
+"SummaryPairwise": 0.2054,
+"TranslationPairwise": 0.0702,
+"Trivia0Shot": 0.5268,
+"Winograd0Shot": 0.7086
+},
+"nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16": {
+"Nikud": 0.2003,
+"SummaryPairwise": 0.5281,
+"TranslationPairwise": 0.1841,
+"Trivia0Shot": 0.6711,
+"Winograd0Shot": 0.7482
+},
+"openai/gpt-4o-mini": {
+"Nikud": 0.5084,
+"SummaryPairwise": 0.239,
+"TranslationPairwise": 0.1184,
+"Trivia0Shot": 0.5482,
+"Winograd0Shot": 0.7734
+},
+"openai/gpt-4o": {
+"Nikud": 0.7482,
+"SummaryPairwise": 0.3372,
+"TranslationPairwise": 0.3205,
+"Trivia0Shot": 0.7708,
+"Winograd0Shot": 0.8921
+},
+"openai/gpt-5-mini": {
+"Nikud": 0.6622,
+"SummaryPairwise": 0.5511,
+"TranslationPairwise": 0.4152,
+"Trivia0Shot": 0.6944,
+"Winograd0Shot": 0.8849
+},
+"openai/gpt-5-nano": {
+"Nikud": 0.1458,
+"SummaryPairwise": 0.3096,
+"TranslationPairwise": 0.2503,
+"Trivia0Shot": 0.6047,
+"Winograd0Shot": 0.777
+},
+"openai/gpt-5.1": {
+"Nikud": 0.8055,
+"SummaryPairwise": 0.6598,
+"TranslationPairwise": 0.4423,
+"Trivia0Shot": 0.8173,
+"Winograd0Shot": 0.9101
+},
+"openai/gpt-oss-120b": {
+"Nikud": 0.4955,
+"SummaryPairwise": 0.3482,
+"TranslationPairwise": 0.1078,
+"Trivia0Shot": 0.7482,
+"Winograd0Shot": 0.7194
+},
+"z-ai/glm-4.6": {
+"Nikud": 0.4775,
+"SummaryPairwise": 0.4619,
+"TranslationPairwise": 0.3004,
+"Trivia0Shot": 0.6346,
+"Winograd0Shot": 0.8345
+},
+"z-ai/glm-5.3-flash": {
+"Nikud": 0.3501,
+"SummaryPairwise": 0.6052,
+"TranslationPairwise": 0.4027,
+"Trivia0Shot": 0.7667,
+"Winograd0Shot": 0.9388
+},
+"zai-org/GLM-5.1": {
+"Nikud": 0.3925,
+"SummaryPairwise": 0.479,
+"TranslationPairwise": 0.3741,
+"Trivia0Shot": 0.7674,
+"Winograd0Shot": 0.9137
+}
+},
+"ukrainian": {
+"le-llm/lapa-12b-pt": {
+"arc_challenge_uk": 0.19197952218430034,
+"arc_easy_uk": 0.7912457912457912,
+"belebele_ukr_Cyrl": 0.8844444444444445,
+"global_mmlu_full_uk": 0.6284005127474719,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.20702402957486138,
+"squad_uk": 0.38465978786348226,
+"triviaqa_uk": 0.48851983950066874,
+"winogrande_uk": 0.7063930544593529,
+"zno_uk_geography": 0.8342541436464088,
+"zno_uk_history": 0.790273556231003,
+"zno_uk_language_and_literature": 0.4710245711636532,
+"zno_uk_math": 0.427536231884058
+},
+"google/gemma-3-12b-pt": {
+"arc_challenge_uk": 0.0008532423208191126,
+"arc_easy_uk": 0.8156565656565656,
+"belebele_ukr_Cyrl": 0.8955555555555555,
+"global_mmlu_full_uk": 0.6653610596781085,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.19593345656192238,
+"squad_uk": 0.4138826755177141,
+"triviaqa_uk": 0.5055171645118145,
+"winogrande_uk": 0.7008681925808997,
+"zno_uk_geography": 0.8375690607734807,
+"zno_uk_history": 0.7355623100303952,
+"zno_uk_language_and_literature": 0.3523412146499768,
+"zno_uk_math": 0.5289855072463768
+},
+"google/gemma-3-4b-pt": {
+"arc_challenge_uk": 0.0,
+"arc_easy_uk": 0.7011784511784511,
+"belebele_ukr_Cyrl": 0.7188888888888889,
+"global_mmlu_full_uk": 0.511038313630537,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.22365988909426987,
+"squad_uk": 0.3606320802366693,
+"triviaqa_uk": 0.2763040570664289,
+"winogrande_uk": 0.6361483820047356,
+"zno_uk_geography": 0.6298342541436464,
+"zno_uk_history": 0.5361702127659574,
+"zno_uk_language_and_literature": 0.2957811775614279,
+"zno_uk_math": 0.2608695652173913
+},
+"Qwen/Qwen3-8B-Base": {
+"arc_challenge_uk": 0.8370307167235495,
+"arc_easy_uk": 0.7352693602693603,
+"belebele_ukr_Cyrl": 0.8611111111111112,
+"global_mmlu_full_uk": 0.6714855433698903,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.2532347504621072,
+"squad_uk": 0.4516920412728191,
+"triviaqa_uk": 0.28237851092287114,
+"winogrande_uk": 0.6179952644041041,
+"zno_uk_geography": 0.7690607734806629,
+"zno_uk_history": 0.5933130699088146,
+"zno_uk_language_and_literature": 0.3806212331942513,
+"zno_uk_math": 0.7028985507246377
+},
+"meta-llama/Llama-3.1-8B": {
+"arc_challenge_uk": 0.1697952218430034,
+"arc_easy_uk": 0.6523569023569024,
+"belebele_ukr_Cyrl": 0.7722222222222223,
+"global_mmlu_full_uk": 0.516165788349238,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.09796672828096119,
+"squad_uk": 0.38379392452557903,
+"triviaqa_uk": 0.36017610343290235,
+"winogrande_uk": 0.6424625098658248,
+"zno_uk_geography": 0.6662983425414365,
+"zno_uk_history": 0.5787234042553191,
+"zno_uk_language_and_literature": 0.30737134909596664,
+"zno_uk_math": 0.26811594202898553
+},
+"lapa-llm/lapa-v0.1.2-instruct": {
+"arc_challenge_uk": 0.7107508532423208,
+"arc_easy_uk": 0.6098484848484849,
+"belebele_ukr_Cyrl": 0.8688888888888889,
+"global_mmlu_full_uk": 0.6185016379433129,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.3179297597042514,
+"squad_uk": 0.033624359621906345,
+"triviaqa_uk": 0.057233615693267945,
+"winogrande_uk": 0.5493291239147593,
+"zno_uk_geography": 0.8187845303867404,
+"zno_uk_history": 0.7890577507598784,
+"zno_uk_language_and_literature": 0.5030134445989801,
+"zno_uk_math": 0.2391304347826087
+},
+"INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v1.0": {
+"arc_challenge_uk": 0.8489761092150171,
+"arc_easy_uk": 0.7975589225589226,
+"belebele_ukr_Cyrl": 0.8988888888888888,
+"global_mmlu_full_uk": 0.6429283577837915,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.6118299445471349,
+"squad_uk": 0.13745580489212786,
+"triviaqa_uk": 0.1465113687026304,
+"winogrande_uk": 0.6448303078137332,
+"zno_uk_geography": 0.8475138121546961,
+"zno_uk_history": 0.7653495440729483,
+"zno_uk_language_and_literature": 0.4918868799258229,
+"zno_uk_math": 0.2536231884057971
+},
+"google/gemma-3-12b-it": {
+"arc_challenge_uk": 0.523037542662116,
+"arc_easy_uk": 0.7032828282828283,
+"belebele_ukr_Cyrl": 0.8722222222222222,
+"global_mmlu_full_uk": 0.5377439111237715,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.5841035120147874,
+"squad_uk": 0.13175553791759867,
+"triviaqa_uk": 0.029257690592955864,
+"winogrande_uk": 0.5595895816890292,
+"zno_uk_geography": 0.8044198895027624,
+"zno_uk_history": 0.6772036474164134,
+"zno_uk_language_and_literature": 0.4191006026889198,
+"zno_uk_math": 0.10869565217391304
+},
+"google/gemma-3-4b-it": {
+"arc_challenge_uk": 0.454778156996587,
+"arc_easy_uk": 0.5593434343434344,
+"belebele_ukr_Cyrl": 0.4533333333333333,
+"global_mmlu_full_uk": 0.31092436974789917,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.48613678373382624,
+"squad_uk": 0.1604011833465618,
+"triviaqa_uk": 0.02307177886758805,
+"winogrande_uk": 0.5382794001578532,
+"zno_uk_geography": 0.5933701657458563,
+"zno_uk_history": 0.4978723404255319,
+"zno_uk_language_and_literature": 0.3184979137691238,
+"zno_uk_math": 0.09420289855072464
+},
+"Qwen/Qwen3-8B": {
+"arc_challenge_uk": 0.09641638225255973,
+"arc_easy_uk": 0.4187710437710438,
+"belebele_ukr_Cyrl": 0.2288888888888889,
+"global_mmlu_full_uk": 0.22945449366187154,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.5951940850277264,
+"squad_uk": 0.0,
+"triviaqa_uk": 0.0,
+"winogrande_uk": 0.5082872928176796,
+"zno_uk_geography": 0.0,
+"zno_uk_history": 0.0,
+"zno_uk_language_and_literature": 0.0,
+"zno_uk_math": 0.0
+},
+"meta-llama/Llama-3.1-8B-Instruct": {
+"arc_challenge_uk": 0.6638225255972696,
+"arc_easy_uk": 0.5707070707070707,
+"belebele_ukr_Cyrl": 0.6377777777777778,
+"global_mmlu_full_uk": 0.4294260076912121,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.35489833641404805,
+"squad_uk": 0.23905043653943284,
+"triviaqa_uk": 0.06185911725367811,
+"winogrande_uk": 0.5501183898973955,
+"zno_uk_geography": 0.5447513812154696,
+"zno_uk_history": 0.43647416413373863,
+"zno_uk_language_and_literature": 0.253592953175707,
+"zno_uk_math": 0.18115942028985507
+},
+"oshkorinova/MamayLM-Gemma-3-12B-IT-v1.0-FP8-Static-Nadiia": {
+"arc_challenge_uk": 0.8438566552901023,
+"arc_easy_uk": 0.7975589225589226,
+"belebele_ukr_Cyrl": 0.8977777777777778,
+"global_mmlu_full_uk": 0.647770972795898,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.5804066543438078,
+"squad_uk": 0.08006310392427529,
+"triviaqa_uk": 0.1717565760142666,
+"winogrande_uk": 0.6448303078137332,
+"zno_uk_geography": 0.7834254143646409,
+"zno_uk_history": 0.7185410334346505,
+"zno_uk_language_and_literature": 0.43069077422345853,
+"zno_uk_math": 0.2028985507246377
+},
+"INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0": {
+"arc_challenge_uk": 0.8668941979522184,
+"arc_easy_uk": 0.8392255892255892,
+"belebele_ukr_Cyrl": 0.91,
+"global_mmlu_full_uk": 0.6758296538954565,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.6247689463955638,
+"squad_uk": 0.19698390937297064,
+"triviaqa_uk": 0.2557400802496656,
+"winogrande_uk": 0.7063930544593529,
+"zno_uk_geography": 0.8928176795580111,
+"zno_uk_history": 0.8328267477203647,
+"zno_uk_language_and_literature": 0.5442744552619379,
+"zno_uk_math": 0.2028985507246377
+},
+"INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0": {
+"arc_challenge_uk": 0.878839590443686,
+"arc_easy_uk": 0.7988215488215489,
+"belebele_ukr_Cyrl": 0.8911111111111111,
+"global_mmlu_full_uk": 0.6425722831505484,
+"gsm8k_uk": 0.0,
+"ifeval_uk": 0.6192236598890942,
+"squad_uk": 0.23125766649830434,
+"triviaqa_uk": 0.21806732055283104,
+"winogrande_uk": 0.65982636148382,
+"zno_uk_geography": 0.8441988950276244,
+"zno_uk_history": 0.7702127659574468,
+"zno_uk_language_and_literature": 0.48354195642095504,
+"zno_uk_math": 0.32608695652173914
+},
+"google/gemma-4-26B-A4B-it": {
+"arc_challenge_uk": 0.9249146757679181,
+"arc_easy_uk": 0.9225589225589226,
+"belebele_ukr_Cyrl": 0.9533333333333334,
+"global_mmlu_full_uk": 0.8664007976071785,
+"gsm8k_uk": 0.9423805913570887,
+"ifeval_uk": 0.8188539741219963,
+"squad_uk": 0.6067327766179541,
+"triviaqa_uk": 0.6310744538564422,
+"winogrande_uk": 0.8445146014206788,
+"zno_uk_geography": 0.9392265193370166,
+"zno_uk_history": 0.851063829787234,
+"zno_uk_language_and_literature": 0.6815020862308763,
+"zno_uk_math": 0.9782608695652174
+}
+}
+}
